@@ -79,6 +79,11 @@ Find the right AI tool for the job. A curated directory of AI tools with honest 
 
 ## Blog
 
+- [What is the best AI logo maker in 2026? Looka vs Canva compared](https://rightool.ai/blog/best-ai-logo-maker)
+- [What is the best AI tool for making presentations in 2026? Gamma](https://rightool.ai/blog/best-ai-tool-for-presentations)
+- [Can AI really generate music with vocals? Suno vs Udio compared](https://rightool.ai/blog/can-ai-generate-music-with-vocals)
+- [What is the best AI voice generator in 2026? ElevenLabs vs Murf AI](https://rightool.ai/blog/best-ai-voice-generator)
+- [Is ChatGPT free? What the free tier covers (and what Plus adds)](https://rightool.ai/blog/is-chatgpt-free)
 - [How to choose the right AI tool (without trying all of them)](https://rightool.ai/blog/how-to-choose-the-right-ai-tool)
 - [ChatGPT vs Claude vs Gemini: which AI assistant should you use?](https://rightool.ai/blog/chatgpt-vs-claude-vs-gemini)
 - [The best free AI tools in 2026 (that are actually free)](https://rightool.ai/blog/best-free-ai-tools)
