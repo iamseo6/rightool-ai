@@ -25,5 +25,5 @@ Allow: /
 
 Sitemap: https://rightool.ai/sitemap.xml
 
-Content-Signal: ai-train=no, search=yes, ai-input=no
+Content-Signal: ai-train=no, search=yes, ai-input=yes
 Agentmap: https://rightool.ai/.well-known/ai-catalog.json
