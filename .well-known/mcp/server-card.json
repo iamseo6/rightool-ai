@@ -1,1 +1,31 @@
-{"capabilities":{"prompts":{},"resources":{},"tools":{"listChanged":false}},"serverInfo":{"name":"RighTool.ai","version":"1.0.0"},"tools":["search_tools","get_tool_details","list_categories","list_guides","get_ranking_methodology","get_listing_options"],"transport":{"endpoint":"https://rightool.ai/mcp","type":"streamable-http"}}
+{
+  "serverInfo": {
+    "name": "RighTool.ai",
+    "version": "1.1.0"
+  },
+  "description": "Read-only MCP server for the RighTool.ai curated AI tools directory: search tools, get tool details, list categories and guides, ranking methodology, and listing options. No authentication required.",
+  "protocolVersions": [
+    "2026-07-28",
+    "2025-11-25",
+    "2025-06-18",
+    "2025-03-26",
+    "2024-11-05"
+  ],
+  "capabilities": {
+    "tools": {
+      "listChanged": false
+    }
+  },
+  "transport": {
+    "type": "streamable-http",
+    "endpoint": "https://rightool.ai/mcp"
+  },
+  "tools": [
+    "search_tools",
+    "get_tool_details",
+    "list_categories",
+    "list_guides",
+    "get_ranking_methodology",
+    "get_listing_options"
+  ]
+}

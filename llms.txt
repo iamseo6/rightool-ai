@@ -1,111 +1,145 @@
 # RighTool.ai
 
-Find the right AI tool for the job. A curated directory of AI tools with honest rankings, pricing, and use cases. Sponsored listings are always labelled; rankings are never for sale.
+> RighTool.ai is a human-curated directory of 45 AI tools across 10 categories, organised by the job you need done — writing, image generation, video, audio, coding, productivity, marketing, design and business automation. Every listing shows honest pros, cons and the real pricing model. Rankings, roundups and category order are editorial and never for sale; paid placements are always labelled "Featured". Links below point to the Markdown version of each page on this site; the canonical HTML URL is the same path without the /md/ prefix and .md suffix (homepage: https://rightool.ai/).
 
-## Chatbots & Assistants
+Base URL: https://rightool.ai/
 
-- [ChatGPT](https://chatgpt.com): The all-round AI assistant for writing, analysis, coding and images (Freemium)
-- [Claude](https://claude.ai): Thoughtful AI assistant that excels at long documents and natural writing (Freemium)
-- [Gemini](https://gemini.google.com): Google’s AI assistant, woven into Search, Gmail, Docs and Android (Freemium)
-- [Perplexity](https://www.perplexity.ai): An answer engine that searches the live web and cites its sources (Freemium)
-- [Microsoft Copilot](https://copilot.microsoft.com): AI built into Windows, Edge and Microsoft 365 apps (Freemium)
+## Start here
 
-## Writing
+- [Homepage](https://rightool.ai/index.md): what RighTool is, categories, featured/trending tools, latest guides.
+- [AI tools directory](https://rightool.ai/md/directory.md): all 45 tools with pricing, grouped by category.
+- [How we rank](https://rightool.ai/md/how-we-rank.md): methodology — rankings are never for sale.
+- [Free AI tools](https://rightool.ai/md/free-ai-tools.md): completely free tools plus the best free tiers.
+- [Freemium AI tools](https://rightool.ai/md/freemium-ai-tools.md): free to start, paid when you outgrow the free tier.
 
-- [Grammarly](https://www.grammarly.com): Writing assistant that checks grammar, clarity and tone everywhere you type (Freemium)
-- [Jasper](https://www.jasper.ai): AI writing platform built for marketing teams and brand voice (Paid)
-- [Writesonic](https://writesonic.com): Affordable AI writer for SEO articles and marketing copy (Freemium)
-- [QuillBot](https://quillbot.com): Paraphrasing and rewriting tool loved by students and ESL writers (Freemium)
+## Categories
 
-## Image Generation
+- [What is the best AI chatbot or assistant for the job?](https://rightool.ai/md/category/chatbots.md): Chatbots and assistants are for people who need answers, drafts, analysis or code help in conversation, without learning a specialist tool first. The real trade-off is breadth versus fit: a general all-rounder covers the whole day, while a cited answer engine, a long-document specialist, or the assistant already inside your office suite wins when that one job dominates. — 5 curated picks with pricing and trade-offs.
+- [What is the best AI writing tool for drafting and editing?](https://rightool.ai/md/category/writing.md): Writing tools suit anyone whose words are read by customers, clients or a boss — from always-on grammar and tone checks to brand-voice marketing copy and SEO articles. The trade-off is assistance versus authorship: the more a tool generates, the more editing, fact-checking and voice control it needs from you. — 4 curated picks with pricing and trade-offs.
+- [What is the best AI image generator for your project?](https://rightool.ai/md/category/image.md): Image generators are for creators, designers and marketers who need illustration, product visuals, posters or assets without a photoshoot. The trade-off is beauty versus control versus rights: artistic quality, legible text, asset volume, commercial licensing and free local generation each point to a different pick. — 5 curated picks with pricing and trade-offs.
+- [What is the best AI video tool for creating and editing?](https://rightool.ai/md/category/video.md): Video tools cover a pipeline, not one job: generating shots, editing talking video, cutting long recordings into shorts, and presenting without a camera. The trade-off is generation versus editing versus repurposing — the best pick depends on whether you start from a prompt, a recording, or a script. — 6 curated picks with pricing and trade-offs.
+- [What is the best AI audio tool for voices and music?](https://rightool.ai/md/category/audio.md): Audio and voice tools are for voiceovers, audiobooks, dubbing, e-learning narration and original songs. The trade-off is realism versus control: the most human voices and full songs with vocals come with character or credit pricing, while studio-style timeline tools give non-audio people predictable timing. — 4 curated picks with pricing and trade-offs.
+- [What is the best AI coding tool for developers?](https://rightool.ai/md/category/coding.md): Coding tools are for developers who want completions in their current editor, an agent that edits across a whole project, or a browser environment that deploys an app from a description. The trade-off is adoption cost versus autonomy: staying in your editor is easy, while codebase-wide agents save more time but ask you to switch tools and review bigger changes. — 4 curated picks with pricing and trade-offs.
+- [What is the best AI productivity tool for meetings, notes and decks?](https://rightool.ai/md/category/productivity.md): Productivity tools are for teams drowning in meetings, notes, tasks and decks. The trade-off is where the work already lives: a notetaker that feeds your CRM, AI inside your existing workspace, an auto-scheduling calendar, or a deck generator each solve a different leak in the week. — 5 curated picks with pricing and trade-offs.
+- [What is the best AI marketing tool for copy, ads and SEO?](https://rightool.ai/md/category/marketing.md): Marketing tools are for teams producing copy, ad variants, SEO content and outreach at a pace manual work cannot match. The trade-off is volume versus judgement: predictive scores, briefs and workflows prioritise what to test, but they estimate performance rather than guarantee it. — 4 curated picks with pricing and trade-offs.
+- [What is the best AI design tool for graphics, logos and websites?](https://rightool.ai/md/category/design.md): Design tools range from general graphics for non-designers to collaborative product UI, published marketing websites and logo-plus-brand-kit generation. The trade-off is speed versus distinctiveness: templates and generators get a business looking legitimate fast, while product teams need components, prototyping and developer handoff. — 4 curated picks with pricing and trade-offs.
+- [What is the best AI business and automation tool for operations?](https://rightool.ai/md/category/business.md): Business and automation tools are for operators connecting the apps they already pay for, running a CRM, or tracking operations that outgrew spreadsheets. The trade-off is ease versus power versus metering: the biggest integration library, visual complex logic, an all-in-one customer platform and a flexible database each charge differently as volume grows. — 4 curated picks with pricing and trade-offs.
 
-- [Midjourney](https://www.midjourney.com): The benchmark for beautiful, artistic AI images (Paid)
-- [Ideogram](https://ideogram.ai): AI image generator that actually gets text in images right (Freemium)
-- [Leonardo AI](https://leonardo.ai): Image platform for game assets, textures and production art (Freemium)
-- [Adobe Firefly](https://firefly.adobe.com): Generative AI inside Photoshop and Express, trained on licensed content (Freemium)
-- [Stable Diffusion](https://stability.ai): Free, open-source image generation you can run on your own computer (Free)
+## Tools: Chatbots & Assistants
 
-## Video
+- [ChatGPT](https://rightool.ai/md/tool/chatgpt.md): The all-round AI assistant for writing, analysis, coding and images (Freemium — Free tier · Plus from $20/mo)
+- [Claude](https://rightool.ai/md/tool/claude.md): Thoughtful AI assistant that excels at long documents and natural writing (Freemium — Free tier · Pro from $20/mo)
+- [Gemini](https://rightool.ai/md/tool/gemini.md): Google’s AI assistant, woven into Search, Gmail, Docs and Android (Freemium — Free tier · Google AI Pro from $19.99/mo)
+- [Perplexity](https://rightool.ai/md/tool/perplexity.md): An answer engine that searches the live web and cites its sources (Freemium — Free tier · Pro from $20/mo)
+- [Microsoft Copilot](https://rightool.ai/md/tool/microsoft-copilot.md): AI built into Windows, Edge and Microsoft 365 apps (Freemium — Free tier · Copilot Pro from $20/mo)
 
-- [Runway](https://runwayml.com): Professional AI video generation and editing suite (Freemium)
-- [Descript](https://www.descript.com): Edit video and audio by editing the transcript (Freemium)
-- [Opus Clip](https://www.opus.pro): Turns long videos into captioned short clips automatically (Freemium)
-- [HeyGen](https://www.heygen.com): Realistic AI avatar videos and automatic video translation (Freemium)
-- [Synthesia](https://www.synthesia.io): Enterprise AI avatar videos for training and internal comms (Paid)
-- [CapCut](https://www.capcut.com): Free, friendly video editor with strong AI captions and cleanup tools (Freemium)
+## Tools: Writing
 
-## Audio & Voice
+- [Grammarly](https://rightool.ai/md/tool/grammarly.md): Writing assistant that checks grammar, clarity and tone everywhere you type (Freemium — Free tier · Pro from $12/mo billed yearly)
+- [Jasper](https://rightool.ai/md/tool/jasper.md): AI writing platform built for marketing teams and brand voice (Paid — From $39/mo billed yearly)
+- [Writesonic](https://rightool.ai/md/tool/writesonic.md): Affordable AI writer for SEO articles and marketing copy (Freemium — Free trial · paid plans scale with word volume)
+- [QuillBot](https://rightool.ai/md/tool/quillbot.md): Paraphrasing and rewriting tool loved by students and ESL writers (Freemium — Free tier · Premium unlocks all modes and longer inputs)
 
-- [ElevenLabs](https://elevenlabs.io): The most natural AI voices — text-to-speech and voice cloning (Freemium)
-- [Suno](https://suno.com): Generate complete songs — vocals included — from a text prompt (Freemium)
-- [Udio](https://www.udio.com): High-fidelity AI music generation with remix and extend tools (Freemium)
-- [Murf AI](https://murf.ai): Voiceover studio with a large voice library and timeline editing (Paid)
+## Tools: Image Generation
 
-## Coding
+- [Midjourney](https://rightool.ai/md/tool/midjourney.md): The benchmark for beautiful, artistic AI images (Paid — From $10/mo · no free tier)
+- [Ideogram](https://rightool.ai/md/tool/ideogram.md): AI image generator that actually gets text in images right (Freemium — Free tier · paid plans add private generations and speed)
+- [Leonardo AI](https://rightool.ai/md/tool/leonardo.md): Image platform for game assets, textures and production art (Freemium — Free tier with daily tokens · paid plans from $10/mo)
+- [Adobe Firefly](https://rightool.ai/md/tool/adobe-firefly.md): Generative AI inside Photoshop and Express, trained on licensed content (Freemium — Free credits · included with many Creative Cloud plans)
+- [Stable Diffusion](https://rightool.ai/md/tool/stable-diffusion.md): Free, open-source image generation you can run on your own computer (Free — Open source · free to run locally)
 
-- [GitHub Copilot](https://github.com/features/copilot): AI pair programmer inside your editor and across GitHub (Freemium)
-- [Cursor](https://cursor.com): AI-first code editor that edits whole features, not just lines (Freemium)
-- [Windsurf](https://windsurf.com): Agentic code editor with a generous free tier (Freemium)
-- [Replit](https://replit.com): Describe an app and watch it get built and deployed in your browser (Freemium)
+## Tools: Video
 
-## Productivity
+- [Runway](https://rightool.ai/md/tool/runway.md): Professional AI video generation and editing suite (Freemium — Free credits · Standard from $12/mo billed yearly)
+- [Descript](https://rightool.ai/md/tool/descript.md): Edit video and audio by editing the transcript (Freemium — Free tier · paid plans add transcription hours and AI tools)
+- [Opus Clip](https://rightool.ai/md/tool/opus-clip.md): Turns long videos into captioned short clips automatically (Freemium — Free tier · Pro unlocks more minutes and removes watermark)
+- [HeyGen](https://rightool.ai/md/tool/heygen.md): Realistic AI avatar videos and automatic video translation (Freemium — Free credits · Creator from $29/mo)
+- [Synthesia](https://rightool.ai/md/tool/synthesia.md): Enterprise AI avatar videos for training and internal comms (Paid — Starter from $22/mo billed yearly)
+- [CapCut](https://rightool.ai/md/tool/capcut.md): Free, friendly video editor with strong AI captions and cleanup tools (Freemium — Free editor · Pro adds effects, storage and AI extras)
 
-- [Notion AI](https://www.notion.com/product/ai): AI that searches, summarises and drafts across your Notion workspace (Paid)
-- [Otter.ai](https://otter.ai): Meeting transcription with live notes, summaries and action items (Freemium)
-- [Fireflies.ai](https://fireflies.ai): AI meeting notetaker that plugs notes straight into your CRM (Freemium)
-- [Motion](https://www.usemotion.com): AI calendar that schedules your tasks around your meetings automatically (Paid)
-- [Gamma](https://gamma.app): Generate polished presentations, documents and sites from a prompt (Freemium)
+## Tools: Audio & Voice
 
-## Marketing
+- [ElevenLabs](https://rightool.ai/md/tool/elevenlabs.md): The most natural AI voices — text-to-speech and voice cloning (Freemium — Free tier · Starter from $5/mo)
+- [Suno](https://rightool.ai/md/tool/suno.md): Generate complete songs — vocals included — from a text prompt (Freemium — Free credits daily · Pro from $8/mo with commercial rights)
+- [Udio](https://rightool.ai/md/tool/udio.md): High-fidelity AI music generation with remix and extend tools (Freemium — Free credits · paid plans add credits and commercial terms)
+- [Murf AI](https://rightool.ai/md/tool/murf.md): Voiceover studio with a large voice library and timeline editing (Paid — Free trial · paid plans scale by voice minutes and seats)
 
-- [Copy.ai](https://www.copy.ai): Go-to-market AI: workflows that automate sales and marketing busywork (Freemium)
-- [AdCreative.ai](https://www.adcreative.ai): Generate conversion-focused ad creatives in bulk (Paid)
-- [Surfer SEO](https://surferseo.com): SEO content editor that tells you exactly what a ranking page needs (Paid)
-- [Anyword](https://www.anyword.com): Marketing copy scored by predicted performance before you publish (Paid)
+## Tools: Coding
 
-## Design
+- [GitHub Copilot](https://rightool.ai/md/tool/github-copilot.md): AI pair programmer inside your editor and across GitHub (Freemium — Free tier · Pro from $10/mo)
+- [Cursor](https://rightool.ai/md/tool/cursor.md): AI-first code editor that edits whole features, not just lines (Freemium — Free tier · Pro from $20/mo)
+- [Windsurf](https://rightool.ai/md/tool/windsurf.md): Agentic code editor with a generous free tier (Freemium — Free tier · Pro from $15/mo)
+- [Replit](https://rightool.ai/md/tool/replit.md): Describe an app and watch it get built and deployed in your browser (Freemium — Free tier · Core from $20/mo billed yearly)
 
-- [Canva](https://www.canva.com): Design for everyone, now with a full AI studio built in (Freemium)
-- [Figma](https://www.figma.com): The standard for UI design, adding AI prototyping with Figma Make (Freemium)
-- [Framer](https://www.framer.com): Design and publish real websites — with AI to start the page (Freemium)
-- [Looka](https://looka.com): AI logo maker that hands you a full brand kit (Freemium)
+## Tools: Productivity
 
-## Business & Automation
+- [Notion AI](https://rightool.ai/md/tool/notion-ai.md): AI that searches, summarises and drafts across your Notion workspace (Paid — Included in Business plans · add-on on lower tiers)
+- [Otter.ai](https://rightool.ai/md/tool/otter.md): Meeting transcription with live notes, summaries and action items (Freemium — Free tier · Pro from $10/mo billed yearly)
+- [Fireflies.ai](https://rightool.ai/md/tool/fireflies.md): AI meeting notetaker that plugs notes straight into your CRM (Freemium — Free tier · Pro from $10/mo billed yearly)
+- [Motion](https://rightool.ai/md/tool/motion.md): AI calendar that schedules your tasks around your meetings automatically (Paid — From $19/mo billed yearly)
+- [Gamma](https://rightool.ai/md/tool/gamma.md): Generate polished presentations, documents and sites from a prompt (Freemium — Free credits · Plus removes branding and adds AI volume)
 
-- [Zapier](https://zapier.com): Connects 7,000+ apps so your tools do the busywork for you (Freemium)
-- [Make](https://www.make.com): Visual automation builder with more power per dollar than rivals (Freemium)
-- [HubSpot](https://www.hubspot.com): CRM platform with AI (Breeze) across marketing, sales and service (Freemium)
-- [Airtable](https://www.airtable.com): Spreadsheet-database hybrid for running operations, now with AI fields (Freemium)
+## Tools: Marketing
 
-## Blog
+- [Copy.ai](https://rightool.ai/md/tool/copy-ai.md): Go-to-market AI: workflows that automate sales and marketing busywork (Freemium — Free tier · paid plans scale with workflow credits)
+- [AdCreative.ai](https://rightool.ai/md/tool/adcreative.md): Generate conversion-focused ad creatives in bulk (Paid — Paid plans · free trial available)
+- [Surfer SEO](https://rightool.ai/md/tool/surfer.md): SEO content editor that tells you exactly what a ranking page needs (Paid — Paid plans · priced per content editor credits)
+- [Anyword](https://rightool.ai/md/tool/anyword.md): Marketing copy scored by predicted performance before you publish (Paid — From $39/mo billed yearly)
 
-- [What is the best AI logo maker in 2026? Looka vs Canva compared](https://rightool.ai/blog/best-ai-logo-maker)
-- [What is the best AI tool for making presentations in 2026? Gamma](https://rightool.ai/blog/best-ai-tool-for-presentations)
-- [Can AI really generate music with vocals? Suno vs Udio compared](https://rightool.ai/blog/can-ai-generate-music-with-vocals)
-- [What is the best AI voice generator in 2026? ElevenLabs vs Murf AI](https://rightool.ai/blog/best-ai-voice-generator)
-- [Is ChatGPT free? What the free tier covers (and what Plus adds)](https://rightool.ai/blog/is-chatgpt-free)
-- [How to choose the right AI tool (without trying all of them)](https://rightool.ai/blog/how-to-choose-the-right-ai-tool)
-- [ChatGPT vs Claude vs Gemini: which AI assistant should you use?](https://rightool.ai/blog/chatgpt-vs-claude-vs-gemini)
-- [The best free AI tools in 2026 (that are actually free)](https://rightool.ai/blog/best-free-ai-tools)
-- [AI tools for small business owners: where to start](https://rightool.ai/blog/ai-tools-for-small-business-owners)
-- [Best AI tools for YouTube creators: edit less, publish more](https://rightool.ai/blog/best-ai-tools-for-youtube-creators)
-- [Best AI coding tools in 2026: Cursor vs Copilot vs the chat assistants](https://rightool.ai/blog/best-ai-coding-tools)
-- [AI meeting notes: Otter vs Fireflies vs Notion AI](https://rightool.ai/blog/ai-meeting-notes-tools)
-- [AI image generators compared: Midjourney vs Stable Diffusion vs Firefly vs Ideogram](https://rightool.ai/blog/ai-image-generators-compared)
+## Tools: Design
+
+- [Canva](https://rightool.ai/md/tool/canva.md): Design for everyone, now with a full AI studio built in (Freemium — Free tier · Pro from $13/mo)
+- [Figma](https://rightool.ai/md/tool/figma.md): The standard for UI design, adding AI prototyping with Figma Make (Freemium — Free starter · per-seat pricing for pro teams)
+- [Framer](https://rightool.ai/md/tool/framer.md): Design and publish real websites — with AI to start the page (Freemium — Free tier · paid per-site plans for custom domains)
+- [Looka](https://rightool.ai/md/tool/looka.md): AI logo maker that hands you a full brand kit (Freemium — Free to generate · pay to download your logo files)
+
+## Tools: Business & Automation
+
+- [Zapier](https://rightool.ai/md/tool/zapier.md): Connects 7,000+ apps so your tools do the busywork for you (Freemium — Free tier · Starter from $20/mo billed yearly)
+- [Make](https://rightool.ai/md/tool/make.md): Visual automation builder with more power per dollar than rivals (Freemium — Free tier · Core from $9/mo)
+- [HubSpot](https://rightool.ai/md/tool/hubspot.md): CRM platform with AI (Breeze) across marketing, sales and service (Freemium — Free CRM · paid hubs and AI credits scale with seats)
+- [Airtable](https://rightool.ai/md/tool/airtable.md): Spreadsheet-database hybrid for running operations, now with AI fields (Freemium — Free tier · Team from $20/user/mo billed yearly)
 
 ## Roundups
 
-- [Best AI tools for small business marketing](https://rightool.ai/roundup/best-ai-tools-for-small-business-marketing)
-- [Best AI tools for video creation](https://rightool.ai/roundup/best-ai-tools-for-video-creation)
+- [All roundups](https://rightool.ai/md/roundups.md): ranked best-of lists by job.
+- [What are the best AI tools for small business marketing?](https://rightool.ai/md/roundup/best-ai-tools-for-small-business-marketing.md): A small business doesn’t need forty subscriptions — it needs a few tools that cover design, copy, ads and follow-up without a marketing department. These are the picks we’d hand a local business owner today, ranked by how much real work each one takes off your plate for the money.
+- [What are the best AI tools for video creation?](https://rightool.ai/md/roundup/best-ai-tools-for-video-creation.md): AI video isn’t one tool, it’s a pipeline: generate, edit, repurpose, present. These picks cover each stage, ranked for creators and small teams who publish every week and don’t have an editor on staff.
+
+## Blog
+
+- [Blog index](https://rightool.ai/md/blog.md): guides and comparisons, answer-first. Atom feed: https://rightool.ai/blog/feed.xml
+- [What is the best AI logo maker in 2026? Looka vs Canva compared](https://rightool.ai/md/blog/best-ai-logo-maker.md): Looka is the best AI logo maker: it generates logo options from your business name and style, then builds a full brand kit around your pick. Canva is the better choice when the logo is one job among many — social posts, slides and print in the same tool.
+- [What is the best AI tool for making presentations in 2026? Gamma](https://rightool.ai/md/blog/best-ai-tool-for-presentations.md): Gamma is the best AI tool for making presentations: describe what you need and it drafts a structured, designed deck you refine in a card-based editor — no slide masters, no blank page. Sharing is a link, with analytics on who actually read it.
+- [Can AI really generate music with vocals? Suno vs Udio compared](https://rightool.ai/md/blog/can-ai-generate-music-with-vocals.md): Yes — Suno and Udio both generate complete songs with lyrics, vocals and instruments from a text prompt. Suno is faster and cheaper to start; Udio sounds richer and gives you more control over the finished track.
+- [What is the best AI voice generator in 2026? ElevenLabs vs Murf AI](https://rightool.ai/md/blog/best-ai-voice-generator.md): ElevenLabs is the best AI voice generator for most people: the most natural voices in the directory, voice cloning and dubbing, with a free tier and Starter from $5 a month. Murf AI is the better pick when a team needs a voiceover studio with a timeline editor — but it has no ongoing free plan.
+- [Is ChatGPT free? What the free tier covers (and what Plus adds)](https://rightool.ai/md/blog/is-chatgpt-free.md): Yes — ChatGPT has a free tier, and for everyday questions, drafting and brainstorming it is enough. Plus costs $20 a month and buys the best models with more headroom. Here is where the line sits, and which free alternative wins for your job.
+- [What are the best AI tools for YouTube creators? Edit less, publish more](https://rightool.ai/md/blog/best-ai-tools-for-youtube-creators.md): A creator’s AI stack has four jobs: edit the long video, cut it into Shorts, finish the short-form, and voice what you didn’t record. Descript, Opus Clip, CapCut and ElevenLabs cover all four — most of it starting free.
+- [Best AI coding tools in 2026: Cursor vs Copilot vs the chat assistants](https://rightool.ai/md/blog/best-ai-coding-tools.md): Cursor is the AI-native editor that edits across your whole project; GitHub Copilot brings AI into the editor you already use, for less. Claude and ChatGPT still win for thinking. Here is how to choose.
+- [Which AI meeting-notes tool is best? Otter vs Fireflies vs Notion AI](https://rightool.ai/md/blog/ai-meeting-notes-tools.md): Otter is the best default notetaker, Fireflies wins for sales teams that live in a CRM, and Notion AI wins when your team already reads everything in Notion. All three start free.
+- [Which AI image generator is best? Midjourney vs Stable Diffusion vs Firefly vs Ideogram](https://rightool.ai/md/blog/ai-image-generators-compared.md): Midjourney makes the prettiest pictures, Stable Diffusion is free and private, Firefly is the commercially safe one, and Ideogram is the only one that spells. Which matters depends on the job.
+- [How do you choose the right AI tool without trying all of them?](https://rightool.ai/md/blog/how-to-choose-the-right-ai-tool.md): Start from the job, not the tool name. Name the task in one sentence, shortlist by pricing model, test on a real piece of work, and keep the subscription only if it survives a week of real use.
+- [ChatGPT vs Claude vs Gemini: which AI assistant should you use?](https://rightool.ai/md/blog/chatgpt-vs-claude-vs-gemini.md): ChatGPT is the best all-rounder, Claude writes the most naturally and handles the longest documents, and Gemini wins if your work already lives in Google Workspace. Here is the honest breakdown.
+- [The best free AI tools in 2026 (that are actually free)](https://rightool.ai/md/blog/best-free-ai-tools.md): A real free tier lets you finish the job, not just watch a demo. These directory tools pass that test — from a completely free image generator to free meeting notes, CRM and design.
+- [What AI tools should a small business owner start with?](https://rightool.ai/md/blog/ai-tools-for-small-business-owners.md): A local business doesn’t need forty subscriptions. Start with design, a free CRM, and one automation — the three that give an owner their evenings back first.
 
 ## Site pages
 
-- [Free AI tools](https://rightool.ai/free-ai-tools)
-- [Freemium AI tools](https://rightool.ai/freemium-ai-tools)
-- [Listing & launch pricing](https://rightool.ai/listing-pricing)
-- [Advertise & sponsorships](https://rightool.ai/advertise)
-- [All categories](https://rightool.ai/all-categories)
-- [About](https://rightool.ai/about)
-- [Contact](https://rightool.ai/contact)
-- [Privacy policy](https://rightool.ai/privacy)
-- [Terms of use](https://rightool.ai/terms)
+- [All categories](https://rightool.ai/md/all-categories.md): every category and its tools in one index.
+- [Submit your tool](https://rightool.ai/md/submit.md): free listing, $49 Fast-Track review, $347 Featured Launch.
+- [Listing & launch pricing](https://rightool.ai/md/listing-pricing.md): the three listing tiers and what each includes.
+- [Advertise & sponsorships](https://rightool.ai/md/advertise.md): labelled Featured placements; what is never for sale.
+- [About RighTool.ai](https://rightool.ai/md/about.md): what the directory is and how listings are made.
+- [Contact](https://rightool.ai/md/contact.md): corrections, listing questions, sponsorships (form composes a message; no email is published).
+- [Privacy policy](https://rightool.ai/md/privacy.md): no user accounts; personal data is never sold.
+- [Terms of use](https://rightool.ai/md/terms.md): directory terms; prices change, check the tool's own site.
+
+## Optional
+
+- [Sitemap](https://rightool.ai/sitemap.xml): every canonical HTML page with lastmod dates.
+- [Robots](https://rightool.ai/robots.txt): crawler policy — search/ai-input yes, ai-train no.
+- [Blog feed (Atom)](https://rightool.ai/blog/feed.xml): full-text blog feed.
+- [MCP server](https://rightool.ai/mcp): read-only Model Context Protocol endpoint (Streamable HTTP, no auth) with search_tools, get_tool_details, list_categories, list_guides, get_ranking_methodology, get_listing_options. Server card: https://rightool.ai/.well-known/mcp/server-card.json
+- [AI catalog](https://rightool.ai/.well-known/ai-catalog.json): agentic resource discovery manifest.
+- [Agent skills index](https://rightool.ai/.well-known/agent-skills/index.json): find-ai-tool and compare-ai-tools skills.
+- [API catalog](https://rightool.ai/.well-known/api-catalog): RFC 9727 linkset for the public data endpoints.

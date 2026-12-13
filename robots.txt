@@ -1,29 +1,118 @@
-User-agent: *
+# robots.txt — RighTool.ai
+# Policy: visible in Search and AI answers (search / ai-input = yes),
+# NOT used to train models (ai-train = no). Reviewed 2026-12-12.
+# Named groups ignore the "*" group (RFC 9309), so every token that
+# matters is named explicitly. There are no private paths to repeat:
+# the whole public site, including the read-only /mcp endpoint, is open
+# to search and answer crawlers.
+
+# --- AI training opt-out (shared token, IETF draft — forward-looking) ---
+User-agent: __usage_ai-training
+Disallow: /
+
+# --- Training / dataset crawlers: do not train on this site ---
+# OpenAI training
+User-agent: GPTBot
+Disallow: /
+
+# Anthropic training
+User-agent: ClaudeBot
+Disallow: /
+
+# Google Gemini training/grounding token (no effect on Search)
+User-agent: Google-Extended
+Disallow: /
+
+# Apple model-training token (Applebot search below stays allowed)
+User-agent: Applebot-Extended
+Disallow: /
+
+# Meta training / direct indexing
+User-agent: Meta-ExternalAgent
+Disallow: /
+
+# Common Crawl open dataset (feeds many models)
+User-agent: CCBot
+Disallow: /
+
+# ByteDance training
+User-agent: Bytespider
+Disallow: /
+
+# Amazon training (per Cloudflare managed-robots example)
+User-agent: Amazonbot
+Disallow: /
+
+# Cohere data-collection/training crawler; no search-citation surface, so ai-train=no means Disallow
+User-agent: Cohere-ai
+Disallow: /
+
+# Mistral training
+User-agent: MistralAI-Training
+Disallow: /
+
+# --- Search / answer crawlers: ALLOW (these make the site citable) ---
+# Google Search incl. AI Overviews / AI Mode
+User-agent: Googlebot
 Allow: /
 
-# AI crawlers and answer engines are welcome on this directory.
-User-agent: GPTBot
+# Bing / Copilot search
+User-agent: Bingbot
 Allow: /
-User-agent: ChatGPT-User
+
+# ChatGPT search
+User-agent: OAI-SearchBot
 Allow: /
-User-agent: ClaudeBot
+
+# Claude search index
+User-agent: Claude-SearchBot
 Allow: /
-User-agent: Claude-Web
-Allow: /
+
+# Perplexity search (not training)
 User-agent: PerplexityBot
 Allow: /
-User-agent: Google-Extended
+
+# Siri / Spotlight / Safari search
+User-agent: Applebot
 Allow: /
-User-agent: Applebot-Extended
+
+# Meta AI search / citations
+User-agent: Meta-WebIndexer
 Allow: /
-User-agent: Meta-ExternalAgent
+
+# DuckDuckGo AI answers
+User-agent: DuckAssistBot
 Allow: /
-User-agent: Cohere-ai
-Allow: /
+
+# You.com search / answers
 User-agent: YouBot
 Allow: /
 
-Sitemap: https://rightool.ai/sitemap.xml
+# Mistral search index
+User-agent: MistralAI-Index
+Allow: /
 
-Content-Signal: ai-train=no, search=yes, ai-input=yes
-Agentmap: https://rightool.ai/.well-known/ai-catalog.json
+# --- User-triggered fetchers: ALLOW ---
+# ChatGPT-User / Perplexity-User generally ignore robots.txt; listing
+# them documents intent. Claude-User honours the rules.
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+User-agent: Perplexity-User
+Allow: /
+
+# --- Everyone else ---
+User-agent: *
+Allow: /
+
+# Content Signals: search=yes (index + show in search results),
+# ai-input=yes (use as input/grounding for AI answers),
+# ai-train=no (do not train or fine-tune on this content).
+# A use-preference record, not enforcement — the Disallow groups above
+# are the fetch-level control.
+Content-Signal: search=yes, ai-input=yes, ai-train=no
+
+Sitemap: https://rightool.ai/sitemap.xml
