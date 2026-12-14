@@ -160,7 +160,7 @@ Base URL: https://rightool.ai/
 - [Listing & launch pricing](https://rightool.ai/md/listing-pricing.md): the three listing tiers and what each includes.
 - [Advertise & sponsorships](https://rightool.ai/md/advertise.md): labelled Featured placements; what is never for sale.
 - [About RighTool.ai](https://rightool.ai/md/about.md): what the directory is and how listings are made.
-- [Contact](https://rightool.ai/md/contact.md): corrections, listing questions, sponsorships (form composes a message; no email is published).
+- [Contact](https://rightool.ai/md/contact.md): corrections, listing questions, sponsorships; email iamseoagency@gmail.com or use the form (submissions are emailed to the editors).
 - [Privacy policy](https://rightool.ai/md/privacy.md): no user accounts; personal data is never sold.
 - [Terms of use](https://rightool.ai/md/terms.md): directory terms; prices change, check the tool's own site.
 

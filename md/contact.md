@@ -3,14 +3,18 @@ title: "Contact RighTool | RighTool.ai"
 canonical: https://rightool.ai/contact
 markdown: https://rightool.ai/md/contact.md
 lastmod: 2026-12-14
-description: "Use the form on the contact page to write to the editors — pick the topic that fits and include the details we need to act on it. The form prepares your message as text you can copy or download; nothing is sent from the page itself, and no contact email address is published on this site."
+description: "Email the editors at iamseoagency@gmail.com, or use the form on the contact page — pick the topic that fits and include the details we need to act on it. Form submissions are emailed straight to the editors."
 ---
 
 # Contact RighTool
 
 Canonical: https://rightool.ai/contact · Markdown: https://rightool.ai/md/contact.md
 
-Use the form on the contact page to write to the editors — pick the topic that fits and include the details we need to act on it. The form prepares your message as text you can copy or download; nothing is sent from the page itself, and no contact email address is published on this site.
+Email the editors at iamseoagency@gmail.com, or use the form on the contact page — pick the topic that fits and include the details we need to act on it. Form submissions are emailed straight to the editors.
+
+## Email
+
+The editors read [iamseoagency@gmail.com](mailto:iamseoagency@gmail.com). The [contact form](https://rightool.ai/contact) delivers to the same inbox.
 
 ## Listing corrections
 

@@ -24,4 +24,4 @@ Prices are one-time payments in US dollars. The free listing has no renewal and 
 
 ## How to submit
 
-Use the submission form on the [Submit page](https://rightool.ai/submit): tool name, website, category, pricing model (Free / Freemium / Paid), one line describing the job it does, optional notes for the editors, and a contact email. Submitting doesn't guarantee a listing — every tool is reviewed against the same bar, paid tier or not. See [how we rank](https://rightool.ai/how-we-rank) and [listing & launch pricing](https://rightool.ai/listing-pricing).
+Use the submission form on the [Submit page](https://rightool.ai/submit): tool name, website, category, pricing model (Free / Freemium / Paid), one line describing the job it does, optional notes for the editors, and a contact email. Submissions are emailed to the editors at [iamseoagency@gmail.com](mailto:iamseoagency@gmail.com). Submitting doesn't guarantee a listing — every tool is reviewed against the same bar, paid tier or not. See [how we rank](https://rightool.ai/how-we-rank) and [listing & launch pricing](https://rightool.ai/listing-pricing).

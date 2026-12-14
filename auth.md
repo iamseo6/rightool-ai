@@ -28,4 +28,4 @@ No credentials are used. All public resources below are openly accessible withou
 
 ## Contact
 
-For listing or sponsorship questions, use the Submit page (https://rightool.ai/submit) or the Contact page (https://rightool.ai/contact). Those forms prepare a message for the site owner; they do not send from the page.
+For listing or sponsorship questions, email iamseoagency@gmail.com, or use the Submit page (https://rightool.ai/submit) or the Contact page (https://rightool.ai/contact). Form submissions are emailed to the editors at that address.

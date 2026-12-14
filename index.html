@@ -32,7 +32,7 @@
     <script type="application/ld+json">
     {"@context":"https://schema.org","@graph":[
       {"@type":"WebSite","@id":"https://rightool.ai/#website","url":"https://rightool.ai/","name":"RighTool.ai","description":"What is the best AI tool for the job? A curated directory of 75 AI tools across 10 categories, organised by the job you need done, with honest pros, cons and pricing.","publisher":{"@id":"https://rightool.ai/#org"}},
-      {"@type":"Organization","@id":"https://rightool.ai/#org","name":"RighTool.ai","url":"https://rightool.ai/","logo":"https://rightool.ai/favicon.svg","slogan":"Find the right AI tool for the job."}
+      {"@type":"Organization","@id":"https://rightool.ai/#org","name":"RighTool.ai","url":"https://rightool.ai/","logo":"https://rightool.ai/favicon.svg","slogan":"Find the right AI tool for the job.","email":"iamseoagency@gmail.com","contactPoint":{"@type":"ContactPoint","email":"iamseoagency@gmail.com","contactType":"customer support","url":"https://rightool.ai/contact"}}
     ]}
     </script>
     <!-- Google Analytics (GA4) — Measurement ID: G-HQ93036WSC.
@@ -2638,6 +2638,23 @@
       + '</div></div>';
     }
 
+    /* ---------- FORM DELIVERY ---------- */
+    var CONTACT_EMAIL = 'iamseoagency@gmail.com';
+    function sendToEditors(payload){
+      return fetch('https://formsubmit.co/ajax/' + CONTACT_EMAIL, {
+        method:'POST',
+        headers:{'Content-Type':'application/json', 'Accept':'application/json'},
+        body: JSON.stringify(payload)
+      }).then(function(r){
+        return r.json().catch(function(){ return {}; }).then(function(d){
+          if (!r.ok || !(d.success === true || d.success === 'true')){
+            throw new Error((d && d.message) || 'Form delivery failed');
+          }
+          return d;
+        });
+      });
+    }
+
     /* ---------- SUBMIT ---------- */
     var selectedTier = 'Fast-Track Review — $49';
     function viewSubmit(){
@@ -2658,18 +2675,20 @@
       +   '<div class="tier hot"><span class="flag">Most popular</span><div class="t-name">Fast-Track Review</div><div class="t-price">$49<small> one-time</small></div><p class="t-sub">Skip the queue</p><ul><li>Everything in Free Listing</li><li>Reviewed and live within 48 hours</li><li>Category placement checked by a human editor</li><li>One revision round included</li></ul><button type="button" data-tier="Fast-Track Review — $49">Choose Fast-Track</button></div>'
       +   '<div class="tier"><div class="t-name">Featured Launch</div><div class="t-price">$347<small> one-time</small></div><p class="t-sub">Launch with a spotlight</p><ul><li>Everything in Fast-Track Review</li><li>30 days in the labelled Featured slot on the homepage</li><li>Mention in the weekly newsletter</li><li>Clearly labelled as a paid placement, always</li></ul><button type="button" data-tier="Featured Launch — $347">Choose Featured Launch</button></div>'
       + '</div>'
-      + '<div class="submit-form"><h2>Listing details</h2><p style="color:var(--muted);font-size:14.5px;margin-top:6px">Draft form for launch — tell us about the tool and we\u2019ll take it from there.</p>'
+      + '<div class="submit-form"><h2>Listing details</h2><p style="color:var(--muted);font-size:14.5px;margin-top:6px">Tell us about the tool and your submission is emailed straight to the editors.</p>'
       + '<form id="submitForm" toolname="submit_tool" tooldescription="Submit an AI tool to the RighTool.ai directory for editorial review and listing. Provide the tool name, website, category, pricing model, a one-line description of the job it does, optional notes for the editors, and a contact email."><div class="f-grid">'
-      +   '<div><label for="fName">Tool name *</label><input id="fName" required placeholder="e.g. ClipSmith" toolparamdescription="The name of the AI tool being submitted" /></div>'
-      +   '<div><label for="fUrl">Website *</label><input id="fUrl" required type="url" placeholder="https://…" toolparamdescription="The official website URL of the tool" /></div>'
-      +   '<div><label for="fCat">Category *</label><select id="fCat" toolparamdescription="The category that best fits the tool">' + CATEGORIES.map(function(c){return '<option value="' + c.slug + '">' + esc(c.name) + '</option>';}).join('') + '</select></div>'
-      +   '<div><label for="fPrice">Pricing model *</label><select id="fPrice" toolparamdescription="The pricing model of the tool: Free, Freemium, or Paid"><option>Free</option><option selected>Freemium</option><option>Paid</option></select></div>'
-      +   '<div class="full"><label for="fTag">One line: what job does it do? *</label><input id="fTag" required placeholder="e.g. Turns support tickets into a searchable help centre" toolparamdescription="One line describing the job the tool does or the problem it solves" /></div>'
-      +   '<div class="full"><label for="fDesc">Anything we should know?</label><textarea id="fDesc" rows="3" placeholder="Free plan limits, standout feature, who it\u2019s for…" toolparamdescription="Optional notes for the editors: free plan limits, standout feature, and who the tool is for"></textarea></div>'
-      +   '<div><label for="fEmail">Your email *</label><input id="fEmail" required type="email" placeholder="you@company.com" toolparamdescription="Contact email for follow-up about the submission and review" /></div>'
-      +   '<div><label for="fTier">Selected tier</label><input id="fTier" readonly /></div>'
+      +   '<div><label for="fName">Tool name *</label><input id="fName" name="tool_name" required placeholder="e.g. ClipSmith" toolparamdescription="The name of the AI tool being submitted" /></div>'
+      +   '<div><label for="fUrl">Website *</label><input id="fUrl" name="website" required type="url" placeholder="https://…" toolparamdescription="The official website URL of the tool" /></div>'
+      +   '<div><label for="fCat">Category *</label><select id="fCat" name="category" toolparamdescription="The category that best fits the tool">' + CATEGORIES.map(function(c){return '<option value="' + c.slug + '">' + esc(c.name) + '</option>';}).join('') + '</select></div>'
+      +   '<div><label for="fPrice">Pricing model *</label><select id="fPrice" name="pricing_model" toolparamdescription="The pricing model of the tool: Free, Freemium, or Paid"><option>Free</option><option selected>Freemium</option><option>Paid</option></select></div>'
+      +   '<div class="full"><label for="fTag">One line: what job does it do? *</label><input id="fTag" name="tagline" required placeholder="e.g. Turns support tickets into a searchable help centre" toolparamdescription="One line describing the job the tool does or the problem it solves" /></div>'
+      +   '<div class="full"><label for="fDesc">Anything we should know?</label><textarea id="fDesc" name="notes" rows="3" placeholder="Free plan limits, standout feature, who it\u2019s for…" toolparamdescription="Optional notes for the editors: free plan limits, standout feature, and who the tool is for"></textarea></div>'
+      +   '<div><label for="fEmail">Your email *</label><input id="fEmail" name="email" required type="email" placeholder="you@company.com" toolparamdescription="Contact email for follow-up about the submission and review" /></div>'
+      +   '<div><label for="fTier">Selected tier</label><input id="fTier" name="tier" readonly /></div>'
+      +   '<input type="text" name="_honey" id="fHoney" style="display:none" tabindex="-1" autocomplete="off" aria-hidden="true" />'
       + '</div><button class="send" type="submit">Submit for review</button>'
-      + '<p style="font-size:13px;color:var(--muted);margin-top:12px">Submitting doesn\u2019t guarantee a listing — every tool is reviewed against the same bar, paid tier or not.</p></form>'
+      + '<p style="font-size:13px;color:var(--muted);margin-top:12px">Submitting doesn\u2019t guarantee a listing — every tool is reviewed against the same bar, paid tier or not.</p>'
+      + '<p style="font-size:13px;color:var(--muted);margin-top:8px">Privacy: your submission is emailed to the RighTool editors at <a href="mailto:' + CONTACT_EMAIL + '">' + CONTACT_EMAIL + '</a> (delivered via FormSubmit). It is not a newsletter signup.</p></form>'
       + '<div class="form-done hidden" id="submitDone" style="margin-top:18px"></div>'
       + '</div></div>';
 
@@ -2686,13 +2705,38 @@
       });
       document.getElementById('submitForm').addEventListener('submit', function(e){
         e.preventDefault();
+        var form = e.target;
         var name = document.getElementById('fName').value.trim();
+        var email = document.getElementById('fEmail').value.trim();
         var done = document.getElementById('submitDone');
-        done.innerHTML = 'Thanks — <b>' + esc(name || 'your tool') + '</b> is in the ' + esc(selectedTier.split(' — ')[0]) + ' queue. We\u2019ll email you at the address you gave us when the review is done.';
+        var btn = form.querySelector('button.send');
+        if (btn){ btn.disabled = true; btn.textContent = 'Sending…'; }
+        done.innerHTML = 'Sending your submission to the editors…';
         done.classList.remove('hidden');
-        done.scrollIntoView({behavior:'smooth', block:'center'});
-        e.target.reset();
-        tierInput.value = selectedTier;
+        sendToEditors({
+          tool_name: name,
+          website: document.getElementById('fUrl').value.trim(),
+          category: document.getElementById('fCat').value,
+          pricing_model: document.getElementById('fPrice').value,
+          tagline: document.getElementById('fTag').value.trim(),
+          notes: document.getElementById('fDesc').value.trim(),
+          email: email,
+          tier: selectedTier,
+          _subject: 'RighTool.ai tool submission — ' + (name || 'unnamed tool') + ' (' + selectedTier + ')',
+          _template: 'table',
+          _captcha: 'false',
+          _replyto: email,
+          _honey: document.getElementById('fHoney').value
+        }).then(function(){
+          done.innerHTML = 'Thanks — <b>' + esc(name || 'your tool') + '</b> is in the ' + esc(selectedTier.split(' — ')[0]) + ' queue. We\u2019ll email you at the address you gave us when the review is done.';
+          form.reset();
+          tierInput.value = selectedTier;
+        }).catch(function(){
+          done.innerHTML = 'Sorry — your submission could not be delivered from this page. Please email the details to <a href="mailto:' + CONTACT_EMAIL + '">' + CONTACT_EMAIL + '</a> so nothing is lost.';
+        }).then(function(){
+          if (btn){ btn.disabled = false; btn.textContent = 'Submit for review'; }
+          done.scrollIntoView({behavior:'smooth', block:'center'});
+        });
       });
     }
 
@@ -2852,8 +2896,8 @@
         path:'/contact', schemaType:'ContactPage',
         title:'Contact RighTool',
         metaTitle:'Contact RighTool.ai \u2014 Corrections, Listings & Sponsorships | RighTool.ai',
-        metaDesc:'Get in touch with the RighTool editors: report a wrong price or stale listing, ask about a tool submission, or enquire about labelled sponsorship placements.',
-        sub:'Use the form below to write to the editors \u2014 pick the topic that fits and include the details we need to act on it.',
+        metaDesc:'Get in touch with the RighTool editors: report a wrong price or stale listing, ask about a tool submission, or enquire about labelled sponsorship placements. Email iamseoagency@gmail.com or use the form.',
+        sub:'Email the editors at <a href="mailto:iamseoagency@gmail.com">iamseoagency@gmail.com</a>, or use the form below \u2014 pick the topic that fits and include the details we need to act on it.',
         body: '<div class="prose">'
           + '<h2>Listing corrections</h2>'
           + '<p>Prices and features change constantly, and a stale listing helps nobody. If a price, plan or feature on any tool page is wrong or out of date, use the form below, choose <b>Correction</b>, and include the tool\u2019s name and what changed \u2014 corrections are always free.</p>'
@@ -2865,7 +2909,7 @@
           + '<p>Questions about how we rank, a tool you think we\u2019ve missed, or feedback on the directory itself: the <a href="/how-we-rank">How we rank</a> page covers our methodology, and the form below \u2014 topic <b>General</b> \u2014 covers everything else.</p>'
           + '</div>'
           + '<div class="submit-form" id="contactFormWrap"><h2>Send us a message</h2>'
-          + '<p style="color:var(--muted);font-size:14.5px;margin-top:6px">Fill this in and we\u2019ll prepare your message as text you can copy or download — nothing is sent from this page, and we do not publish a contact email address yet, so keep the prepared text until a destination is listed here.</p>'
+          + '<p style="color:var(--muted);font-size:14.5px;margin-top:6px">Fill this in and your message is emailed straight to the editors at <a href="mailto:' + CONTACT_EMAIL + '">' + CONTACT_EMAIL + '</a>. Prefer your own mail app? Email that address directly.</p>'
           + '<form id="contactForm"><div class="f-grid">'
           +   '<div><label for="cName">Your name *</label><input id="cName" name="name" required autocomplete="name" placeholder="Your name" /></div>'
           +   '<div><label for="cEmail">Your email *</label><input id="cEmail" name="email" required type="email" autocomplete="email" placeholder="you@example.com" /></div>'
@@ -2876,10 +2920,12 @@
           +     '<option value="General" selected>General</option>'
           +   '</select></div>'
           +   '<div class="full"><label for="cMessage">Message *</label><textarea id="cMessage" name="message" required rows="6" placeholder="Include the tool name and page link if you\u2019re reporting a correction, or the details of your enquiry\u2026"></textarea></div>'
-          + '</div><button class="send" type="submit">Prepare my message</button>'
-          + '<p style="font-size:13px;color:var(--muted);margin-top:12px">Submitting prepares a copy for you below \u2014 it does not send anything from this page.</p></form>'
+          +   '<input type="text" name="_honey" id="cHoney" style="display:none" tabindex="-1" autocomplete="off" aria-hidden="true" />'
+          + '</div><button class="send" type="submit">Send message</button>'
+          + '<p class="form-done hidden" id="cSendStatus" role="status" aria-live="polite" style="margin-top:14px"></p>'
+          + '<p style="font-size:13px;color:var(--muted);margin-top:12px">Privacy: your submission is emailed to the RighTool editors at <a href="mailto:' + CONTACT_EMAIL + '">' + CONTACT_EMAIL + '</a> (delivered via FormSubmit). It is not a newsletter signup.</p></form>'
           + '<div class="contact-result hidden" id="contactResult">'
-          +   '<div class="form-done">Your message is ready to copy</div>'
+          +   '<div class="form-done" id="cResultHead">Your message is ready to copy</div>'
           +   '<label for="cComposed">Your composed message</label>'
           +   '<textarea id="cComposed" readonly rows="10" aria-describedby="cCopyStatus"></textarea>'
           +   '<div class="contact-actions">'
@@ -2887,7 +2933,7 @@
           +     '<a id="cDownload" href="#" download="rightool-contact-message.txt">Download .txt</a>'
           +     '<span class="contact-copy-status" id="cCopyStatus" role="status" aria-live="polite"></span>'
           +   '</div>'
-          +   '<p style="font-size:13px;color:var(--muted);margin-top:12px">Keep the copied or downloaded text and send it through your usual email or channel \u2014 that way your message is never silently lost.</p>'
+          +   '<p style="font-size:13px;color:var(--muted);margin-top:12px">Send the copied or downloaded text to <a href="mailto:' + CONTACT_EMAIL + '">' + CONTACT_EMAIL + '</a> \u2014 that way your message is never silently lost.</p>'
           + '</div>'
           + '</div>'
       });
@@ -2909,6 +2955,8 @@
         var result = document.getElementById('contactResult');
         var box = document.getElementById('cComposed');
         var status = document.getElementById('cCopyStatus');
+        var sendStatus = document.getElementById('cSendStatus');
+        var btn = contactForm.querySelector('button.send');
         box.value = composed;
         if (status) status.textContent = '';
         var download = document.getElementById('cDownload');
@@ -2921,8 +2969,31 @@
           download.setAttribute('href', 'data:text/plain;charset=utf-8,' + encodeURIComponent(composed));
         }
         download.setAttribute('download', 'rightool-contact-message.txt');
-        result.classList.remove('hidden');
-        result.scrollIntoView({behavior:'smooth', block:'center'});
+        if (btn){ btn.disabled = true; btn.textContent = 'Sending…'; }
+        if (sendStatus){ sendStatus.textContent = 'Sending your message to the editors…'; sendStatus.classList.remove('hidden'); }
+        sendToEditors({
+          name: name,
+          email: email,
+          topic: topic,
+          message: message,
+          _subject: 'RighTool.ai contact — ' + topic,
+          _template: 'table',
+          _captcha: 'false',
+          _replyto: email,
+          _honey: document.getElementById('cHoney').value
+        }).then(function(){
+          if (sendStatus) sendStatus.textContent = 'Message sent — thanks. We\u2019ll reply to the email address you gave us.';
+          result.classList.add('hidden');
+          contactForm.reset();
+        }).catch(function(){
+          if (sendStatus) sendStatus.innerHTML = 'Sorry — your message could not be delivered from this page. Copy or download it below and email it to <a href="mailto:' + CONTACT_EMAIL + '">' + CONTACT_EMAIL + '</a> so nothing is lost.';
+          var head = document.getElementById('cResultHead');
+          if (head) head.textContent = 'Your message is ready to copy';
+          result.classList.remove('hidden');
+          result.scrollIntoView({behavior:'smooth', block:'center'});
+        }).then(function(){
+          if (btn){ btn.disabled = false; btn.textContent = 'Send message'; }
+        });
       });
       var copyBtn = document.getElementById('cCopy');
       if (copyBtn){
@@ -3078,10 +3149,10 @@
         title:'Privacy policy',
         metaTitle:'Privacy Policy | RighTool.ai',
         metaDesc:'How RighTool.ai handles information: no user accounts, no selling personal data, and the details you send us are used only to review listings and reply to you.',
-        sub:'Last updated Dec 12, 2026. Short version: this site has no user accounts and we never sell personal data.',
+        sub:'Last updated Dec 14, 2026. Short version: this site has no user accounts and we never sell personal data.',
         body: '<div class="prose">'
           + '<h2>Information you give us</h2>'
-          + '<p>RighTool is a directory, not a service you sign up for \u2014 there are no accounts and no passwords. The only personal information we receive is what you choose to send us: the details in a tool submission (such as your name, email and your tool\u2019s website) through the contact page.</p>'
+          + '<p>RighTool is a directory, not a service you sign up for \u2014 there are no accounts and no passwords. The only personal information we receive is what you choose to send us: the details in a tool submission or a contact-form message (such as your name, email and your tool\u2019s website). Form submissions on this site are delivered to the editors by email via FormSubmit, a third-party form-delivery service, and land in our inbox at iamseoagency@gmail.com. Sending a form is not a newsletter signup, and newsletter sign-ups are not open yet.</p>'
           + '<h2>How we use it</h2>'
           + '<p>Submission details are used to review and manage your listing, and to reply to you about it. That\u2019s all \u2014 we don\u2019t build profiles, and we don\u2019t use your information to rank, promote or demote any tool.</p>'
           + '<h2>What we never do</h2>'

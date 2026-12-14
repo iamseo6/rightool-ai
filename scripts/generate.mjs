@@ -4,7 +4,8 @@
 // Source of truth: index.html inline data (CATEGORIES / TOOLS / ROUNDUPS /
 // POSTS). Re-run after ANY content change to index.html, then commit the
 // regenerated outputs together with index.html. Nothing here invents facts:
-// no affiliate URLs, no contact email, no author, no new prices.
+// no affiliate URLs, no author, no new prices. Contact email
+// iamseoagency@gmail.com published on /contact (Rami, Dec 14, 2026).
 //
 // Usage:
 //   node scripts/generate.mjs [--index path/to/index.html] [--out dir]
@@ -90,7 +91,7 @@ const blogUpdated = maxDate(POSTS.map(p => p.updated || p.date));
 const STATIC_ORDER = ['/submit', '/how-we-rank', '/free-ai-tools', '/freemium-ai-tools',
   '/listing-pricing', '/advertise', '/all-categories', '/about', '/contact', '/privacy', '/terms'];
 // Privacy updated Dec 12, 2026; terms carry stated Oct 26, 2026 in-page.
-const STATIC_LASTMOD = { '/privacy': '2026-12-12', '/terms': '2026-10-26' };
+const STATIC_LASTMOD = { '/privacy': '2026-12-14', '/contact': '2026-12-14', '/submit': '2026-12-14', '/terms': '2026-10-26' };
 function mdPathFor(p) { return p === '/' ? '/index.md' : '/md' + p + '.md'; }
 const routes = [];
 const addRoute = (p, kind, lastmod, ref) => routes.push({ path: p, kind, lastmod, ref, md: mdPathFor(p) });
@@ -482,7 +483,7 @@ function llmsTxt() {
     ['/listing-pricing', 'Listing & launch pricing', 'the three listing tiers and what each includes'],
     ['/advertise', 'Advertise & sponsorships', 'labelled Featured placements; what is never for sale'],
     ['/about', 'About RighTool.ai', 'what the directory is and how listings are made'],
-    ['/contact', 'Contact', 'corrections, listing questions, sponsorships (form composes a message; no email is published)'],
+    ['/contact', 'Contact', 'corrections, listing questions, sponsorships; email iamseoagency@gmail.com or use the form (submissions are emailed to the editors)'],
     ['/privacy', 'Privacy policy', 'no user accounts; personal data is never sold'],
     ['/terms', 'Terms of use', 'directory terms; prices change, check the tool\'s own site'],
   ];
@@ -586,7 +587,7 @@ function vercelJson() {
     "style-src 'self' 'unsafe-inline' https://fonts.googleapis.com",
     "font-src 'self' https://fonts.gstatic.com data:",
     "img-src 'self' data: https://www.google.com https://www.google-analytics.com",
-    "connect-src 'self' https://www.google-analytics.com https://*.google-analytics.com https://analytics.google.com https://*.analytics.google.com https://www.googletagmanager.com",
+    "connect-src 'self' https://www.google-analytics.com https://*.google-analytics.com https://analytics.google.com https://*.analytics.google.com https://www.googletagmanager.com https://formsubmit.co",
     "form-action 'self'",
     "base-uri 'self'",
     "object-src 'none'",

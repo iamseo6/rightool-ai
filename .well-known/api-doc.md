@@ -17,4 +17,4 @@ Read-only public data endpoints for the RighTool.ai AI tools directory. No authe
 
 ## Notes
 
-There are no write endpoints, no protected endpoints, and no health endpoint beyond the public pages themselves. For listing or sponsorship questions, use https://rightool.ai/submit or https://rightool.ai/contact.
+There are no write endpoints, no protected endpoints, and no health endpoint beyond the public pages themselves. For listing or sponsorship questions, email iamseoagency@gmail.com, or use https://rightool.ai/submit or https://rightool.ai/contact (form submissions are emailed to the editors).

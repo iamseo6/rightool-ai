@@ -183,8 +183,8 @@ function renderRoute(route) {
         byId('priceChips').children.map(serializeEl).join('') + '</div>', 'priceChips');
   }
   if (registry.has('fTier') && byId('fTier').value) {
-    splice('<input id="fTier" readonly />',
-      '<input id="fTier" readonly value="' + escAttr(byId('fTier').value) + '" />', 'fTier');
+    splice('<input id="fTier" name="tier" readonly />',
+      '<input id="fTier" name="tier" readonly value="' + escAttr(byId('fTier').value) + '" />', 'fTier');
     const picked = (tierStubs || []).find(b => b._class.has('pick-on'));
     if (picked) splice('<button type="button" data-tier="' + picked.dataset.tier + '">',
       '<button type="button" class="pick-on" data-tier="' + picked.dataset.tier + '">', 'tier pick-on');
