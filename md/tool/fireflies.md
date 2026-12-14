@@ -1,8 +1,8 @@
 ---
-title: "Fireflies.ai — What It Does, Pricing, Pros & Cons | RighTool.ai"
+title: "What Is Fireflies.ai Best For? Pricing, Pros & Cons | RighTool.ai"
 canonical: https://rightool.ai/tool/fireflies
 markdown: https://rightool.ai/md/tool/fireflies.md
-lastmod: 2026-12-12
+lastmod: 2026-12-14
 description: "What is Fireflies.ai best for? Sales and customer teams that live in their CRM. AI meeting notetaker that plugs notes straight into your CRM. Pricing: Freemium — Free tier · Pro from $10/mo billed yearly."
 ---
 
@@ -70,8 +70,8 @@ Pick Fireflies.ai over Otter when meetings feed a CRM: summaries, tasks and call
 ## Also in Productivity
 
 - [Otter.ai](https://rightool.ai/tool/otter): Meeting transcription with live notes, summaries and action items (Freemium — Free tier · Pro from $10/mo billed yearly)
-- [Notion AI](https://rightool.ai/tool/notion-ai): AI that searches, summarises and drafts across your Notion workspace (Paid — Included in Business plans · add-on on lower tiers)
 - [Motion](https://rightool.ai/tool/motion): AI calendar that schedules your tasks around your meetings automatically (Paid — From $19/mo billed yearly)
+- [Gamma](https://rightool.ai/tool/gamma): Generate polished presentations, documents and sites from a prompt (Freemium — Free credits · Plus removes branding and adds AI volume)
 
 ## Guides featuring Fireflies.ai
 

@@ -1,9 +1,9 @@
 ---
-title: "What is the best AI video tool for creating and editing? (6 Curated Picks) | RighTool.ai"
+title: "What is the best AI video tool for creating and editing? (9 Curated Picks) | RighTool.ai"
 canonical: https://rightool.ai/category/video
 markdown: https://rightool.ai/md/category/video.md
-lastmod: 2026-12-12
-description: "What is the best AI video tool for creating and editing? Compare 6 curated video tools with honest pros, cons and real pricing."
+lastmod: 2026-12-14
+description: "What is the best AI video tool for creating and editing? Compare 9 curated video tools with honest pros, cons and real pricing."
 ---
 
 # What is the best AI video tool for creating and editing?
@@ -12,7 +12,7 @@ Canonical: https://rightool.ai/category/video · Markdown: https://rightool.ai/m
 
 Video tools cover a pipeline, not one job: generating shots, editing talking video, cutting long recordings into shorts, and presenting without a camera. The trade-off is generation versus editing versus repurposing — the best pick depends on whether you start from a prompt, a recording, or a script.
 
-**What to avoid:** Avoid buying generation credits before you know your bottleneck. If you record every week, transcript editing and clipping usually save more time than generating footage you still have to edit. Compare the 6 curated picks below, filter the [full directory](https://rightool.ai/directory) by pricing, or start from [free AI tools](https://rightool.ai/free-ai-tools) if budget decides it.
+**What to avoid:** Avoid buying generation credits before you know your bottleneck. If you record every week, transcript editing and clipping usually save more time than generating footage you still have to edit. Compare the 9 curated picks below, filter the [full directory](https://rightool.ai/directory) by pricing, or start from [free AI tools](https://rightool.ai/free-ai-tools) if budget decides it.
 
 ## The picks
 
@@ -24,6 +24,9 @@ Video tools cover a pipeline, not one job: generating shots, editing talking vid
 | [HeyGen](https://rightool.ai/tool/heygen) | Realistic AI avatar videos and automatic video translation | Freemium — Free credits · Creator from $29/mo |
 | [Synthesia](https://rightool.ai/tool/synthesia) | Enterprise AI avatar videos for training and internal comms | Paid — Starter from $22/mo billed yearly |
 | [CapCut](https://rightool.ai/tool/capcut) | Free, friendly video editor with strong AI captions and cleanup tools | Freemium — Free editor · Pro adds effects, storage and AI extras |
+| [Pika](https://rightool.ai/tool/pika) | Short AI clips from many models on one credit balance | Freemium — Free credit packs · Starter US$8/mo billed yearly |
+| [Luma (formerly Dream Machine)](https://rightool.ai/tool/luma-dream-machine) | Ray video models in an agent-assisted creative workspace | Paid — No free plan listed · Plus US$25/mo billed yearly |
+| [Kling AI](https://rightool.ai/tool/kling-ai) | Low entry price for capable video and image generation | Freemium — Free Basic · Standard renews at US$8.80/mo |
 
 ### [Runway](https://rightool.ai/tool/runway)
 
@@ -61,6 +64,24 @@ Synthesia is the corporate standard for avatar video: a large library of stock p
 
 ByteDance’s editor is what most short-form creators actually use: a free, fast editor on phone, desktop and web with auto-captions, background removal, script-to-video and a deep template library. The core editor is free; a Pro tier adds storage, effects and more AI features.
 
+### [Pika](https://rightool.ai/tool/pika)
+
+**Best for:** Creators making short social or ad clips who want model choice.
+
+Pika is a credit-based platform for short AI video, images and audio, mixing its own models with partner models such as Seedance, Kling and Veo. Every plan can access all models; what changes is monthly credits, parallelism and commercial rights. The free plan has no monthly credits — you buy credit packs — and free output is not licensed for commercial use.
+
+### [Luma (formerly Dream Machine)](https://rightool.ai/tool/luma-dream-machine)
+
+**Best for:** Filmmakers and advertisers who want cinematic clips with directorial controls.
+
+Luma's consumer workspace — launched as Dream Machine and now centred on its Ray video models — generates and modifies video from text, images and existing footage, with keyframe direction, reframing and HDR output options. Plans include Luma's own models plus third-party image, video and audio models on a monthly credit pool. Note the naming shift: current models are Ray, and Dream Machine is the older brand.
+
+### [Kling AI](https://rightool.ai/tool/kling-ai)
+
+**Best for:** Creators who want commercial-use AI video at a low starting price.
+
+Kling AI generates video and images on a monthly credit subscription, with a free Basic tier and paid plans that add commercial use, watermark removal and higher resolutions. Its pricing layers introductory offers over renewal prices, so the figure that matters is the 'then' price after the first term. Credits expire about a month after issue, which rewards steady use.
+
 ## Guides & comparisons
 
 - [What are the best AI tools for YouTube creators? Edit less, publish more](https://rightool.ai/blog/best-ai-tools-for-youtube-creators)
@@ -74,7 +95,7 @@ Start with Runway, Descript, Opus Clip. Avoid buying generation credits before y
 
 ### Are there free video AI tools?
 
-Yes — 5 of the 6 tools in this category are free or have a free tier. Every card shows the pricing model before you click through.
+Yes — 7 of the 9 tools in this category are free or have a free tier. Every card shows the pricing model before you click through.
 
 ### How does RighTool rank video tools?
 
@@ -82,12 +103,12 @@ Editorially, on merit for the job: output quality, honest pricing, and whether w
 
 ## Other categories
 
-- [Chatbots & Assistants](https://rightool.ai/category/chatbots) — Ask, brainstorm, reason (5 tools)
-- [Writing](https://rightool.ai/category/writing) — Drafts, editing, polish (4 tools)
-- [Image Generation](https://rightool.ai/category/image) — Art, photos, graphics (5 tools)
-- [Audio & Voice](https://rightool.ai/category/audio) — Voices, music, sound (4 tools)
-- [Coding](https://rightool.ai/category/coding) — Write and ship code (4 tools)
-- [Productivity](https://rightool.ai/category/productivity) — Meetings, notes, decks (5 tools)
-- [Marketing](https://rightool.ai/category/marketing) — Copy, ads, SEO (4 tools)
-- [Design](https://rightool.ai/category/design) — Interfaces, logos, sites (4 tools)
-- [Business & Automation](https://rightool.ai/category/business) — Workflows, CRM, ops (4 tools)
+- [Chatbots & Assistants](https://rightool.ai/category/chatbots) — Ask, brainstorm, reason (9 tools)
+- [Writing](https://rightool.ai/category/writing) — Drafts, editing, polish (6 tools)
+- [Image Generation](https://rightool.ai/category/image) — Art, photos, graphics (8 tools)
+- [Audio & Voice](https://rightool.ai/category/audio) — Voices, music, sound (7 tools)
+- [Coding](https://rightool.ai/category/coding) — Write and ship code (7 tools)
+- [Productivity](https://rightool.ai/category/productivity) — Meetings, notes, decks (8 tools)
+- [Marketing](https://rightool.ai/category/marketing) — Copy, ads, SEO (7 tools)
+- [Design](https://rightool.ai/category/design) — Interfaces, logos, sites (7 tools)
+- [Business & Automation](https://rightool.ai/category/business) — Workflows, CRM, ops (7 tools)

@@ -1,8 +1,8 @@
 ---
-title: "Motion — What It Does, Pricing, Pros & Cons | RighTool.ai"
+title: "What Is Motion Best For? Pricing, Pros & Cons | RighTool.ai"
 canonical: https://rightool.ai/tool/motion
 markdown: https://rightool.ai/md/tool/motion.md
-lastmod: 2026-12-12
+lastmod: 2026-12-14
 description: "What is Motion best for? Busy operators whose task list never survives contact with their calendar. AI calendar that schedules your tasks around your meetings automatically. Pricing: Paid — From $19/mo billed yearly."
 ---
 
@@ -70,5 +70,5 @@ Pick Motion over a notes-and-docs tool like Notion AI when the problem is time, 
 ## Also in Productivity
 
 - [Notion AI](https://rightool.ai/tool/notion-ai): AI that searches, summarises and drafts across your Notion workspace (Paid — Included in Business plans · add-on on lower tiers)
-- [Otter.ai](https://rightool.ai/tool/otter): Meeting transcription with live notes, summaries and action items (Freemium — Free tier · Pro from $10/mo billed yearly)
-- [Fireflies.ai](https://rightool.ai/tool/fireflies): AI meeting notetaker that plugs notes straight into your CRM (Freemium — Free tier · Pro from $10/mo billed yearly)
+- [Gamma](https://rightool.ai/tool/gamma): Generate polished presentations, documents and sites from a prompt (Freemium — Free credits · Plus removes branding and adds AI volume)
+- [Granola](https://rightool.ai/tool/granola): Bot-free AI notepad for meetings (Freemium — Free Basic · Business US$14/user/mo)

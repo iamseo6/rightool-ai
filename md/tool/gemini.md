@@ -1,8 +1,8 @@
 ---
-title: "Gemini — What It Does, Pricing, Pros & Cons | RighTool.ai"
+title: "What Is Gemini Best For? Pricing, Pros & Cons | RighTool.ai"
 canonical: https://rightool.ai/tool/gemini
 markdown: https://rightool.ai/md/tool/gemini.md
-lastmod: 2026-12-12
+lastmod: 2026-12-14
 description: "What is Gemini best for? People who live in Google Workspace and want AI inside the apps they already use. Google’s AI assistant, woven into Search, Gmail, Docs and Android. Pricing: Freemium — Free tier · Google AI Pro from $19.99/mo."
 ---
 
@@ -70,8 +70,8 @@ Pick Gemini over ChatGPT when your work already lives in Google Workspace and yo
 ## Also in Chatbots & Assistants
 
 - [ChatGPT](https://rightool.ai/tool/chatgpt): The all-round AI assistant for writing, analysis, coding and images (Freemium — Free tier · Plus from $20/mo)
-- [Claude](https://rightool.ai/tool/claude): Thoughtful AI assistant that excels at long documents and natural writing (Freemium — Free tier · Pro from $20/mo)
 - [Perplexity](https://rightool.ai/tool/perplexity): An answer engine that searches the live web and cites its sources (Freemium — Free tier · Pro from $20/mo)
+- [Microsoft Copilot](https://rightool.ai/tool/microsoft-copilot): AI built into Windows, Edge and Microsoft 365 apps (Freemium — Free tier · Copilot Pro from $20/mo)
 
 ## Guides featuring Gemini
 

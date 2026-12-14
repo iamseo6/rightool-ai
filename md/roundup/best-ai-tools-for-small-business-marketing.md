@@ -2,7 +2,7 @@
 title: "What are the best AI tools for small business marketing? | RighTool.ai"
 canonical: https://rightool.ai/roundup/best-ai-tools-for-small-business-marketing
 markdown: https://rightool.ai/md/roundup/best-ai-tools-for-small-business-marketing.md
-lastmod: 2026-12-12
+lastmod: 2026-12-14
 description: "What are the best AI tools for small business marketing? Our #1 pick is Canva. A small business doesn’t need forty subscriptions — it needs a few tools that cover design, copy, ads and follow-up without a marketing department. These are the picks we’d hand a local business owner today, ranked by how much real work each one takes off your plate for the money."
 ---
 

@@ -1,8 +1,8 @@
 ---
-title: "Otter.ai — What It Does, Pricing, Pros & Cons | RighTool.ai"
+title: "What Is Otter.ai Best For? Pricing, Pros & Cons | RighTool.ai"
 canonical: https://rightool.ai/tool/otter
 markdown: https://rightool.ai/md/tool/otter.md
-lastmod: 2026-12-12
+lastmod: 2026-12-14
 description: "What is Otter.ai best for? Anyone who wants searchable, shareable records of their meetings. Meeting transcription with live notes, summaries and action items. Pricing: Freemium — Free tier · Pro from $10/mo billed yearly."
 ---
 
@@ -70,8 +70,8 @@ Pick Otter.ai over Fireflies when you want the best all-round meeting record: it
 ## Also in Productivity
 
 - [Fireflies.ai](https://rightool.ai/tool/fireflies): AI meeting notetaker that plugs notes straight into your CRM (Freemium — Free tier · Pro from $10/mo billed yearly)
-- [Notion AI](https://rightool.ai/tool/notion-ai): AI that searches, summarises and drafts across your Notion workspace (Paid — Included in Business plans · add-on on lower tiers)
 - [Motion](https://rightool.ai/tool/motion): AI calendar that schedules your tasks around your meetings automatically (Paid — From $19/mo billed yearly)
+- [Gamma](https://rightool.ai/tool/gamma): Generate polished presentations, documents and sites from a prompt (Freemium — Free credits · Plus removes branding and adds AI volume)
 
 ## Guides featuring Otter.ai
 

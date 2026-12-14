@@ -1,9 +1,9 @@
 ---
-title: "What is the best AI productivity tool for meetings, notes and decks? (5 Curated Picks) | RighTool.ai"
+title: "What is the best AI productivity tool for meetings, notes and decks? (8 Curated Picks) | RighTool.ai"
 canonical: https://rightool.ai/category/productivity
 markdown: https://rightool.ai/md/category/productivity.md
-lastmod: 2026-12-12
-description: "What is the best AI productivity tool for meetings, notes and decks? Compare 5 curated productivity tools with honest pros, cons and real pricing."
+lastmod: 2026-12-14
+description: "What is the best AI productivity tool for meetings, notes and decks? Compare 8 curated productivity tools with honest pros, cons and real pricing."
 ---
 
 # What is the best AI productivity tool for meetings, notes and decks?
@@ -12,7 +12,7 @@ Canonical: https://rightool.ai/category/productivity · Markdown: https://righto
 
 Productivity tools are for teams drowning in meetings, notes, tasks and decks. The trade-off is where the work already lives: a notetaker that feeds your CRM, AI inside your existing workspace, an auto-scheduling calendar, or a deck generator each solve a different leak in the week.
 
-**What to avoid:** Avoid adding a tool that creates another place to check. If summaries, tasks or decks do not land where your team already reads, the automation becomes extra admin. Compare the 5 curated picks below, filter the [full directory](https://rightool.ai/directory) by pricing, or start from [free AI tools](https://rightool.ai/free-ai-tools) if budget decides it.
+**What to avoid:** Avoid adding a tool that creates another place to check. If summaries, tasks or decks do not land where your team already reads, the automation becomes extra admin. Compare the 8 curated picks below, filter the [full directory](https://rightool.ai/directory) by pricing, or start from [free AI tools](https://rightool.ai/free-ai-tools) if budget decides it.
 
 ## The picks
 
@@ -23,6 +23,9 @@ Productivity tools are for teams drowning in meetings, notes, tasks and decks. T
 | [Fireflies.ai](https://rightool.ai/tool/fireflies) | AI meeting notetaker that plugs notes straight into your CRM | Freemium — Free tier · Pro from $10/mo billed yearly |
 | [Motion](https://rightool.ai/tool/motion) | AI calendar that schedules your tasks around your meetings automatically | Paid — From $19/mo billed yearly |
 | [Gamma](https://rightool.ai/tool/gamma) | Generate polished presentations, documents and sites from a prompt | Freemium — Free credits · Plus removes branding and adds AI volume |
+| [Granola](https://rightool.ai/tool/granola) | Bot-free AI notepad for meetings | Freemium — Free Basic · Business US$14/user/mo |
+| [Fathom](https://rightool.ai/tool/fathom) | Free AI meeting recorder and summarizer | Freemium — Free for individuals · Premium US$16/user/mo billed yearly |
+| [Read AI](https://rightool.ai/tool/read-ai) | Meeting reports, coach and enterprise search | Freemium — Free 5 transcripts/mo · Pro US$15/user/mo billed yearly |
 
 ### [Notion AI](https://rightool.ai/tool/notion-ai)
 
@@ -54,6 +57,24 @@ Motion merges your to-do list and calendar: tell it what needs doing and by when
 
 Describe what you need and Gamma drafts a structured, designed presentation or document you then refine in a card-based editor — no wrestling with slide masters. Sharing is a link, with analytics on who actually read it. A favourite for pitches, updates and internal decks.
 
+### [Granola](https://rightool.ai/tool/granola)
+
+**Best for:** People in back-to-back calls who dislike meeting bots.
+
+Granola is an AI notepad that captures meeting audio from your own device, so no bot joins the call, and turns your rough jottings into structured notes. It works with any meeting app, offers AI chat within and across meetings, shared folders, custom templates and voice typing, with desktop, iOS, Android and Apple Watch apps. The free Basic plan limits visible meeting history to 30 days; Business removes that cap and adds integrations and API access.
+
+### [Fathom](https://rightool.ai/tool/fathom)
+
+**Best for:** Individuals and sales teams who record a lot of calls.
+
+Fathom records, transcribes and summarizes meetings on Zoom, Google Meet and Microsoft Teams, with a choice of bot or bot-free capture and instant AI summaries. The free plan includes unlimited recordings and transcriptions plus clips, playlists and search across calls. Paid tiers add advanced summaries, AI action items and follow-up emails, a shared team workspace, and CRM field sync for revenue teams.
+
+### [Read AI](https://rightool.ai/tool/read-ai)
+
+**Best for:** Teams that want meeting insight plus search across work apps.
+
+Read AI joins Zoom, Teams and Meet calls to produce meeting reports with summaries, transcripts, action items and a personalized meeting coach. Its Ask Read search spans meetings, email and messages, and premium integrations push reports into tools like Notion, Salesforce, HubSpot and Jira. The free plan covers 5 meetings a month up to an hour each; audio and video playback requires the Enterprise tier.
+
 ## Guides & comparisons
 
 - [What is the best AI tool for making presentations in 2026? Gamma](https://rightool.ai/blog/best-ai-tool-for-presentations)
@@ -68,7 +89,7 @@ Start with Notion AI, Otter.ai, Fireflies.ai. Avoid adding a tool that creates a
 
 ### Are there free productivity AI tools?
 
-Yes — 3 of the 5 tools in this category are free or have a free tier. Every card shows the pricing model before you click through.
+Yes — 6 of the 8 tools in this category are free or have a free tier. Every card shows the pricing model before you click through.
 
 ### How does RighTool rank productivity tools?
 
@@ -76,12 +97,12 @@ Editorially, on merit for the job: output quality, honest pricing, and whether w
 
 ## Other categories
 
-- [Chatbots & Assistants](https://rightool.ai/category/chatbots) — Ask, brainstorm, reason (5 tools)
-- [Writing](https://rightool.ai/category/writing) — Drafts, editing, polish (4 tools)
-- [Image Generation](https://rightool.ai/category/image) — Art, photos, graphics (5 tools)
-- [Video](https://rightool.ai/category/video) — Create, edit, repurpose (6 tools)
-- [Audio & Voice](https://rightool.ai/category/audio) — Voices, music, sound (4 tools)
-- [Coding](https://rightool.ai/category/coding) — Write and ship code (4 tools)
-- [Marketing](https://rightool.ai/category/marketing) — Copy, ads, SEO (4 tools)
-- [Design](https://rightool.ai/category/design) — Interfaces, logos, sites (4 tools)
-- [Business & Automation](https://rightool.ai/category/business) — Workflows, CRM, ops (4 tools)
+- [Chatbots & Assistants](https://rightool.ai/category/chatbots) — Ask, brainstorm, reason (9 tools)
+- [Writing](https://rightool.ai/category/writing) — Drafts, editing, polish (6 tools)
+- [Image Generation](https://rightool.ai/category/image) — Art, photos, graphics (8 tools)
+- [Video](https://rightool.ai/category/video) — Create, edit, repurpose (9 tools)
+- [Audio & Voice](https://rightool.ai/category/audio) — Voices, music, sound (7 tools)
+- [Coding](https://rightool.ai/category/coding) — Write and ship code (7 tools)
+- [Marketing](https://rightool.ai/category/marketing) — Copy, ads, SEO (7 tools)
+- [Design](https://rightool.ai/category/design) — Interfaces, logos, sites (7 tools)
+- [Business & Automation](https://rightool.ai/category/business) — Workflows, CRM, ops (7 tools)

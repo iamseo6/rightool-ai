@@ -1,8 +1,8 @@
 ---
-title: "Stable Diffusion — What It Does, Pricing, Pros & Cons | RighTool.ai"
+title: "What Is Stable Diffusion Best For? Pricing, Pros & Cons | RighTool.ai"
 canonical: https://rightool.ai/tool/stable-diffusion
 markdown: https://rightool.ai/md/tool/stable-diffusion.md
-lastmod: 2026-12-12
+lastmod: 2026-12-14
 description: "What is Stable Diffusion best for? Technical users who want free, private, fully customisable image generation. Free, open-source image generation you can run on your own computer. Pricing: Free — Open source · free to run locally."
 ---
 
@@ -70,8 +70,8 @@ Pick Stable Diffusion over Midjourney when free, private and fully customisable 
 ## Also in Image Generation
 
 - [Midjourney](https://rightool.ai/tool/midjourney): The benchmark for beautiful, artistic AI images (Paid — From $10/mo · no free tier)
-- [Ideogram](https://rightool.ai/tool/ideogram): AI image generator that actually gets text in images right (Freemium — Free tier · paid plans add private generations and speed)
-- [Leonardo AI](https://rightool.ai/tool/leonardo): Image platform for game assets, textures and production art (Freemium — Free tier with daily tokens · paid plans from $10/mo)
+- [FLUX (Black Forest Labs)](https://rightool.ai/tool/flux): Pay-per-image models for builders, plus open weights (Paid — Pay as you go per image · no free tier listed)
+- [Recraft](https://rightool.ai/tool/recraft): Brand graphics and editable SVG vectors from prompts (Freemium — Free for personal use · Basic US$10/mo billed yearly)
 
 ## Guides featuring Stable Diffusion
 

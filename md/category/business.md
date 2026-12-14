@@ -1,9 +1,9 @@
 ---
-title: "What is the best AI business and automation tool for operations? (4 Curated Picks) | RighTool.ai"
+title: "What is the best AI business and automation tool for operations? (7 Curated Picks) | RighTool.ai"
 canonical: https://rightool.ai/category/business
 markdown: https://rightool.ai/md/category/business.md
-lastmod: 2026-12-12
-description: "What is the best AI business and automation tool for operations? Compare 4 curated business & automation tools with honest pros, cons and real pricing."
+lastmod: 2026-12-14
+description: "What is the best AI business and automation tool for operations? Compare 7 curated business & automation tools with honest pros, cons and real pricing."
 ---
 
 # What is the best AI business and automation tool for operations?
@@ -12,7 +12,7 @@ Canonical: https://rightool.ai/category/business · Markdown: https://rightool.a
 
 Business and automation tools are for operators connecting the apps they already pay for, running a CRM, or tracking operations that outgrew spreadsheets. The trade-off is ease versus power versus metering: the biggest integration library, visual complex logic, an all-in-one customer platform and a flexible database each charge differently as volume grows.
 
-**What to avoid:** Avoid automating a broken process and avoid ignoring the meter — task, operation, seat and AI-credit pricing decide the real cost once the workflow runs every day. Compare the 4 curated picks below, filter the [full directory](https://rightool.ai/directory) by pricing, or start from [free AI tools](https://rightool.ai/free-ai-tools) if budget decides it.
+**What to avoid:** Avoid automating a broken process and avoid ignoring the meter — task, operation, seat and AI-credit pricing decide the real cost once the workflow runs every day. Compare the 7 curated picks below, filter the [full directory](https://rightool.ai/directory) by pricing, or start from [free AI tools](https://rightool.ai/free-ai-tools) if budget decides it.
 
 ## The picks
 
@@ -22,6 +22,9 @@ Business and automation tools are for operators connecting the apps they already
 | [Make](https://rightool.ai/tool/make) | Visual automation builder with more power per dollar than rivals | Freemium — Free tier · Core from $9/mo |
 | [HubSpot](https://rightool.ai/tool/hubspot) | CRM platform with AI (Breeze) across marketing, sales and service | Freemium — Free CRM · paid hubs and AI credits scale with seats |
 | [Airtable](https://rightool.ai/tool/airtable) | Spreadsheet-database hybrid for running operations, now with AI fields | Freemium — Free tier · Team from $20/user/mo billed yearly |
+| [n8n](https://rightool.ai/tool/n8n) | Workflow automation you can self-host | Freemium — Free self-hosted Community · Cloud from €20/mo billed annually |
+| [Lindy](https://rightool.ai/tool/lindy) | AI teammate for inbox, meetings and routines | Paid — Paid by credits · Plus US$29.99/user/mo on pricing page |
+| [Gumloop](https://rightool.ai/tool/gumloop) | Team AI agents on one flat fee | Paid — No free plan · Pro US$37/mo after a 14-day trial |
 
 ### [Zapier](https://rightool.ai/tool/zapier)
 
@@ -47,6 +50,24 @@ HubSpot’s free CRM is the on-ramp; its Breeze AI now drafts content, enriches 
 
 Airtable feels like a spreadsheet but behaves like a database, and teams run everything from content calendars to product launches on it. AI fields can categorise, summarise and generate content row by row, turning a tracker into something that does part of the work.
 
+### [n8n](https://rightool.ai/tool/n8n)
+
+**Best for:** Technical teams automating multi-step processes and AI agents.
+
+n8n is a workflow automation platform for connecting apps and APIs, with AI agent nodes, and a pricing model based on whole workflow executions rather than per-step tasks. You can run the free Community Edition on your own server or use n8n Cloud, where plans include unlimited users and workflows. Self-hosting gives control over data and costs, while Business and Enterprise tiers add SSO, environments, Git version control and support.
+
+### [Lindy](https://rightool.ai/tool/lindy)
+
+**Best for:** Busy teams delegating recurring admin and research tasks.
+
+Lindy is an AI teammate that works across Slack, email, iMessage and connected tools, handling inbox management, meeting recording and follow-up, scheduling, daily briefs and scheduled routines. Work is metered in credits pooled across the workspace, with bigger research and build tasks costing far more than everyday asks, and actions with outside impact wait for approval. Pricing pages have shown different entry tiers recently, so confirm the plan at checkout.
+
+### [Gumloop](https://rightool.ai/tool/gumloop)
+
+**Best for:** Teams that want many people building agents without per-seat cost.
+
+Gumloop is a platform for building AI agents that work across company tools, with unlimited agents, seats and teams on its Pro plan and a shared monthly credit pool. Credits pay for model tokens, compute and tool calls at list cost plus an orchestration fee, and you can bring your own model API keys. Enterprise adds role-based access, audit logs, governance policies and custom credit volumes.
+
 ## Guides & comparisons
 
 - [Which AI meeting-notes tool is best? Otter vs Fireflies vs Notion AI](https://rightool.ai/blog/ai-meeting-notes-tools)
@@ -61,7 +82,7 @@ Start with Zapier, Make, HubSpot. Avoid automating a broken process and avoid ig
 
 ### Are there free business & automation AI tools?
 
-Yes — 4 of the 4 tools in this category are free or have a free tier. Every card shows the pricing model before you click through.
+Yes — 5 of the 7 tools in this category are free or have a free tier. Every card shows the pricing model before you click through.
 
 ### How does RighTool rank business & automation tools?
 
@@ -69,12 +90,12 @@ Editorially, on merit for the job: output quality, honest pricing, and whether w
 
 ## Other categories
 
-- [Chatbots & Assistants](https://rightool.ai/category/chatbots) — Ask, brainstorm, reason (5 tools)
-- [Writing](https://rightool.ai/category/writing) — Drafts, editing, polish (4 tools)
-- [Image Generation](https://rightool.ai/category/image) — Art, photos, graphics (5 tools)
-- [Video](https://rightool.ai/category/video) — Create, edit, repurpose (6 tools)
-- [Audio & Voice](https://rightool.ai/category/audio) — Voices, music, sound (4 tools)
-- [Coding](https://rightool.ai/category/coding) — Write and ship code (4 tools)
-- [Productivity](https://rightool.ai/category/productivity) — Meetings, notes, decks (5 tools)
-- [Marketing](https://rightool.ai/category/marketing) — Copy, ads, SEO (4 tools)
-- [Design](https://rightool.ai/category/design) — Interfaces, logos, sites (4 tools)
+- [Chatbots & Assistants](https://rightool.ai/category/chatbots) — Ask, brainstorm, reason (9 tools)
+- [Writing](https://rightool.ai/category/writing) — Drafts, editing, polish (6 tools)
+- [Image Generation](https://rightool.ai/category/image) — Art, photos, graphics (8 tools)
+- [Video](https://rightool.ai/category/video) — Create, edit, repurpose (9 tools)
+- [Audio & Voice](https://rightool.ai/category/audio) — Voices, music, sound (7 tools)
+- [Coding](https://rightool.ai/category/coding) — Write and ship code (7 tools)
+- [Productivity](https://rightool.ai/category/productivity) — Meetings, notes, decks (8 tools)
+- [Marketing](https://rightool.ai/category/marketing) — Copy, ads, SEO (7 tools)
+- [Design](https://rightool.ai/category/design) — Interfaces, logos, sites (7 tools)

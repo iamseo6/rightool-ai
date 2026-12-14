@@ -1,8 +1,8 @@
 ---
-title: "HeyGen — What It Does, Pricing, Pros & Cons | RighTool.ai"
+title: "What Is HeyGen Best For? Pricing, Pros & Cons | RighTool.ai"
 canonical: https://rightool.ai/tool/heygen
 markdown: https://rightool.ai/md/tool/heygen.md
-lastmod: 2026-12-12
+lastmod: 2026-12-14
 description: "What is HeyGen best for? Training, marketing and explainer videos without filming anyone. Realistic AI avatar videos and automatic video translation. Pricing: Freemium — Free credits · Creator from $29/mo."
 ---
 
@@ -70,8 +70,8 @@ Pick HeyGen over Synthesia when presenter video has to move fast and travel: sto
 ## Also in Video
 
 - [Synthesia](https://rightool.ai/tool/synthesia): Enterprise AI avatar videos for training and internal comms (Paid — Starter from $22/mo billed yearly)
-- [Runway](https://rightool.ai/tool/runway): Professional AI video generation and editing suite (Freemium — Free credits · Standard from $12/mo billed yearly)
-- [Descript](https://rightool.ai/tool/descript): Edit video and audio by editing the transcript (Freemium — Free tier · paid plans add transcription hours and AI tools)
+- [CapCut](https://rightool.ai/tool/capcut): Free, friendly video editor with strong AI captions and cleanup tools (Freemium — Free editor · Pro adds effects, storage and AI extras)
+- [Pika](https://rightool.ai/tool/pika): Short AI clips from many models on one credit balance (Freemium — Free credit packs · Starter US$8/mo billed yearly)
 
 ## Guides featuring HeyGen
 

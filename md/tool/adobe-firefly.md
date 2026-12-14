@@ -1,8 +1,8 @@
 ---
-title: "Adobe Firefly — What It Does, Pricing, Pros & Cons | RighTool.ai"
+title: "What Is Adobe Firefly Best For? Pricing, Pros & Cons | RighTool.ai"
 canonical: https://rightool.ai/tool/adobe-firefly
 markdown: https://rightool.ai/md/tool/adobe-firefly.md
-lastmod: 2026-12-12
+lastmod: 2026-12-14
 description: "What is Adobe Firefly best for? Commercial design work where licensing and copyright safety matter. Generative AI inside Photoshop and Express, trained on licensed content. Pricing: Freemium — Free credits · included with many Creative Cloud plans."
 ---
 
@@ -70,8 +70,8 @@ Pick Adobe Firefly over Midjourney when the work is commercial and licensing pro
 ## Also in Image Generation
 
 - [Midjourney](https://rightool.ai/tool/midjourney): The benchmark for beautiful, artistic AI images (Paid — From $10/mo · no free tier)
-- [Ideogram](https://rightool.ai/tool/ideogram): AI image generator that actually gets text in images right (Freemium — Free tier · paid plans add private generations and speed)
-- [Leonardo AI](https://rightool.ai/tool/leonardo): Image platform for game assets, textures and production art (Freemium — Free tier with daily tokens · paid plans from $10/mo)
+- [Stable Diffusion](https://rightool.ai/tool/stable-diffusion): Free, open-source image generation you can run on your own computer (Free — Open source · free to run locally)
+- [FLUX (Black Forest Labs)](https://rightool.ai/tool/flux): Pay-per-image models for builders, plus open weights (Paid — Pay as you go per image · no free tier listed)
 
 ## Guides featuring Adobe Firefly
 

@@ -2,7 +2,7 @@
 title: "Contact RighTool | RighTool.ai"
 canonical: https://rightool.ai/contact
 markdown: https://rightool.ai/md/contact.md
-lastmod: 2026-12-12
+lastmod: 2026-12-14
 description: "Use the form on the contact page to write to the editors — pick the topic that fits and include the details we need to act on it. The form prepares your message as text you can copy or download; nothing is sent from the page itself, and no contact email address is published on this site."
 ---
 

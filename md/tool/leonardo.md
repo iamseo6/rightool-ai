@@ -1,8 +1,8 @@
 ---
-title: "Leonardo AI — What It Does, Pricing, Pros & Cons | RighTool.ai"
+title: "What Is Leonardo AI Best For? Pricing, Pros & Cons | RighTool.ai"
 canonical: https://rightool.ai/tool/leonardo
 markdown: https://rightool.ai/md/tool/leonardo.md
-lastmod: 2026-12-12
+lastmod: 2026-12-14
 description: "What is Leonardo AI best for? Game developers, illustrators and marketers producing lots of assets. Image platform for game assets, textures and production art. Pricing: Freemium — Free tier with daily tokens · paid plans from $10/mo."
 ---
 
@@ -70,8 +70,8 @@ Pick Leonardo AI over Midjourney when you are producing assets in volume rather 
 ## Also in Image Generation
 
 - [Midjourney](https://rightool.ai/tool/midjourney): The benchmark for beautiful, artistic AI images (Paid — From $10/mo · no free tier)
-- [Ideogram](https://rightool.ai/tool/ideogram): AI image generator that actually gets text in images right (Freemium — Free tier · paid plans add private generations and speed)
 - [Adobe Firefly](https://rightool.ai/tool/adobe-firefly): Generative AI inside Photoshop and Express, trained on licensed content (Freemium — Free credits · included with many Creative Cloud plans)
+- [Stable Diffusion](https://rightool.ai/tool/stable-diffusion): Free, open-source image generation you can run on your own computer (Free — Open source · free to run locally)
 
 ## Guides featuring Leonardo AI
 

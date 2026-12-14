@@ -2,7 +2,7 @@
 title: "How we rank | RighTool.ai"
 canonical: https://rightool.ai/how-we-rank
 markdown: https://rightool.ai/md/how-we-rank.md
-lastmod: 2026-12-12
+lastmod: 2026-12-14
 description: "Short version: tools earn their place here. Money can buy speed and a labelled spotlight — never a ranking."
 ---
 

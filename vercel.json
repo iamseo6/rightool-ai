@@ -1,5 +1,8 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
+  "buildCommand": "node scripts/build.mjs",
+  "installCommand": "echo \"No dependencies to install\"",
+  "outputDirectory": "dist",
   "trailingSlash": false,
   "headers": [
     {
@@ -122,19 +125,6 @@
       ]
     },
     {
-      "source": "/og.png",
-      "headers": [
-        {
-          "key": "Content-Type",
-          "value": "image/png"
-        },
-        {
-          "key": "Cache-Control",
-          "value": "public, max-age=3600, s-maxage=86400, stale-while-revalidate=604800"
-        }
-      ]
-    },
-    {
       "source": "/assets/logos/(.*)",
       "headers": [
         {
@@ -148,6 +138,37 @@
       ]
     },
     {
+      "source": "/.well-known/api-catalog",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "application/linkset+json; charset=utf-8"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=300, s-maxage=3600, stale-while-revalidate=86400"
+        }
+      ]
+    },
+    {
+      "source": "/assets/app.js",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/assets/app.css",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
       "source": "/.well-known/(.*)",
       "headers": [
         {
@@ -157,6 +178,19 @@
         {
           "key": "Access-Control-Allow-Origin",
           "value": "*"
+        }
+      ]
+    },
+    {
+      "source": "/pages/(.*)",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
         }
       ]
     },
@@ -1143,6 +1177,242 @@
       ]
     },
     {
+      "source": "/tool/grok",
+      "headers": [
+        {
+          "key": "Link",
+          "value": "</md/tool/grok.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\", </sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\""
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/md/tool/grok.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=300, s-maxage=3600, stale-while-revalidate=86400"
+        },
+        {
+          "key": "Link",
+          "value": "</tool/grok>; rel=\"canonical\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+        }
+      ]
+    },
+    {
+      "source": "/tool/grok.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=300, s-maxage=3600, stale-while-revalidate=86400"
+        },
+        {
+          "key": "Link",
+          "value": "</tool/grok>; rel=\"canonical\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+        }
+      ]
+    },
+    {
+      "source": "/tool/deepseek",
+      "headers": [
+        {
+          "key": "Link",
+          "value": "</md/tool/deepseek.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\", </sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\""
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/md/tool/deepseek.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=300, s-maxage=3600, stale-while-revalidate=86400"
+        },
+        {
+          "key": "Link",
+          "value": "</tool/deepseek>; rel=\"canonical\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+        }
+      ]
+    },
+    {
+      "source": "/tool/deepseek.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=300, s-maxage=3600, stale-while-revalidate=86400"
+        },
+        {
+          "key": "Link",
+          "value": "</tool/deepseek>; rel=\"canonical\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+        }
+      ]
+    },
+    {
+      "source": "/tool/poe",
+      "headers": [
+        {
+          "key": "Link",
+          "value": "</md/tool/poe.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\", </sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\""
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/md/tool/poe.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=300, s-maxage=3600, stale-while-revalidate=86400"
+        },
+        {
+          "key": "Link",
+          "value": "</tool/poe>; rel=\"canonical\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+        }
+      ]
+    },
+    {
+      "source": "/tool/poe.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=300, s-maxage=3600, stale-while-revalidate=86400"
+        },
+        {
+          "key": "Link",
+          "value": "</tool/poe>; rel=\"canonical\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+        }
+      ]
+    },
+    {
+      "source": "/tool/character-ai",
+      "headers": [
+        {
+          "key": "Link",
+          "value": "</md/tool/character-ai.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\", </sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\""
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/md/tool/character-ai.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=300, s-maxage=3600, stale-while-revalidate=86400"
+        },
+        {
+          "key": "Link",
+          "value": "</tool/character-ai>; rel=\"canonical\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+        }
+      ]
+    },
+    {
+      "source": "/tool/character-ai.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=300, s-maxage=3600, stale-while-revalidate=86400"
+        },
+        {
+          "key": "Link",
+          "value": "</tool/character-ai>; rel=\"canonical\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+        }
+      ]
+    },
+    {
       "source": "/tool/grammarly",
       "headers": [
         {
@@ -1375,6 +1645,124 @@
         {
           "key": "Link",
           "value": "</tool/quillbot>; rel=\"canonical\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+        }
+      ]
+    },
+    {
+      "source": "/tool/sudowrite",
+      "headers": [
+        {
+          "key": "Link",
+          "value": "</md/tool/sudowrite.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\", </sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\""
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/md/tool/sudowrite.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=300, s-maxage=3600, stale-while-revalidate=86400"
+        },
+        {
+          "key": "Link",
+          "value": "</tool/sudowrite>; rel=\"canonical\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+        }
+      ]
+    },
+    {
+      "source": "/tool/sudowrite.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=300, s-maxage=3600, stale-while-revalidate=86400"
+        },
+        {
+          "key": "Link",
+          "value": "</tool/sudowrite>; rel=\"canonical\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+        }
+      ]
+    },
+    {
+      "source": "/tool/prowritingaid",
+      "headers": [
+        {
+          "key": "Link",
+          "value": "</md/tool/prowritingaid.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\", </sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\""
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/md/tool/prowritingaid.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=300, s-maxage=3600, stale-while-revalidate=86400"
+        },
+        {
+          "key": "Link",
+          "value": "</tool/prowritingaid>; rel=\"canonical\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+        }
+      ]
+    },
+    {
+      "source": "/tool/prowritingaid.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=300, s-maxage=3600, stale-while-revalidate=86400"
+        },
+        {
+          "key": "Link",
+          "value": "</tool/prowritingaid>; rel=\"canonical\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
         }
       ]
     },
@@ -1670,6 +2058,183 @@
         {
           "key": "Link",
           "value": "</tool/stable-diffusion>; rel=\"canonical\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+        }
+      ]
+    },
+    {
+      "source": "/tool/flux",
+      "headers": [
+        {
+          "key": "Link",
+          "value": "</md/tool/flux.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\", </sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\""
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/md/tool/flux.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=300, s-maxage=3600, stale-while-revalidate=86400"
+        },
+        {
+          "key": "Link",
+          "value": "</tool/flux>; rel=\"canonical\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+        }
+      ]
+    },
+    {
+      "source": "/tool/flux.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=300, s-maxage=3600, stale-while-revalidate=86400"
+        },
+        {
+          "key": "Link",
+          "value": "</tool/flux>; rel=\"canonical\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+        }
+      ]
+    },
+    {
+      "source": "/tool/recraft",
+      "headers": [
+        {
+          "key": "Link",
+          "value": "</md/tool/recraft.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\", </sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\""
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/md/tool/recraft.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=300, s-maxage=3600, stale-while-revalidate=86400"
+        },
+        {
+          "key": "Link",
+          "value": "</tool/recraft>; rel=\"canonical\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+        }
+      ]
+    },
+    {
+      "source": "/tool/recraft.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=300, s-maxage=3600, stale-while-revalidate=86400"
+        },
+        {
+          "key": "Link",
+          "value": "</tool/recraft>; rel=\"canonical\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+        }
+      ]
+    },
+    {
+      "source": "/tool/krea",
+      "headers": [
+        {
+          "key": "Link",
+          "value": "</md/tool/krea.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\", </sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\""
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/md/tool/krea.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=300, s-maxage=3600, stale-while-revalidate=86400"
+        },
+        {
+          "key": "Link",
+          "value": "</tool/krea>; rel=\"canonical\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+        }
+      ]
+    },
+    {
+      "source": "/tool/krea.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=300, s-maxage=3600, stale-while-revalidate=86400"
+        },
+        {
+          "key": "Link",
+          "value": "</tool/krea>; rel=\"canonical\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
         }
       ]
     },
@@ -2028,6 +2593,183 @@
       ]
     },
     {
+      "source": "/tool/pika",
+      "headers": [
+        {
+          "key": "Link",
+          "value": "</md/tool/pika.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\", </sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\""
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/md/tool/pika.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=300, s-maxage=3600, stale-while-revalidate=86400"
+        },
+        {
+          "key": "Link",
+          "value": "</tool/pika>; rel=\"canonical\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+        }
+      ]
+    },
+    {
+      "source": "/tool/pika.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=300, s-maxage=3600, stale-while-revalidate=86400"
+        },
+        {
+          "key": "Link",
+          "value": "</tool/pika>; rel=\"canonical\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+        }
+      ]
+    },
+    {
+      "source": "/tool/luma-dream-machine",
+      "headers": [
+        {
+          "key": "Link",
+          "value": "</md/tool/luma-dream-machine.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\", </sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\""
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/md/tool/luma-dream-machine.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=300, s-maxage=3600, stale-while-revalidate=86400"
+        },
+        {
+          "key": "Link",
+          "value": "</tool/luma-dream-machine>; rel=\"canonical\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+        }
+      ]
+    },
+    {
+      "source": "/tool/luma-dream-machine.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=300, s-maxage=3600, stale-while-revalidate=86400"
+        },
+        {
+          "key": "Link",
+          "value": "</tool/luma-dream-machine>; rel=\"canonical\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+        }
+      ]
+    },
+    {
+      "source": "/tool/kling-ai",
+      "headers": [
+        {
+          "key": "Link",
+          "value": "</md/tool/kling-ai.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\", </sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\""
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/md/tool/kling-ai.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=300, s-maxage=3600, stale-while-revalidate=86400"
+        },
+        {
+          "key": "Link",
+          "value": "</tool/kling-ai>; rel=\"canonical\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+        }
+      ]
+    },
+    {
+      "source": "/tool/kling-ai.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=300, s-maxage=3600, stale-while-revalidate=86400"
+        },
+        {
+          "key": "Link",
+          "value": "</tool/kling-ai>; rel=\"canonical\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+        }
+      ]
+    },
+    {
       "source": "/tool/elevenlabs",
       "headers": [
         {
@@ -2264,6 +3006,183 @@
       ]
     },
     {
+      "source": "/tool/speechify",
+      "headers": [
+        {
+          "key": "Link",
+          "value": "</md/tool/speechify.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\", </sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\""
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/md/tool/speechify.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=300, s-maxage=3600, stale-while-revalidate=86400"
+        },
+        {
+          "key": "Link",
+          "value": "</tool/speechify>; rel=\"canonical\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+        }
+      ]
+    },
+    {
+      "source": "/tool/speechify.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=300, s-maxage=3600, stale-while-revalidate=86400"
+        },
+        {
+          "key": "Link",
+          "value": "</tool/speechify>; rel=\"canonical\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+        }
+      ]
+    },
+    {
+      "source": "/tool/fish-audio",
+      "headers": [
+        {
+          "key": "Link",
+          "value": "</md/tool/fish-audio.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\", </sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\""
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/md/tool/fish-audio.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=300, s-maxage=3600, stale-while-revalidate=86400"
+        },
+        {
+          "key": "Link",
+          "value": "</tool/fish-audio>; rel=\"canonical\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+        }
+      ]
+    },
+    {
+      "source": "/tool/fish-audio.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=300, s-maxage=3600, stale-while-revalidate=86400"
+        },
+        {
+          "key": "Link",
+          "value": "</tool/fish-audio>; rel=\"canonical\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+        }
+      ]
+    },
+    {
+      "source": "/tool/auphonic",
+      "headers": [
+        {
+          "key": "Link",
+          "value": "</md/tool/auphonic.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\", </sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\""
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/md/tool/auphonic.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=300, s-maxage=3600, stale-while-revalidate=86400"
+        },
+        {
+          "key": "Link",
+          "value": "</tool/auphonic>; rel=\"canonical\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+        }
+      ]
+    },
+    {
+      "source": "/tool/auphonic.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=300, s-maxage=3600, stale-while-revalidate=86400"
+        },
+        {
+          "key": "Link",
+          "value": "</tool/auphonic>; rel=\"canonical\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+        }
+      ]
+    },
+    {
       "source": "/tool/github-copilot",
       "headers": [
         {
@@ -2496,6 +3415,183 @@
         {
           "key": "Link",
           "value": "</tool/replit>; rel=\"canonical\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+        }
+      ]
+    },
+    {
+      "source": "/tool/claude-code",
+      "headers": [
+        {
+          "key": "Link",
+          "value": "</md/tool/claude-code.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\", </sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\""
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/md/tool/claude-code.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=300, s-maxage=3600, stale-while-revalidate=86400"
+        },
+        {
+          "key": "Link",
+          "value": "</tool/claude-code>; rel=\"canonical\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+        }
+      ]
+    },
+    {
+      "source": "/tool/claude-code.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=300, s-maxage=3600, stale-while-revalidate=86400"
+        },
+        {
+          "key": "Link",
+          "value": "</tool/claude-code>; rel=\"canonical\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+        }
+      ]
+    },
+    {
+      "source": "/tool/v0",
+      "headers": [
+        {
+          "key": "Link",
+          "value": "</md/tool/v0.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\", </sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\""
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/md/tool/v0.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=300, s-maxage=3600, stale-while-revalidate=86400"
+        },
+        {
+          "key": "Link",
+          "value": "</tool/v0>; rel=\"canonical\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+        }
+      ]
+    },
+    {
+      "source": "/tool/v0.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=300, s-maxage=3600, stale-while-revalidate=86400"
+        },
+        {
+          "key": "Link",
+          "value": "</tool/v0>; rel=\"canonical\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+        }
+      ]
+    },
+    {
+      "source": "/tool/lovable",
+      "headers": [
+        {
+          "key": "Link",
+          "value": "</md/tool/lovable.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\", </sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\""
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/md/tool/lovable.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=300, s-maxage=3600, stale-while-revalidate=86400"
+        },
+        {
+          "key": "Link",
+          "value": "</tool/lovable>; rel=\"canonical\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+        }
+      ]
+    },
+    {
+      "source": "/tool/lovable.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=300, s-maxage=3600, stale-while-revalidate=86400"
+        },
+        {
+          "key": "Link",
+          "value": "</tool/lovable>; rel=\"canonical\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
         }
       ]
     },
@@ -2795,6 +3891,183 @@
       ]
     },
     {
+      "source": "/tool/granola",
+      "headers": [
+        {
+          "key": "Link",
+          "value": "</md/tool/granola.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\", </sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\""
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/md/tool/granola.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=300, s-maxage=3600, stale-while-revalidate=86400"
+        },
+        {
+          "key": "Link",
+          "value": "</tool/granola>; rel=\"canonical\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+        }
+      ]
+    },
+    {
+      "source": "/tool/granola.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=300, s-maxage=3600, stale-while-revalidate=86400"
+        },
+        {
+          "key": "Link",
+          "value": "</tool/granola>; rel=\"canonical\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+        }
+      ]
+    },
+    {
+      "source": "/tool/fathom",
+      "headers": [
+        {
+          "key": "Link",
+          "value": "</md/tool/fathom.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\", </sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\""
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/md/tool/fathom.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=300, s-maxage=3600, stale-while-revalidate=86400"
+        },
+        {
+          "key": "Link",
+          "value": "</tool/fathom>; rel=\"canonical\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+        }
+      ]
+    },
+    {
+      "source": "/tool/fathom.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=300, s-maxage=3600, stale-while-revalidate=86400"
+        },
+        {
+          "key": "Link",
+          "value": "</tool/fathom>; rel=\"canonical\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+        }
+      ]
+    },
+    {
+      "source": "/tool/read-ai",
+      "headers": [
+        {
+          "key": "Link",
+          "value": "</md/tool/read-ai.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\", </sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\""
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/md/tool/read-ai.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=300, s-maxage=3600, stale-while-revalidate=86400"
+        },
+        {
+          "key": "Link",
+          "value": "</tool/read-ai>; rel=\"canonical\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+        }
+      ]
+    },
+    {
+      "source": "/tool/read-ai.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=300, s-maxage=3600, stale-while-revalidate=86400"
+        },
+        {
+          "key": "Link",
+          "value": "</tool/read-ai>; rel=\"canonical\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+        }
+      ]
+    },
+    {
       "source": "/tool/copy-ai",
       "headers": [
         {
@@ -3027,6 +4300,183 @@
         {
           "key": "Link",
           "value": "</tool/anyword>; rel=\"canonical\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+        }
+      ]
+    },
+    {
+      "source": "/tool/semrush",
+      "headers": [
+        {
+          "key": "Link",
+          "value": "</md/tool/semrush.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\", </sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\""
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/md/tool/semrush.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=300, s-maxage=3600, stale-while-revalidate=86400"
+        },
+        {
+          "key": "Link",
+          "value": "</tool/semrush>; rel=\"canonical\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+        }
+      ]
+    },
+    {
+      "source": "/tool/semrush.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=300, s-maxage=3600, stale-while-revalidate=86400"
+        },
+        {
+          "key": "Link",
+          "value": "</tool/semrush>; rel=\"canonical\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+        }
+      ]
+    },
+    {
+      "source": "/tool/predis-ai",
+      "headers": [
+        {
+          "key": "Link",
+          "value": "</md/tool/predis-ai.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\", </sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\""
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/md/tool/predis-ai.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=300, s-maxage=3600, stale-while-revalidate=86400"
+        },
+        {
+          "key": "Link",
+          "value": "</tool/predis-ai>; rel=\"canonical\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+        }
+      ]
+    },
+    {
+      "source": "/tool/predis-ai.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=300, s-maxage=3600, stale-while-revalidate=86400"
+        },
+        {
+          "key": "Link",
+          "value": "</tool/predis-ai>; rel=\"canonical\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+        }
+      ]
+    },
+    {
+      "source": "/tool/taplio",
+      "headers": [
+        {
+          "key": "Link",
+          "value": "</md/tool/taplio.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\", </sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\""
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/md/tool/taplio.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=300, s-maxage=3600, stale-while-revalidate=86400"
+        },
+        {
+          "key": "Link",
+          "value": "</tool/taplio>; rel=\"canonical\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+        }
+      ]
+    },
+    {
+      "source": "/tool/taplio.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=300, s-maxage=3600, stale-while-revalidate=86400"
+        },
+        {
+          "key": "Link",
+          "value": "</tool/taplio>; rel=\"canonical\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
         }
       ]
     },
@@ -3267,6 +4717,183 @@
       ]
     },
     {
+      "source": "/tool/uizard",
+      "headers": [
+        {
+          "key": "Link",
+          "value": "</md/tool/uizard.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\", </sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\""
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/md/tool/uizard.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=300, s-maxage=3600, stale-while-revalidate=86400"
+        },
+        {
+          "key": "Link",
+          "value": "</tool/uizard>; rel=\"canonical\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+        }
+      ]
+    },
+    {
+      "source": "/tool/uizard.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=300, s-maxage=3600, stale-while-revalidate=86400"
+        },
+        {
+          "key": "Link",
+          "value": "</tool/uizard>; rel=\"canonical\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+        }
+      ]
+    },
+    {
+      "source": "/tool/relume",
+      "headers": [
+        {
+          "key": "Link",
+          "value": "</md/tool/relume.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\", </sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\""
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/md/tool/relume.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=300, s-maxage=3600, stale-while-revalidate=86400"
+        },
+        {
+          "key": "Link",
+          "value": "</tool/relume>; rel=\"canonical\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+        }
+      ]
+    },
+    {
+      "source": "/tool/relume.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=300, s-maxage=3600, stale-while-revalidate=86400"
+        },
+        {
+          "key": "Link",
+          "value": "</tool/relume>; rel=\"canonical\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+        }
+      ]
+    },
+    {
+      "source": "/tool/khroma",
+      "headers": [
+        {
+          "key": "Link",
+          "value": "</md/tool/khroma.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\", </sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\""
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/md/tool/khroma.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=300, s-maxage=3600, stale-while-revalidate=86400"
+        },
+        {
+          "key": "Link",
+          "value": "</tool/khroma>; rel=\"canonical\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+        }
+      ]
+    },
+    {
+      "source": "/tool/khroma.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=300, s-maxage=3600, stale-while-revalidate=86400"
+        },
+        {
+          "key": "Link",
+          "value": "</tool/khroma>; rel=\"canonical\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+        }
+      ]
+    },
+    {
       "source": "/tool/zapier",
       "headers": [
         {
@@ -3499,6 +5126,183 @@
         {
           "key": "Link",
           "value": "</tool/airtable>; rel=\"canonical\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+        }
+      ]
+    },
+    {
+      "source": "/tool/n8n",
+      "headers": [
+        {
+          "key": "Link",
+          "value": "</md/tool/n8n.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\", </sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\""
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/md/tool/n8n.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=300, s-maxage=3600, stale-while-revalidate=86400"
+        },
+        {
+          "key": "Link",
+          "value": "</tool/n8n>; rel=\"canonical\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+        }
+      ]
+    },
+    {
+      "source": "/tool/n8n.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=300, s-maxage=3600, stale-while-revalidate=86400"
+        },
+        {
+          "key": "Link",
+          "value": "</tool/n8n>; rel=\"canonical\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+        }
+      ]
+    },
+    {
+      "source": "/tool/lindy",
+      "headers": [
+        {
+          "key": "Link",
+          "value": "</md/tool/lindy.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\", </sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\""
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/md/tool/lindy.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=300, s-maxage=3600, stale-while-revalidate=86400"
+        },
+        {
+          "key": "Link",
+          "value": "</tool/lindy>; rel=\"canonical\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+        }
+      ]
+    },
+    {
+      "source": "/tool/lindy.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=300, s-maxage=3600, stale-while-revalidate=86400"
+        },
+        {
+          "key": "Link",
+          "value": "</tool/lindy>; rel=\"canonical\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+        }
+      ]
+    },
+    {
+      "source": "/tool/gumloop",
+      "headers": [
+        {
+          "key": "Link",
+          "value": "</md/tool/gumloop.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\", </sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\""
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/md/tool/gumloop.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=300, s-maxage=3600, stale-while-revalidate=86400"
+        },
+        {
+          "key": "Link",
+          "value": "</tool/gumloop>; rel=\"canonical\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+        }
+      ]
+    },
+    {
+      "source": "/tool/gumloop.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=300, s-maxage=3600, stale-while-revalidate=86400"
+        },
+        {
+          "key": "Link",
+          "value": "</tool/gumloop>; rel=\"canonical\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
         }
       ]
     },
@@ -5351,6 +7155,50 @@
       "destination": "/md/tool/microsoft-copilot.md"
     },
     {
+      "source": "/tool/grok",
+      "has": [
+        {
+          "type": "header",
+          "key": "Accept",
+          "value": ".*text/markdown.*"
+        }
+      ],
+      "destination": "/md/tool/grok.md"
+    },
+    {
+      "source": "/tool/deepseek",
+      "has": [
+        {
+          "type": "header",
+          "key": "Accept",
+          "value": ".*text/markdown.*"
+        }
+      ],
+      "destination": "/md/tool/deepseek.md"
+    },
+    {
+      "source": "/tool/poe",
+      "has": [
+        {
+          "type": "header",
+          "key": "Accept",
+          "value": ".*text/markdown.*"
+        }
+      ],
+      "destination": "/md/tool/poe.md"
+    },
+    {
+      "source": "/tool/character-ai",
+      "has": [
+        {
+          "type": "header",
+          "key": "Accept",
+          "value": ".*text/markdown.*"
+        }
+      ],
+      "destination": "/md/tool/character-ai.md"
+    },
+    {
       "source": "/tool/grammarly",
       "has": [
         {
@@ -5393,6 +7241,28 @@
         }
       ],
       "destination": "/md/tool/quillbot.md"
+    },
+    {
+      "source": "/tool/sudowrite",
+      "has": [
+        {
+          "type": "header",
+          "key": "Accept",
+          "value": ".*text/markdown.*"
+        }
+      ],
+      "destination": "/md/tool/sudowrite.md"
+    },
+    {
+      "source": "/tool/prowritingaid",
+      "has": [
+        {
+          "type": "header",
+          "key": "Accept",
+          "value": ".*text/markdown.*"
+        }
+      ],
+      "destination": "/md/tool/prowritingaid.md"
     },
     {
       "source": "/tool/midjourney",
@@ -5448,6 +7318,39 @@
         }
       ],
       "destination": "/md/tool/stable-diffusion.md"
+    },
+    {
+      "source": "/tool/flux",
+      "has": [
+        {
+          "type": "header",
+          "key": "Accept",
+          "value": ".*text/markdown.*"
+        }
+      ],
+      "destination": "/md/tool/flux.md"
+    },
+    {
+      "source": "/tool/recraft",
+      "has": [
+        {
+          "type": "header",
+          "key": "Accept",
+          "value": ".*text/markdown.*"
+        }
+      ],
+      "destination": "/md/tool/recraft.md"
+    },
+    {
+      "source": "/tool/krea",
+      "has": [
+        {
+          "type": "header",
+          "key": "Accept",
+          "value": ".*text/markdown.*"
+        }
+      ],
+      "destination": "/md/tool/krea.md"
     },
     {
       "source": "/tool/runway",
@@ -5516,6 +7419,39 @@
       "destination": "/md/tool/capcut.md"
     },
     {
+      "source": "/tool/pika",
+      "has": [
+        {
+          "type": "header",
+          "key": "Accept",
+          "value": ".*text/markdown.*"
+        }
+      ],
+      "destination": "/md/tool/pika.md"
+    },
+    {
+      "source": "/tool/luma-dream-machine",
+      "has": [
+        {
+          "type": "header",
+          "key": "Accept",
+          "value": ".*text/markdown.*"
+        }
+      ],
+      "destination": "/md/tool/luma-dream-machine.md"
+    },
+    {
+      "source": "/tool/kling-ai",
+      "has": [
+        {
+          "type": "header",
+          "key": "Accept",
+          "value": ".*text/markdown.*"
+        }
+      ],
+      "destination": "/md/tool/kling-ai.md"
+    },
+    {
       "source": "/tool/elevenlabs",
       "has": [
         {
@@ -5560,6 +7496,39 @@
       "destination": "/md/tool/murf.md"
     },
     {
+      "source": "/tool/speechify",
+      "has": [
+        {
+          "type": "header",
+          "key": "Accept",
+          "value": ".*text/markdown.*"
+        }
+      ],
+      "destination": "/md/tool/speechify.md"
+    },
+    {
+      "source": "/tool/fish-audio",
+      "has": [
+        {
+          "type": "header",
+          "key": "Accept",
+          "value": ".*text/markdown.*"
+        }
+      ],
+      "destination": "/md/tool/fish-audio.md"
+    },
+    {
+      "source": "/tool/auphonic",
+      "has": [
+        {
+          "type": "header",
+          "key": "Accept",
+          "value": ".*text/markdown.*"
+        }
+      ],
+      "destination": "/md/tool/auphonic.md"
+    },
+    {
       "source": "/tool/github-copilot",
       "has": [
         {
@@ -5602,6 +7571,39 @@
         }
       ],
       "destination": "/md/tool/replit.md"
+    },
+    {
+      "source": "/tool/claude-code",
+      "has": [
+        {
+          "type": "header",
+          "key": "Accept",
+          "value": ".*text/markdown.*"
+        }
+      ],
+      "destination": "/md/tool/claude-code.md"
+    },
+    {
+      "source": "/tool/v0",
+      "has": [
+        {
+          "type": "header",
+          "key": "Accept",
+          "value": ".*text/markdown.*"
+        }
+      ],
+      "destination": "/md/tool/v0.md"
+    },
+    {
+      "source": "/tool/lovable",
+      "has": [
+        {
+          "type": "header",
+          "key": "Accept",
+          "value": ".*text/markdown.*"
+        }
+      ],
+      "destination": "/md/tool/lovable.md"
     },
     {
       "source": "/tool/notion-ai",
@@ -5659,6 +7661,39 @@
       "destination": "/md/tool/gamma.md"
     },
     {
+      "source": "/tool/granola",
+      "has": [
+        {
+          "type": "header",
+          "key": "Accept",
+          "value": ".*text/markdown.*"
+        }
+      ],
+      "destination": "/md/tool/granola.md"
+    },
+    {
+      "source": "/tool/fathom",
+      "has": [
+        {
+          "type": "header",
+          "key": "Accept",
+          "value": ".*text/markdown.*"
+        }
+      ],
+      "destination": "/md/tool/fathom.md"
+    },
+    {
+      "source": "/tool/read-ai",
+      "has": [
+        {
+          "type": "header",
+          "key": "Accept",
+          "value": ".*text/markdown.*"
+        }
+      ],
+      "destination": "/md/tool/read-ai.md"
+    },
+    {
       "source": "/tool/copy-ai",
       "has": [
         {
@@ -5701,6 +7736,39 @@
         }
       ],
       "destination": "/md/tool/anyword.md"
+    },
+    {
+      "source": "/tool/semrush",
+      "has": [
+        {
+          "type": "header",
+          "key": "Accept",
+          "value": ".*text/markdown.*"
+        }
+      ],
+      "destination": "/md/tool/semrush.md"
+    },
+    {
+      "source": "/tool/predis-ai",
+      "has": [
+        {
+          "type": "header",
+          "key": "Accept",
+          "value": ".*text/markdown.*"
+        }
+      ],
+      "destination": "/md/tool/predis-ai.md"
+    },
+    {
+      "source": "/tool/taplio",
+      "has": [
+        {
+          "type": "header",
+          "key": "Accept",
+          "value": ".*text/markdown.*"
+        }
+      ],
+      "destination": "/md/tool/taplio.md"
     },
     {
       "source": "/tool/canva",
@@ -5747,6 +7815,39 @@
       "destination": "/md/tool/looka.md"
     },
     {
+      "source": "/tool/uizard",
+      "has": [
+        {
+          "type": "header",
+          "key": "Accept",
+          "value": ".*text/markdown.*"
+        }
+      ],
+      "destination": "/md/tool/uizard.md"
+    },
+    {
+      "source": "/tool/relume",
+      "has": [
+        {
+          "type": "header",
+          "key": "Accept",
+          "value": ".*text/markdown.*"
+        }
+      ],
+      "destination": "/md/tool/relume.md"
+    },
+    {
+      "source": "/tool/khroma",
+      "has": [
+        {
+          "type": "header",
+          "key": "Accept",
+          "value": ".*text/markdown.*"
+        }
+      ],
+      "destination": "/md/tool/khroma.md"
+    },
+    {
       "source": "/tool/zapier",
       "has": [
         {
@@ -5789,6 +7890,39 @@
         }
       ],
       "destination": "/md/tool/airtable.md"
+    },
+    {
+      "source": "/tool/n8n",
+      "has": [
+        {
+          "type": "header",
+          "key": "Accept",
+          "value": ".*text/markdown.*"
+        }
+      ],
+      "destination": "/md/tool/n8n.md"
+    },
+    {
+      "source": "/tool/lindy",
+      "has": [
+        {
+          "type": "header",
+          "key": "Accept",
+          "value": ".*text/markdown.*"
+        }
+      ],
+      "destination": "/md/tool/lindy.md"
+    },
+    {
+      "source": "/tool/gumloop",
+      "has": [
+        {
+          "type": "header",
+          "key": "Accept",
+          "value": ".*text/markdown.*"
+        }
+      ],
+      "destination": "/md/tool/gumloop.md"
     },
     {
       "source": "/roundups",
@@ -6163,6 +8297,22 @@
       "destination": "/md/tool/microsoft-copilot.md"
     },
     {
+      "source": "/tool/grok.md",
+      "destination": "/md/tool/grok.md"
+    },
+    {
+      "source": "/tool/deepseek.md",
+      "destination": "/md/tool/deepseek.md"
+    },
+    {
+      "source": "/tool/poe.md",
+      "destination": "/md/tool/poe.md"
+    },
+    {
+      "source": "/tool/character-ai.md",
+      "destination": "/md/tool/character-ai.md"
+    },
+    {
       "source": "/tool/grammarly.md",
       "destination": "/md/tool/grammarly.md"
     },
@@ -6177,6 +8327,14 @@
     {
       "source": "/tool/quillbot.md",
       "destination": "/md/tool/quillbot.md"
+    },
+    {
+      "source": "/tool/sudowrite.md",
+      "destination": "/md/tool/sudowrite.md"
+    },
+    {
+      "source": "/tool/prowritingaid.md",
+      "destination": "/md/tool/prowritingaid.md"
     },
     {
       "source": "/tool/midjourney.md",
@@ -6197,6 +8355,18 @@
     {
       "source": "/tool/stable-diffusion.md",
       "destination": "/md/tool/stable-diffusion.md"
+    },
+    {
+      "source": "/tool/flux.md",
+      "destination": "/md/tool/flux.md"
+    },
+    {
+      "source": "/tool/recraft.md",
+      "destination": "/md/tool/recraft.md"
+    },
+    {
+      "source": "/tool/krea.md",
+      "destination": "/md/tool/krea.md"
     },
     {
       "source": "/tool/runway.md",
@@ -6223,6 +8393,18 @@
       "destination": "/md/tool/capcut.md"
     },
     {
+      "source": "/tool/pika.md",
+      "destination": "/md/tool/pika.md"
+    },
+    {
+      "source": "/tool/luma-dream-machine.md",
+      "destination": "/md/tool/luma-dream-machine.md"
+    },
+    {
+      "source": "/tool/kling-ai.md",
+      "destination": "/md/tool/kling-ai.md"
+    },
+    {
       "source": "/tool/elevenlabs.md",
       "destination": "/md/tool/elevenlabs.md"
     },
@@ -6239,6 +8421,18 @@
       "destination": "/md/tool/murf.md"
     },
     {
+      "source": "/tool/speechify.md",
+      "destination": "/md/tool/speechify.md"
+    },
+    {
+      "source": "/tool/fish-audio.md",
+      "destination": "/md/tool/fish-audio.md"
+    },
+    {
+      "source": "/tool/auphonic.md",
+      "destination": "/md/tool/auphonic.md"
+    },
+    {
       "source": "/tool/github-copilot.md",
       "destination": "/md/tool/github-copilot.md"
     },
@@ -6253,6 +8447,18 @@
     {
       "source": "/tool/replit.md",
       "destination": "/md/tool/replit.md"
+    },
+    {
+      "source": "/tool/claude-code.md",
+      "destination": "/md/tool/claude-code.md"
+    },
+    {
+      "source": "/tool/v0.md",
+      "destination": "/md/tool/v0.md"
+    },
+    {
+      "source": "/tool/lovable.md",
+      "destination": "/md/tool/lovable.md"
     },
     {
       "source": "/tool/notion-ai.md",
@@ -6275,6 +8481,18 @@
       "destination": "/md/tool/gamma.md"
     },
     {
+      "source": "/tool/granola.md",
+      "destination": "/md/tool/granola.md"
+    },
+    {
+      "source": "/tool/fathom.md",
+      "destination": "/md/tool/fathom.md"
+    },
+    {
+      "source": "/tool/read-ai.md",
+      "destination": "/md/tool/read-ai.md"
+    },
+    {
       "source": "/tool/copy-ai.md",
       "destination": "/md/tool/copy-ai.md"
     },
@@ -6289,6 +8507,18 @@
     {
       "source": "/tool/anyword.md",
       "destination": "/md/tool/anyword.md"
+    },
+    {
+      "source": "/tool/semrush.md",
+      "destination": "/md/tool/semrush.md"
+    },
+    {
+      "source": "/tool/predis-ai.md",
+      "destination": "/md/tool/predis-ai.md"
+    },
+    {
+      "source": "/tool/taplio.md",
+      "destination": "/md/tool/taplio.md"
     },
     {
       "source": "/tool/canva.md",
@@ -6307,6 +8537,18 @@
       "destination": "/md/tool/looka.md"
     },
     {
+      "source": "/tool/uizard.md",
+      "destination": "/md/tool/uizard.md"
+    },
+    {
+      "source": "/tool/relume.md",
+      "destination": "/md/tool/relume.md"
+    },
+    {
+      "source": "/tool/khroma.md",
+      "destination": "/md/tool/khroma.md"
+    },
+    {
       "source": "/tool/zapier.md",
       "destination": "/md/tool/zapier.md"
     },
@@ -6321,6 +8563,18 @@
     {
       "source": "/tool/airtable.md",
       "destination": "/md/tool/airtable.md"
+    },
+    {
+      "source": "/tool/n8n.md",
+      "destination": "/md/tool/n8n.md"
+    },
+    {
+      "source": "/tool/lindy.md",
+      "destination": "/md/tool/lindy.md"
+    },
+    {
+      "source": "/tool/gumloop.md",
+      "destination": "/md/tool/gumloop.md"
     },
     {
       "source": "/roundups.md",
@@ -6436,339 +8690,459 @@
     },
     {
       "source": "/directory",
-      "destination": "/index.html"
+      "destination": "/pages/directory.html"
     },
     {
       "source": "/category/chatbots",
-      "destination": "/index.html"
+      "destination": "/pages/category/chatbots.html"
     },
     {
       "source": "/category/writing",
-      "destination": "/index.html"
+      "destination": "/pages/category/writing.html"
     },
     {
       "source": "/category/image",
-      "destination": "/index.html"
+      "destination": "/pages/category/image.html"
     },
     {
       "source": "/category/video",
-      "destination": "/index.html"
+      "destination": "/pages/category/video.html"
     },
     {
       "source": "/category/audio",
-      "destination": "/index.html"
+      "destination": "/pages/category/audio.html"
     },
     {
       "source": "/category/coding",
-      "destination": "/index.html"
+      "destination": "/pages/category/coding.html"
     },
     {
       "source": "/category/productivity",
-      "destination": "/index.html"
+      "destination": "/pages/category/productivity.html"
     },
     {
       "source": "/category/marketing",
-      "destination": "/index.html"
+      "destination": "/pages/category/marketing.html"
     },
     {
       "source": "/category/design",
-      "destination": "/index.html"
+      "destination": "/pages/category/design.html"
     },
     {
       "source": "/category/business",
-      "destination": "/index.html"
+      "destination": "/pages/category/business.html"
     },
     {
       "source": "/tool/chatgpt",
-      "destination": "/index.html"
+      "destination": "/pages/tool/chatgpt.html"
     },
     {
       "source": "/tool/claude",
-      "destination": "/index.html"
+      "destination": "/pages/tool/claude.html"
     },
     {
       "source": "/tool/gemini",
-      "destination": "/index.html"
+      "destination": "/pages/tool/gemini.html"
     },
     {
       "source": "/tool/perplexity",
-      "destination": "/index.html"
+      "destination": "/pages/tool/perplexity.html"
     },
     {
       "source": "/tool/microsoft-copilot",
-      "destination": "/index.html"
+      "destination": "/pages/tool/microsoft-copilot.html"
+    },
+    {
+      "source": "/tool/grok",
+      "destination": "/pages/tool/grok.html"
+    },
+    {
+      "source": "/tool/deepseek",
+      "destination": "/pages/tool/deepseek.html"
+    },
+    {
+      "source": "/tool/poe",
+      "destination": "/pages/tool/poe.html"
+    },
+    {
+      "source": "/tool/character-ai",
+      "destination": "/pages/tool/character-ai.html"
     },
     {
       "source": "/tool/grammarly",
-      "destination": "/index.html"
+      "destination": "/pages/tool/grammarly.html"
     },
     {
       "source": "/tool/jasper",
-      "destination": "/index.html"
+      "destination": "/pages/tool/jasper.html"
     },
     {
       "source": "/tool/writesonic",
-      "destination": "/index.html"
+      "destination": "/pages/tool/writesonic.html"
     },
     {
       "source": "/tool/quillbot",
-      "destination": "/index.html"
+      "destination": "/pages/tool/quillbot.html"
+    },
+    {
+      "source": "/tool/sudowrite",
+      "destination": "/pages/tool/sudowrite.html"
+    },
+    {
+      "source": "/tool/prowritingaid",
+      "destination": "/pages/tool/prowritingaid.html"
     },
     {
       "source": "/tool/midjourney",
-      "destination": "/index.html"
+      "destination": "/pages/tool/midjourney.html"
     },
     {
       "source": "/tool/ideogram",
-      "destination": "/index.html"
+      "destination": "/pages/tool/ideogram.html"
     },
     {
       "source": "/tool/leonardo",
-      "destination": "/index.html"
+      "destination": "/pages/tool/leonardo.html"
     },
     {
       "source": "/tool/adobe-firefly",
-      "destination": "/index.html"
+      "destination": "/pages/tool/adobe-firefly.html"
     },
     {
       "source": "/tool/stable-diffusion",
-      "destination": "/index.html"
+      "destination": "/pages/tool/stable-diffusion.html"
+    },
+    {
+      "source": "/tool/flux",
+      "destination": "/pages/tool/flux.html"
+    },
+    {
+      "source": "/tool/recraft",
+      "destination": "/pages/tool/recraft.html"
+    },
+    {
+      "source": "/tool/krea",
+      "destination": "/pages/tool/krea.html"
     },
     {
       "source": "/tool/runway",
-      "destination": "/index.html"
+      "destination": "/pages/tool/runway.html"
     },
     {
       "source": "/tool/descript",
-      "destination": "/index.html"
+      "destination": "/pages/tool/descript.html"
     },
     {
       "source": "/tool/opus-clip",
-      "destination": "/index.html"
+      "destination": "/pages/tool/opus-clip.html"
     },
     {
       "source": "/tool/heygen",
-      "destination": "/index.html"
+      "destination": "/pages/tool/heygen.html"
     },
     {
       "source": "/tool/synthesia",
-      "destination": "/index.html"
+      "destination": "/pages/tool/synthesia.html"
     },
     {
       "source": "/tool/capcut",
-      "destination": "/index.html"
+      "destination": "/pages/tool/capcut.html"
+    },
+    {
+      "source": "/tool/pika",
+      "destination": "/pages/tool/pika.html"
+    },
+    {
+      "source": "/tool/luma-dream-machine",
+      "destination": "/pages/tool/luma-dream-machine.html"
+    },
+    {
+      "source": "/tool/kling-ai",
+      "destination": "/pages/tool/kling-ai.html"
     },
     {
       "source": "/tool/elevenlabs",
-      "destination": "/index.html"
+      "destination": "/pages/tool/elevenlabs.html"
     },
     {
       "source": "/tool/suno",
-      "destination": "/index.html"
+      "destination": "/pages/tool/suno.html"
     },
     {
       "source": "/tool/udio",
-      "destination": "/index.html"
+      "destination": "/pages/tool/udio.html"
     },
     {
       "source": "/tool/murf",
-      "destination": "/index.html"
+      "destination": "/pages/tool/murf.html"
+    },
+    {
+      "source": "/tool/speechify",
+      "destination": "/pages/tool/speechify.html"
+    },
+    {
+      "source": "/tool/fish-audio",
+      "destination": "/pages/tool/fish-audio.html"
+    },
+    {
+      "source": "/tool/auphonic",
+      "destination": "/pages/tool/auphonic.html"
     },
     {
       "source": "/tool/github-copilot",
-      "destination": "/index.html"
+      "destination": "/pages/tool/github-copilot.html"
     },
     {
       "source": "/tool/cursor",
-      "destination": "/index.html"
+      "destination": "/pages/tool/cursor.html"
     },
     {
       "source": "/tool/windsurf",
-      "destination": "/index.html"
+      "destination": "/pages/tool/windsurf.html"
     },
     {
       "source": "/tool/replit",
-      "destination": "/index.html"
+      "destination": "/pages/tool/replit.html"
+    },
+    {
+      "source": "/tool/claude-code",
+      "destination": "/pages/tool/claude-code.html"
+    },
+    {
+      "source": "/tool/v0",
+      "destination": "/pages/tool/v0.html"
+    },
+    {
+      "source": "/tool/lovable",
+      "destination": "/pages/tool/lovable.html"
     },
     {
       "source": "/tool/notion-ai",
-      "destination": "/index.html"
+      "destination": "/pages/tool/notion-ai.html"
     },
     {
       "source": "/tool/otter",
-      "destination": "/index.html"
+      "destination": "/pages/tool/otter.html"
     },
     {
       "source": "/tool/fireflies",
-      "destination": "/index.html"
+      "destination": "/pages/tool/fireflies.html"
     },
     {
       "source": "/tool/motion",
-      "destination": "/index.html"
+      "destination": "/pages/tool/motion.html"
     },
     {
       "source": "/tool/gamma",
-      "destination": "/index.html"
+      "destination": "/pages/tool/gamma.html"
+    },
+    {
+      "source": "/tool/granola",
+      "destination": "/pages/tool/granola.html"
+    },
+    {
+      "source": "/tool/fathom",
+      "destination": "/pages/tool/fathom.html"
+    },
+    {
+      "source": "/tool/read-ai",
+      "destination": "/pages/tool/read-ai.html"
     },
     {
       "source": "/tool/copy-ai",
-      "destination": "/index.html"
+      "destination": "/pages/tool/copy-ai.html"
     },
     {
       "source": "/tool/adcreative",
-      "destination": "/index.html"
+      "destination": "/pages/tool/adcreative.html"
     },
     {
       "source": "/tool/surfer",
-      "destination": "/index.html"
+      "destination": "/pages/tool/surfer.html"
     },
     {
       "source": "/tool/anyword",
-      "destination": "/index.html"
+      "destination": "/pages/tool/anyword.html"
+    },
+    {
+      "source": "/tool/semrush",
+      "destination": "/pages/tool/semrush.html"
+    },
+    {
+      "source": "/tool/predis-ai",
+      "destination": "/pages/tool/predis-ai.html"
+    },
+    {
+      "source": "/tool/taplio",
+      "destination": "/pages/tool/taplio.html"
     },
     {
       "source": "/tool/canva",
-      "destination": "/index.html"
+      "destination": "/pages/tool/canva.html"
     },
     {
       "source": "/tool/figma",
-      "destination": "/index.html"
+      "destination": "/pages/tool/figma.html"
     },
     {
       "source": "/tool/framer",
-      "destination": "/index.html"
+      "destination": "/pages/tool/framer.html"
     },
     {
       "source": "/tool/looka",
-      "destination": "/index.html"
+      "destination": "/pages/tool/looka.html"
+    },
+    {
+      "source": "/tool/uizard",
+      "destination": "/pages/tool/uizard.html"
+    },
+    {
+      "source": "/tool/relume",
+      "destination": "/pages/tool/relume.html"
+    },
+    {
+      "source": "/tool/khroma",
+      "destination": "/pages/tool/khroma.html"
     },
     {
       "source": "/tool/zapier",
-      "destination": "/index.html"
+      "destination": "/pages/tool/zapier.html"
     },
     {
       "source": "/tool/make",
-      "destination": "/index.html"
+      "destination": "/pages/tool/make.html"
     },
     {
       "source": "/tool/hubspot",
-      "destination": "/index.html"
+      "destination": "/pages/tool/hubspot.html"
     },
     {
       "source": "/tool/airtable",
-      "destination": "/index.html"
+      "destination": "/pages/tool/airtable.html"
+    },
+    {
+      "source": "/tool/n8n",
+      "destination": "/pages/tool/n8n.html"
+    },
+    {
+      "source": "/tool/lindy",
+      "destination": "/pages/tool/lindy.html"
+    },
+    {
+      "source": "/tool/gumloop",
+      "destination": "/pages/tool/gumloop.html"
     },
     {
       "source": "/roundups",
-      "destination": "/index.html"
+      "destination": "/pages/roundups.html"
     },
     {
       "source": "/roundup/best-ai-tools-for-small-business-marketing",
-      "destination": "/index.html"
+      "destination": "/pages/roundup/best-ai-tools-for-small-business-marketing.html"
     },
     {
       "source": "/roundup/best-ai-tools-for-video-creation",
-      "destination": "/index.html"
+      "destination": "/pages/roundup/best-ai-tools-for-video-creation.html"
     },
     {
       "source": "/blog",
-      "destination": "/index.html"
+      "destination": "/pages/blog.html"
     },
     {
       "source": "/blog/best-ai-logo-maker",
-      "destination": "/index.html"
+      "destination": "/pages/blog/best-ai-logo-maker.html"
     },
     {
       "source": "/blog/best-ai-tool-for-presentations",
-      "destination": "/index.html"
+      "destination": "/pages/blog/best-ai-tool-for-presentations.html"
     },
     {
       "source": "/blog/can-ai-generate-music-with-vocals",
-      "destination": "/index.html"
+      "destination": "/pages/blog/can-ai-generate-music-with-vocals.html"
     },
     {
       "source": "/blog/best-ai-voice-generator",
-      "destination": "/index.html"
+      "destination": "/pages/blog/best-ai-voice-generator.html"
     },
     {
       "source": "/blog/is-chatgpt-free",
-      "destination": "/index.html"
+      "destination": "/pages/blog/is-chatgpt-free.html"
     },
     {
       "source": "/blog/best-ai-tools-for-youtube-creators",
-      "destination": "/index.html"
+      "destination": "/pages/blog/best-ai-tools-for-youtube-creators.html"
     },
     {
       "source": "/blog/best-ai-coding-tools",
-      "destination": "/index.html"
+      "destination": "/pages/blog/best-ai-coding-tools.html"
     },
     {
       "source": "/blog/ai-meeting-notes-tools",
-      "destination": "/index.html"
+      "destination": "/pages/blog/ai-meeting-notes-tools.html"
     },
     {
       "source": "/blog/ai-image-generators-compared",
-      "destination": "/index.html"
+      "destination": "/pages/blog/ai-image-generators-compared.html"
     },
     {
       "source": "/blog/how-to-choose-the-right-ai-tool",
-      "destination": "/index.html"
+      "destination": "/pages/blog/how-to-choose-the-right-ai-tool.html"
     },
     {
       "source": "/blog/chatgpt-vs-claude-vs-gemini",
-      "destination": "/index.html"
+      "destination": "/pages/blog/chatgpt-vs-claude-vs-gemini.html"
     },
     {
       "source": "/blog/best-free-ai-tools",
-      "destination": "/index.html"
+      "destination": "/pages/blog/best-free-ai-tools.html"
     },
     {
       "source": "/blog/ai-tools-for-small-business-owners",
-      "destination": "/index.html"
+      "destination": "/pages/blog/ai-tools-for-small-business-owners.html"
     },
     {
       "source": "/submit",
-      "destination": "/index.html"
+      "destination": "/pages/submit.html"
     },
     {
       "source": "/how-we-rank",
-      "destination": "/index.html"
+      "destination": "/pages/how-we-rank.html"
     },
     {
       "source": "/free-ai-tools",
-      "destination": "/index.html"
+      "destination": "/pages/free-ai-tools.html"
     },
     {
       "source": "/freemium-ai-tools",
-      "destination": "/index.html"
+      "destination": "/pages/freemium-ai-tools.html"
     },
     {
       "source": "/listing-pricing",
-      "destination": "/index.html"
+      "destination": "/pages/listing-pricing.html"
     },
     {
       "source": "/advertise",
-      "destination": "/index.html"
+      "destination": "/pages/advertise.html"
     },
     {
       "source": "/all-categories",
-      "destination": "/index.html"
+      "destination": "/pages/all-categories.html"
     },
     {
       "source": "/about",
-      "destination": "/index.html"
+      "destination": "/pages/about.html"
     },
     {
       "source": "/contact",
-      "destination": "/index.html"
+      "destination": "/pages/contact.html"
     },
     {
       "source": "/privacy",
-      "destination": "/index.html"
+      "destination": "/pages/privacy.html"
     },
     {
       "source": "/terms",
-      "destination": "/index.html"
+      "destination": "/pages/terms.html"
     }
   ]
 }

@@ -1,8 +1,8 @@
 ---
-title: "CapCut — What It Does, Pricing, Pros & Cons | RighTool.ai"
+title: "What Is CapCut Best For? Pricing, Pros & Cons | RighTool.ai"
 canonical: https://rightool.ai/tool/capcut
 markdown: https://rightool.ai/md/tool/capcut.md
-lastmod: 2026-12-12
+lastmod: 2026-12-14
 description: "What is CapCut best for? Short-form creators who want a capable free editor on any device. Free, friendly video editor with strong AI captions and cleanup tools. Pricing: Freemium — Free editor · Pro adds effects, storage and AI extras."
 ---
 
@@ -70,8 +70,8 @@ Pick CapCut over Descript when you need a capable free editor on phone, desktop 
 ## Also in Video
 
 - [Descript](https://rightool.ai/tool/descript): Edit video and audio by editing the transcript (Freemium — Free tier · paid plans add transcription hours and AI tools)
-- [Runway](https://rightool.ai/tool/runway): Professional AI video generation and editing suite (Freemium — Free credits · Standard from $12/mo billed yearly)
-- [Opus Clip](https://rightool.ai/tool/opus-clip): Turns long videos into captioned short clips automatically (Freemium — Free tier · Pro unlocks more minutes and removes watermark)
+- [Pika](https://rightool.ai/tool/pika): Short AI clips from many models on one credit balance (Freemium — Free credit packs · Starter US$8/mo billed yearly)
+- [Luma (formerly Dream Machine)](https://rightool.ai/tool/luma-dream-machine): Ray video models in an agent-assisted creative workspace (Paid — No free plan listed · Plus US$25/mo billed yearly)
 
 ## Guides featuring CapCut
 

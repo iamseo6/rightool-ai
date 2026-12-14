@@ -1,8 +1,8 @@
 ---
-title: "Gamma — What It Does, Pricing, Pros & Cons | RighTool.ai"
+title: "What Is Gamma Best For? Pricing, Pros & Cons | RighTool.ai"
 canonical: https://rightool.ai/tool/gamma
 markdown: https://rightool.ai/md/tool/gamma.md
-lastmod: 2026-12-12
+lastmod: 2026-12-14
 description: "What is Gamma best for? Pitches and internal decks that need to look good by this afternoon. Generate polished presentations, documents and sites from a prompt. Pricing: Freemium — Free credits · Plus removes branding and adds AI volume."
 ---
 
@@ -70,8 +70,8 @@ Pick Gamma over Canva when the deck is the job and it is due this afternoon: des
 ## Also in Productivity
 
 - [Canva](https://rightool.ai/tool/canva): Design for everyone, now with a full AI studio built in (Freemium — Free tier · Pro from $13/mo)
-- [Notion AI](https://rightool.ai/tool/notion-ai): AI that searches, summarises and drafts across your Notion workspace (Paid — Included in Business plans · add-on on lower tiers)
-- [Otter.ai](https://rightool.ai/tool/otter): Meeting transcription with live notes, summaries and action items (Freemium — Free tier · Pro from $10/mo billed yearly)
+- [Granola](https://rightool.ai/tool/granola): Bot-free AI notepad for meetings (Freemium — Free Basic · Business US$14/user/mo)
+- [Fathom](https://rightool.ai/tool/fathom): Free AI meeting recorder and summarizer (Freemium — Free for individuals · Premium US$16/user/mo billed yearly)
 
 ## Guides featuring Gamma
 

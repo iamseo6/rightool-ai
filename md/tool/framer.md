@@ -1,8 +1,8 @@
 ---
-title: "Framer — What It Does, Pricing, Pros & Cons | RighTool.ai"
+title: "What Is Framer Best For? Pricing, Pros & Cons | RighTool.ai"
 canonical: https://rightool.ai/tool/framer
 markdown: https://rightool.ai/md/tool/framer.md
-lastmod: 2026-12-12
+lastmod: 2026-12-14
 description: "What is Framer best for? Designers and startups shipping marketing sites without developers. Design and publish real websites — with AI to start the page. Pricing: Freemium — Free tier · paid per-site plans for custom domains."
 ---
 
@@ -70,5 +70,5 @@ Pick Framer over Figma when the design has to become a real website: visual buil
 ## Also in Design
 
 - [Figma](https://rightool.ai/tool/figma): The standard for UI design, adding AI prototyping with Figma Make (Freemium — Free starter · per-seat pricing for pro teams)
-- [Canva](https://rightool.ai/tool/canva): Design for everyone, now with a full AI studio built in (Freemium — Free tier · Pro from $13/mo)
 - [Looka](https://rightool.ai/tool/looka): AI logo maker that hands you a full brand kit (Freemium — Free to generate · pay to download your logo files)
+- [Uizard](https://rightool.ai/tool/uizard): Prompt, screenshot or sketch to UI mockup (Freemium — Free 2 projects · Pro US$12/creator/mo billed yearly)

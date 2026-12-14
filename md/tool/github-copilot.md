@@ -1,8 +1,8 @@
 ---
-title: "GitHub Copilot — What It Does, Pricing, Pros & Cons | RighTool.ai"
+title: "What Is GitHub Copilot Best For? Pricing, Pros & Cons | RighTool.ai"
 canonical: https://rightool.ai/tool/github-copilot
 markdown: https://rightool.ai/md/tool/github-copilot.md
-lastmod: 2026-12-12
+lastmod: 2026-12-14
 description: "What is GitHub Copilot best for? Developers who want AI help without leaving their current editor. AI pair programmer inside your editor and across GitHub. Pricing: Freemium — Free tier · Pro from $10/mo."
 ---
 

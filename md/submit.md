@@ -2,7 +2,7 @@
 title: "Submit your tool | RighTool.ai"
 canonical: https://rightool.ai/submit
 markdown: https://rightool.ai/md/submit.md
-lastmod: 2026-12-12
+lastmod: 2026-12-14
 description: "Get listed in front of people searching for the job your tool does. One rule, in writing: payment buys speed and a labelled featured slot — it never buys a ranking, a roundup spot or a kinder review."
 ---
 

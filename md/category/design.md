@@ -1,9 +1,9 @@
 ---
-title: "What is the best AI design tool for graphics, logos and websites? (4 Curated Picks) | RighTool.ai"
+title: "What is the best AI design tool for graphics, logos and websites? (7 Curated Picks) | RighTool.ai"
 canonical: https://rightool.ai/category/design
 markdown: https://rightool.ai/md/category/design.md
-lastmod: 2026-12-12
-description: "What is the best AI design tool for graphics, logos and websites? Compare 4 curated design tools with honest pros, cons and real pricing."
+lastmod: 2026-12-14
+description: "What is the best AI design tool for graphics, logos and websites? Compare 7 curated design tools with honest pros, cons and real pricing."
 ---
 
 # What is the best AI design tool for graphics, logos and websites?
@@ -12,7 +12,7 @@ Canonical: https://rightool.ai/category/design · Markdown: https://rightool.ai/
 
 Design tools range from general graphics for non-designers to collaborative product UI, published marketing websites and logo-plus-brand-kit generation. The trade-off is speed versus distinctiveness: templates and generators get a business looking legitimate fast, while product teams need components, prototyping and developer handoff.
 
-**What to avoid:** Avoid mistaking a generated logo or template layout for a brand. Check trademark and vector needs with a human, and expect template-heavy work to resemble competitors using the same library. Compare the 4 curated picks below, filter the [full directory](https://rightool.ai/directory) by pricing, or start from [free AI tools](https://rightool.ai/free-ai-tools) if budget decides it.
+**What to avoid:** Avoid mistaking a generated logo or template layout for a brand. Check trademark and vector needs with a human, and expect template-heavy work to resemble competitors using the same library. Compare the 7 curated picks below, filter the [full directory](https://rightool.ai/directory) by pricing, or start from [free AI tools](https://rightool.ai/free-ai-tools) if budget decides it.
 
 ## The picks
 
@@ -22,6 +22,9 @@ Design tools range from general graphics for non-designers to collaborative prod
 | [Figma](https://rightool.ai/tool/figma) | The standard for UI design, adding AI prototyping with Figma Make | Freemium — Free starter · per-seat pricing for pro teams |
 | [Framer](https://rightool.ai/tool/framer) | Design and publish real websites — with AI to start the page | Freemium — Free tier · paid per-site plans for custom domains |
 | [Looka](https://rightool.ai/tool/looka) | AI logo maker that hands you a full brand kit | Freemium — Free to generate · pay to download your logo files |
+| [Uizard](https://rightool.ai/tool/uizard) | Prompt, screenshot or sketch to UI mockup | Freemium — Free 2 projects · Pro US$12/creator/mo billed yearly |
+| [Relume](https://rightool.ai/tool/relume) | AI website builder with sitemap-to-site flow | Freemium — Free on a Relume address · Launch US$12/site/mo billed yearly |
+| [Khroma](https://rightool.ai/tool/khroma) | Colour palettes trained on your taste | Free — Free in the browser · no paid plan listed |
 
 ### [Canva](https://rightool.ai/tool/canva)
 
@@ -47,6 +50,24 @@ Framer lets designers build production websites visually, with a real CMS, hosti
 
 Looka generates logo options from your business name, style and colour preferences, then builds a brand kit around your pick — social templates, business cards, brand guidelines. It will not replace a brand designer, but it gets a new business looking legitimate in an afternoon.
 
+### [Uizard](https://rightool.ai/tool/uizard)
+
+**Best for:** Product managers and founders who need screens to show today.
+
+Uizard turns a text prompt, a screenshot or a hand-drawn wireframe sketch into an editable app or website mockup in the browser. Plans are charged per creator seat while viewers and commenters are free, and AI features such as Autodesigner, screenshot scanning and theme generation draw on a monthly allowance. Pro raises the limits sharply and adds private projects and developer handoff; Business adds a custom brand kit.
+
+### [Relume](https://rightool.ai/tool/relume)
+
+**Best for:** Freelancers and small teams shipping marketing sites.
+
+Relume builds marketing websites with AI, from brief and sitemap through wireframes to a published site you can host on your own domain, or export toward Figma, Webflow and React workflows. Building is free with hosting on a Relume address; Launch hosting adds a custom domain, SSL, unlimited forms and removes the badge, while a Pro AI workspace plan raises monthly AI usage. Editors can be invited without per-seat charges.
+
+### [Khroma](https://rightool.ai/tool/khroma)
+
+**Best for:** Designers exploring colour direction for a new brand or site.
+
+Khroma is a free browser tool that learns which colours you like: you pick a set of favourites, it trains a neural network in your browser, and then generates an endless feed of colour combinations biased toward your taste. Pairs can be viewed as typography, gradients, palettes or on a custom image, searched by hue, tint, name, hex or RGB, and saved to a collection with hex, RGB, CSS code and a WCAG accessibility rating.
+
 ## Guides & comparisons
 
 - [What is the best AI logo maker in 2026? Looka vs Canva compared](https://rightool.ai/blog/best-ai-logo-maker)
@@ -61,7 +82,7 @@ Start with Canva, Figma, Framer. Avoid mistaking a generated logo or template la
 
 ### Are there free design AI tools?
 
-Yes — 4 of the 4 tools in this category are free or have a free tier. Every card shows the pricing model before you click through.
+Yes — 7 of the 7 tools in this category are free or have a free tier. Every card shows the pricing model before you click through.
 
 ### How does RighTool rank design tools?
 
@@ -69,12 +90,12 @@ Editorially, on merit for the job: output quality, honest pricing, and whether w
 
 ## Other categories
 
-- [Chatbots & Assistants](https://rightool.ai/category/chatbots) — Ask, brainstorm, reason (5 tools)
-- [Writing](https://rightool.ai/category/writing) — Drafts, editing, polish (4 tools)
-- [Image Generation](https://rightool.ai/category/image) — Art, photos, graphics (5 tools)
-- [Video](https://rightool.ai/category/video) — Create, edit, repurpose (6 tools)
-- [Audio & Voice](https://rightool.ai/category/audio) — Voices, music, sound (4 tools)
-- [Coding](https://rightool.ai/category/coding) — Write and ship code (4 tools)
-- [Productivity](https://rightool.ai/category/productivity) — Meetings, notes, decks (5 tools)
-- [Marketing](https://rightool.ai/category/marketing) — Copy, ads, SEO (4 tools)
-- [Business & Automation](https://rightool.ai/category/business) — Workflows, CRM, ops (4 tools)
+- [Chatbots & Assistants](https://rightool.ai/category/chatbots) — Ask, brainstorm, reason (9 tools)
+- [Writing](https://rightool.ai/category/writing) — Drafts, editing, polish (6 tools)
+- [Image Generation](https://rightool.ai/category/image) — Art, photos, graphics (8 tools)
+- [Video](https://rightool.ai/category/video) — Create, edit, repurpose (9 tools)
+- [Audio & Voice](https://rightool.ai/category/audio) — Voices, music, sound (7 tools)
+- [Coding](https://rightool.ai/category/coding) — Write and ship code (7 tools)
+- [Productivity](https://rightool.ai/category/productivity) — Meetings, notes, decks (8 tools)
+- [Marketing](https://rightool.ai/category/marketing) — Copy, ads, SEO (7 tools)
+- [Business & Automation](https://rightool.ai/category/business) — Workflows, CRM, ops (7 tools)

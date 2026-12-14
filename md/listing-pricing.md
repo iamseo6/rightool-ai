@@ -2,7 +2,7 @@
 title: "Listing & launch pricing | RighTool.ai"
 canonical: https://rightool.ai/listing-pricing
 markdown: https://rightool.ai/md/listing-pricing.md
-lastmod: 2026-12-12
+lastmod: 2026-12-14
 description: "Three ways to get listed, one rule in writing: payment buys speed and a labelled featured slot — it never buys a ranking, a roundup spot or a kinder review."
 ---
 

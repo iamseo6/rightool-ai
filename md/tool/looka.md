@@ -1,8 +1,8 @@
 ---
-title: "Looka — What It Does, Pricing, Pros & Cons | RighTool.ai"
+title: "What Is Looka Best For? Pricing, Pros & Cons | RighTool.ai"
 canonical: https://rightool.ai/tool/looka
 markdown: https://rightool.ai/md/tool/looka.md
-lastmod: 2026-12-12
+lastmod: 2026-12-14
 description: "What is Looka best for? New businesses that need a logo and basic brand kit fast. AI logo maker that hands you a full brand kit. Pricing: Freemium — Free to generate · pay to download your logo files."
 ---
 
@@ -70,8 +70,8 @@ Pick Looka over Canva when a new business needs a logo and basic brand kit fast:
 ## Also in Design
 
 - [Canva](https://rightool.ai/tool/canva): Design for everyone, now with a full AI studio built in (Freemium — Free tier · Pro from $13/mo)
-- [Figma](https://rightool.ai/tool/figma): The standard for UI design, adding AI prototyping with Figma Make (Freemium — Free starter · per-seat pricing for pro teams)
-- [Framer](https://rightool.ai/tool/framer): Design and publish real websites — with AI to start the page (Freemium — Free tier · paid per-site plans for custom domains)
+- [Uizard](https://rightool.ai/tool/uizard): Prompt, screenshot or sketch to UI mockup (Freemium — Free 2 projects · Pro US$12/creator/mo billed yearly)
+- [Relume](https://rightool.ai/tool/relume): AI website builder with sitemap-to-site flow (Freemium — Free on a Relume address · Launch US$12/site/mo billed yearly)
 
 ## Guides featuring Looka
 

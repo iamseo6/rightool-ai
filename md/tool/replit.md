@@ -1,8 +1,8 @@
 ---
-title: "Replit — What It Does, Pricing, Pros & Cons | RighTool.ai"
+title: "What Is Replit Best For? Pricing, Pros & Cons | RighTool.ai"
 canonical: https://rightool.ai/tool/replit
 markdown: https://rightool.ai/md/tool/replit.md
-lastmod: 2026-12-12
+lastmod: 2026-12-14
 description: "What is Replit best for? Founders and tinkerers going from idea to a live app fast. Describe an app and watch it get built and deployed in your browser. Pricing: Freemium — Free tier · Core from $20/mo billed yearly."
 ---
 
@@ -70,8 +70,8 @@ Pick Replit over Cursor when the goal is going from idea to a live app fast: a c
 ## Also in Coding
 
 - [Cursor](https://rightool.ai/tool/cursor): AI-first code editor that edits whole features, not just lines (Freemium — Free tier · Pro from $20/mo)
-- [GitHub Copilot](https://rightool.ai/tool/github-copilot): AI pair programmer inside your editor and across GitHub (Freemium — Free tier · Pro from $10/mo)
-- [Windsurf](https://rightool.ai/tool/windsurf): Agentic code editor with a generous free tier (Freemium — Free tier · Pro from $15/mo)
+- [Claude Code](https://rightool.ai/tool/claude-code): Agentic coding in your terminal and editor (Paid — Included with paid Claude plans · Pro US$17/mo billed yearly)
+- [v0 by Vercel](https://rightool.ai/tool/v0): Prompt-to-app builder from Vercel (Freemium — Free 7 messages/day · Plus US$30/user/mo)
 
 ## Guides featuring Replit
 

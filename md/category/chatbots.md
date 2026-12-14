@@ -1,9 +1,9 @@
 ---
-title: "What is the best AI chatbot or assistant for the job? (5 Curated Picks) | RighTool.ai"
+title: "What is the best AI chatbot or assistant for the job? (9 Curated Picks) | RighTool.ai"
 canonical: https://rightool.ai/category/chatbots
 markdown: https://rightool.ai/md/category/chatbots.md
-lastmod: 2026-12-12
-description: "What is the best AI chatbot or assistant for the job? Compare 5 curated chatbots & assistants tools with honest pros, cons and real pricing."
+lastmod: 2026-12-14
+description: "What is the best AI chatbot or assistant for the job? Compare 9 curated chatbots & assistants tools with honest pros, cons and real pricing."
 ---
 
 # What is the best AI chatbot or assistant for the job?
@@ -12,7 +12,7 @@ Canonical: https://rightool.ai/category/chatbots · Markdown: https://rightool.a
 
 Chatbots and assistants are for people who need answers, drafts, analysis or code help in conversation, without learning a specialist tool first. The real trade-off is breadth versus fit: a general all-rounder covers the whole day, while a cited answer engine, a long-document specialist, or the assistant already inside your office suite wins when that one job dominates.
 
-**What to avoid:** Avoid choosing on hype or a single demo answer. Test the same real task in two assistants, check anything factual against sources, and watch where the free tier caps the best models. Compare the 5 curated picks below, filter the [full directory](https://rightool.ai/directory) by pricing, or start from [free AI tools](https://rightool.ai/free-ai-tools) if budget decides it.
+**What to avoid:** Avoid choosing on hype or a single demo answer. Test the same real task in two assistants, check anything factual against sources, and watch where the free tier caps the best models. Compare the 9 curated picks below, filter the [full directory](https://rightool.ai/directory) by pricing, or start from [free AI tools](https://rightool.ai/free-ai-tools) if budget decides it.
 
 ## The picks
 
@@ -23,6 +23,10 @@ Chatbots and assistants are for people who need answers, drafts, analysis or cod
 | [Gemini](https://rightool.ai/tool/gemini) | Google’s AI assistant, woven into Search, Gmail, Docs and Android | Freemium — Free tier · Google AI Pro from $19.99/mo |
 | [Perplexity](https://rightool.ai/tool/perplexity) | An answer engine that searches the live web and cites its sources | Freemium — Free tier · Pro from $20/mo |
 | [Microsoft Copilot](https://rightool.ai/tool/microsoft-copilot) | AI built into Windows, Edge and Microsoft 365 apps | Freemium — Free tier · Copilot Pro from $20/mo |
+| [Grok](https://rightool.ai/tool/grok) | xAI's chatbot, now bundled with X and Grok Build | Freemium — Free limited · Plus US$8/mo, Premium US$30/mo |
+| [DeepSeek](https://rightool.ai/tool/deepseek) | Free chat with a low-cost developer API behind it | Free — Free chat · API billed per token |
+| [Poe](https://rightool.ai/tool/poe) | Many AI models and bots under one points balance | Freemium — Free daily points · paid point plans; prices vary by region |
+| [Character.AI](https://rightool.ai/tool/character-ai) | Chat with fictional and user-created characters | Freemium — Free with ads · lite US$4.99/mo, c.ai+ US$94.99/yr in the US |
 
 ### [ChatGPT](https://rightool.ai/tool/chatgpt)
 
@@ -54,6 +58,30 @@ Perplexity works like a search engine that reads the results for you: ask a ques
 
 Microsoft’s assistant sits inside Windows, Edge, Word, Excel, Outlook and Teams. It drafts documents, summarises meetings and email threads, and builds spreadsheets from prompts. For offices standardised on Microsoft 365, it is the AI that is already installed.
 
+### [Grok](https://rightool.ai/tool/grok)
+
+**Best for:** People already on X who want one subscription for chat, media generation and coding agents.
+
+Grok is xAI's conversational assistant for chat, voice, image and video generation, and agent-style tasks, sold to new customers through The X Subscription rather than as a standalone AI plan. Paid tiers mainly buy a larger shared weekly usage pool, with higher tiers adding the latest models and agent features. That bundle is the point — and the catch — if you only want a chatbot.
+
+### [DeepSeek](https://rightool.ai/tool/deepseek)
+
+**Best for:** Budget-conscious users and developers who want strong reasoning without a chat subscription.
+
+DeepSeek offers a free web and app chatbot with reasoning and search modes, plus a pay-as-you-go API for developers. Its API models support a 1M-token context window and OpenAI- and Anthropic-compatible formats, which makes it easy to drop into existing tools. There is no paid chat subscription to upgrade to, so capacity and limits are whatever the free service provides.
+
+### [Poe](https://rightool.ai/tool/poe)
+
+**Best for:** Model comparers who want GPT, Claude, Gemini and others in one place.
+
+Poe, from Quora, puts chatbots from several AI labs — plus image, video and audio bots and user-created bots — behind one account. Instead of separate subscriptions, you spend compute points, and each bot charges its own rate per message. It is a practical way to compare models on the same prompt without maintaining five logins.
+
+### [Character.AI](https://rightool.ai/tool/character-ai)
+
+**Best for:** Roleplay, storytelling and character-driven conversation.
+
+Character.AI is built around persona chat rather than productivity: you talk with characters created by the community or make your own, with memory pins and a lorebook to keep a story consistent. Free messaging is unlimited but ad-supported, while paid tiers reduce ads, improve memory and unlock premium chat styles. It is entertainment and roleplay first, and should be judged on those terms.
+
 ## Guides & comparisons
 
 - [Is ChatGPT free? What the free tier covers (and what Plus adds)](https://rightool.ai/blog/is-chatgpt-free)
@@ -68,7 +96,7 @@ Start with ChatGPT, Claude, Gemini. Avoid choosing on hype or a single demo answ
 
 ### Are there free chatbots & assistants AI tools?
 
-Yes — 5 of the 5 tools in this category are free or have a free tier. Every card shows the pricing model before you click through.
+Yes — 9 of the 9 tools in this category are free or have a free tier. Every card shows the pricing model before you click through.
 
 ### How does RighTool rank chatbots & assistants tools?
 
@@ -76,12 +104,12 @@ Editorially, on merit for the job: output quality, honest pricing, and whether w
 
 ## Other categories
 
-- [Writing](https://rightool.ai/category/writing) — Drafts, editing, polish (4 tools)
-- [Image Generation](https://rightool.ai/category/image) — Art, photos, graphics (5 tools)
-- [Video](https://rightool.ai/category/video) — Create, edit, repurpose (6 tools)
-- [Audio & Voice](https://rightool.ai/category/audio) — Voices, music, sound (4 tools)
-- [Coding](https://rightool.ai/category/coding) — Write and ship code (4 tools)
-- [Productivity](https://rightool.ai/category/productivity) — Meetings, notes, decks (5 tools)
-- [Marketing](https://rightool.ai/category/marketing) — Copy, ads, SEO (4 tools)
-- [Design](https://rightool.ai/category/design) — Interfaces, logos, sites (4 tools)
-- [Business & Automation](https://rightool.ai/category/business) — Workflows, CRM, ops (4 tools)
+- [Writing](https://rightool.ai/category/writing) — Drafts, editing, polish (6 tools)
+- [Image Generation](https://rightool.ai/category/image) — Art, photos, graphics (8 tools)
+- [Video](https://rightool.ai/category/video) — Create, edit, repurpose (9 tools)
+- [Audio & Voice](https://rightool.ai/category/audio) — Voices, music, sound (7 tools)
+- [Coding](https://rightool.ai/category/coding) — Write and ship code (7 tools)
+- [Productivity](https://rightool.ai/category/productivity) — Meetings, notes, decks (8 tools)
+- [Marketing](https://rightool.ai/category/marketing) — Copy, ads, SEO (7 tools)
+- [Design](https://rightool.ai/category/design) — Interfaces, logos, sites (7 tools)
+- [Business & Automation](https://rightool.ai/category/business) — Workflows, CRM, ops (7 tools)

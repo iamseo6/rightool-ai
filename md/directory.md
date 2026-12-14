@@ -1,15 +1,15 @@
 ---
-title: "Which AI Tool Do You Need? — 45 Curated Tools by Job | RighTool.ai"
+title: "Which AI Tool Do You Need? — 75 Curated Tools by Job | RighTool.ai"
 canonical: https://rightool.ai/directory
 markdown: https://rightool.ai/md/directory.md
-lastmod: 2026-12-12
+lastmod: 2026-12-14
 ---
 
 # Which AI tool do you need?
 
 Canonical: https://rightool.ai/directory · Markdown: https://rightool.ai/md/directory.md
 
-Every tool we list, in one place — 45 curated AI tools across 10 categories. Check the real pricing model before you click out. Rankings are editorial, never paid.
+Every tool we list, in one place — 75 curated AI tools across 10 categories. Check the real pricing model before you click out. Rankings are editorial, never paid.
 
 ## [Chatbots & Assistants](https://rightool.ai/category/chatbots) — Ask, brainstorm, reason
 
@@ -20,6 +20,10 @@ Every tool we list, in one place — 45 curated AI tools across 10 categories. C
 | [Gemini](https://rightool.ai/tool/gemini) | Chatbots & Assistants | Google’s AI assistant, woven into Search, Gmail, Docs and Android | Freemium — Free tier · Google AI Pro from $19.99/mo |
 | [Perplexity](https://rightool.ai/tool/perplexity) | Chatbots & Assistants | An answer engine that searches the live web and cites its sources | Freemium — Free tier · Pro from $20/mo |
 | [Microsoft Copilot](https://rightool.ai/tool/microsoft-copilot) | Chatbots & Assistants | AI built into Windows, Edge and Microsoft 365 apps | Freemium — Free tier · Copilot Pro from $20/mo |
+| [Grok](https://rightool.ai/tool/grok) | Chatbots & Assistants | xAI's chatbot, now bundled with X and Grok Build | Freemium — Free limited · Plus US$8/mo, Premium US$30/mo |
+| [DeepSeek](https://rightool.ai/tool/deepseek) | Chatbots & Assistants | Free chat with a low-cost developer API behind it | Free — Free chat · API billed per token |
+| [Poe](https://rightool.ai/tool/poe) | Chatbots & Assistants | Many AI models and bots under one points balance | Freemium — Free daily points · paid point plans; prices vary by region |
+| [Character.AI](https://rightool.ai/tool/character-ai) | Chatbots & Assistants | Chat with fictional and user-created characters | Freemium — Free with ads · lite US$4.99/mo, c.ai+ US$94.99/yr in the US |
 
 ## [Writing](https://rightool.ai/category/writing) — Drafts, editing, polish
 
@@ -29,6 +33,8 @@ Every tool we list, in one place — 45 curated AI tools across 10 categories. C
 | [Jasper](https://rightool.ai/tool/jasper) | Writing | AI writing platform built for marketing teams and brand voice | Paid — From $39/mo billed yearly |
 | [Writesonic](https://rightool.ai/tool/writesonic) | Writing | Affordable AI writer for SEO articles and marketing copy | Freemium — Free trial · paid plans scale with word volume |
 | [QuillBot](https://rightool.ai/tool/quillbot) | Writing | Paraphrasing and rewriting tool loved by students and ESL writers | Freemium — Free tier · Premium unlocks all modes and longer inputs |
+| [Sudowrite](https://rightool.ai/tool/sudowrite) | Writing | Fiction-first drafting with a story bible | Paid — Free trial · paid from US$10/mo billed yearly |
+| [ProWritingAid](https://rightool.ai/tool/prowritingaid) | Writing | Deep style reports for long-form manuscripts | Freemium — Free 500 words at a time · Premium US$10/mo billed yearly |
 
 ## [Image Generation](https://rightool.ai/category/image) — Art, photos, graphics
 
@@ -39,6 +45,9 @@ Every tool we list, in one place — 45 curated AI tools across 10 categories. C
 | [Leonardo AI](https://rightool.ai/tool/leonardo) | Image Generation | Image platform for game assets, textures and production art | Freemium — Free tier with daily tokens · paid plans from $10/mo |
 | [Adobe Firefly](https://rightool.ai/tool/adobe-firefly) | Image Generation | Generative AI inside Photoshop and Express, trained on licensed content | Freemium — Free credits · included with many Creative Cloud plans |
 | [Stable Diffusion](https://rightool.ai/tool/stable-diffusion) | Image Generation | Free, open-source image generation you can run on your own computer | Free — Open source · free to run locally |
+| [FLUX (Black Forest Labs)](https://rightool.ai/tool/flux) | Image Generation | Pay-per-image models for builders, plus open weights | Paid — Pay as you go per image · no free tier listed |
+| [Recraft](https://rightool.ai/tool/recraft) | Image Generation | Brand graphics and editable SVG vectors from prompts | Freemium — Free for personal use · Basic US$10/mo billed yearly |
+| [Krea](https://rightool.ai/tool/krea) | Image Generation | Real-time canvas with many image and video models | Freemium — Free 100 units/day · Basic US$5.25/mo billed yearly |
 
 ## [Video](https://rightool.ai/category/video) — Create, edit, repurpose
 
@@ -50,6 +59,9 @@ Every tool we list, in one place — 45 curated AI tools across 10 categories. C
 | [HeyGen](https://rightool.ai/tool/heygen) | Video | Realistic AI avatar videos and automatic video translation | Freemium — Free credits · Creator from $29/mo |
 | [Synthesia](https://rightool.ai/tool/synthesia) | Video | Enterprise AI avatar videos for training and internal comms | Paid — Starter from $22/mo billed yearly |
 | [CapCut](https://rightool.ai/tool/capcut) | Video | Free, friendly video editor with strong AI captions and cleanup tools | Freemium — Free editor · Pro adds effects, storage and AI extras |
+| [Pika](https://rightool.ai/tool/pika) | Video | Short AI clips from many models on one credit balance | Freemium — Free credit packs · Starter US$8/mo billed yearly |
+| [Luma (formerly Dream Machine)](https://rightool.ai/tool/luma-dream-machine) | Video | Ray video models in an agent-assisted creative workspace | Paid — No free plan listed · Plus US$25/mo billed yearly |
+| [Kling AI](https://rightool.ai/tool/kling-ai) | Video | Low entry price for capable video and image generation | Freemium — Free Basic · Standard renews at US$8.80/mo |
 
 ## [Audio & Voice](https://rightool.ai/category/audio) — Voices, music, sound
 
@@ -59,6 +71,9 @@ Every tool we list, in one place — 45 curated AI tools across 10 categories. C
 | [Suno](https://rightool.ai/tool/suno) | Audio & Voice | Generate complete songs — vocals included — from a text prompt | Freemium — Free credits daily · Pro from $8/mo with commercial rights |
 | [Udio](https://rightool.ai/tool/udio) | Audio & Voice | High-fidelity AI music generation with remix and extend tools | Freemium — Free credits · paid plans add credits and commercial terms |
 | [Murf AI](https://rightool.ai/tool/murf) | Audio & Voice | Voiceover studio with a large voice library and timeline editing | Paid — Free trial · paid plans scale by voice minutes and seats |
+| [Speechify](https://rightool.ai/tool/speechify) | Audio & Voice | Turns documents and web pages into listening | Freemium — Free basic voices · Premium US$139/yr on the web |
+| [Fish Audio](https://rightool.ai/tool/fish-audio) | Audio & Voice | Voice generation and cloning with a usable free tier | Freemium — Free 8,000 credits/mo · Plus US$11/mo billed yearly |
+| [Auphonic](https://rightool.ai/tool/auphonic) | Audio & Voice | Automatic loudness, cleanup and shownotes for recordings | Freemium — Free 2 hrs/mo with jingle · plans from US$11/mo billed yearly |
 
 ## [Coding](https://rightool.ai/category/coding) — Write and ship code
 
@@ -68,6 +83,9 @@ Every tool we list, in one place — 45 curated AI tools across 10 categories. C
 | [Cursor](https://rightool.ai/tool/cursor) | Coding | AI-first code editor that edits whole features, not just lines | Freemium — Free tier · Pro from $20/mo |
 | [Windsurf](https://rightool.ai/tool/windsurf) | Coding | Agentic code editor with a generous free tier | Freemium — Free tier · Pro from $15/mo |
 | [Replit](https://rightool.ai/tool/replit) | Coding | Describe an app and watch it get built and deployed in your browser | Freemium — Free tier · Core from $20/mo billed yearly |
+| [Claude Code](https://rightool.ai/tool/claude-code) | Coding | Agentic coding in your terminal and editor | Paid — Included with paid Claude plans · Pro US$17/mo billed yearly |
+| [v0 by Vercel](https://rightool.ai/tool/v0) | Coding | Prompt-to-app builder from Vercel | Freemium — Free 7 messages/day · Plus US$30/user/mo |
+| [Lovable](https://rightool.ai/tool/lovable) | Coding | Build full-stack web apps by chatting | Freemium — Free 5 credits/day · Pro from US$25/mo |
 
 ## [Productivity](https://rightool.ai/category/productivity) — Meetings, notes, decks
 
@@ -78,6 +96,9 @@ Every tool we list, in one place — 45 curated AI tools across 10 categories. C
 | [Fireflies.ai](https://rightool.ai/tool/fireflies) | Productivity | AI meeting notetaker that plugs notes straight into your CRM | Freemium — Free tier · Pro from $10/mo billed yearly |
 | [Motion](https://rightool.ai/tool/motion) | Productivity | AI calendar that schedules your tasks around your meetings automatically | Paid — From $19/mo billed yearly |
 | [Gamma](https://rightool.ai/tool/gamma) | Productivity | Generate polished presentations, documents and sites from a prompt | Freemium — Free credits · Plus removes branding and adds AI volume |
+| [Granola](https://rightool.ai/tool/granola) | Productivity | Bot-free AI notepad for meetings | Freemium — Free Basic · Business US$14/user/mo |
+| [Fathom](https://rightool.ai/tool/fathom) | Productivity | Free AI meeting recorder and summarizer | Freemium — Free for individuals · Premium US$16/user/mo billed yearly |
+| [Read AI](https://rightool.ai/tool/read-ai) | Productivity | Meeting reports, coach and enterprise search | Freemium — Free 5 transcripts/mo · Pro US$15/user/mo billed yearly |
 
 ## [Marketing](https://rightool.ai/category/marketing) — Copy, ads, SEO
 
@@ -87,6 +108,9 @@ Every tool we list, in one place — 45 curated AI tools across 10 categories. C
 | [AdCreative.ai](https://rightool.ai/tool/adcreative) | Marketing | Generate conversion-focused ad creatives in bulk | Paid — Paid plans · free trial available |
 | [Surfer SEO](https://rightool.ai/tool/surfer) | Marketing | SEO content editor that tells you exactly what a ranking page needs | Paid — Paid plans · priced per content editor credits |
 | [Anyword](https://rightool.ai/tool/anyword) | Marketing | Marketing copy scored by predicted performance before you publish | Paid — From $39/mo billed yearly |
+| [Semrush](https://rightool.ai/tool/semrush) | Marketing | SEO and AI-search visibility platform | Freemium — Limited free account · SEO plans from about US$139.95/mo |
+| [Predis.ai](https://rightool.ai/tool/predis-ai) | Marketing | AI ads and social content by brand | Paid — No free plan · Core US$19/mo billed yearly; 3-day trial |
+| [Taplio](https://rightool.ai/tool/taplio) | Marketing | LinkedIn writing, scheduling and analytics | Paid — No free plan · AI writer from US$49/mo billed annually |
 
 ## [Design](https://rightool.ai/category/design) — Interfaces, logos, sites
 
@@ -96,6 +120,9 @@ Every tool we list, in one place — 45 curated AI tools across 10 categories. C
 | [Figma](https://rightool.ai/tool/figma) | Design | The standard for UI design, adding AI prototyping with Figma Make | Freemium — Free starter · per-seat pricing for pro teams |
 | [Framer](https://rightool.ai/tool/framer) | Design | Design and publish real websites — with AI to start the page | Freemium — Free tier · paid per-site plans for custom domains |
 | [Looka](https://rightool.ai/tool/looka) | Design | AI logo maker that hands you a full brand kit | Freemium — Free to generate · pay to download your logo files |
+| [Uizard](https://rightool.ai/tool/uizard) | Design | Prompt, screenshot or sketch to UI mockup | Freemium — Free 2 projects · Pro US$12/creator/mo billed yearly |
+| [Relume](https://rightool.ai/tool/relume) | Design | AI website builder with sitemap-to-site flow | Freemium — Free on a Relume address · Launch US$12/site/mo billed yearly |
+| [Khroma](https://rightool.ai/tool/khroma) | Design | Colour palettes trained on your taste | Free — Free in the browser · no paid plan listed |
 
 ## [Business & Automation](https://rightool.ai/category/business) — Workflows, CRM, ops
 
@@ -105,3 +132,6 @@ Every tool we list, in one place — 45 curated AI tools across 10 categories. C
 | [Make](https://rightool.ai/tool/make) | Business & Automation | Visual automation builder with more power per dollar than rivals | Freemium — Free tier · Core from $9/mo |
 | [HubSpot](https://rightool.ai/tool/hubspot) | Business & Automation | CRM platform with AI (Breeze) across marketing, sales and service | Freemium — Free CRM · paid hubs and AI credits scale with seats |
 | [Airtable](https://rightool.ai/tool/airtable) | Business & Automation | Spreadsheet-database hybrid for running operations, now with AI fields | Freemium — Free tier · Team from $20/user/mo billed yearly |
+| [n8n](https://rightool.ai/tool/n8n) | Business & Automation | Workflow automation you can self-host | Freemium — Free self-hosted Community · Cloud from €20/mo billed annually |
+| [Lindy](https://rightool.ai/tool/lindy) | Business & Automation | AI teammate for inbox, meetings and routines | Paid — Paid by credits · Plus US$29.99/user/mo on pricing page |
+| [Gumloop](https://rightool.ai/tool/gumloop) | Business & Automation | Team AI agents on one flat fee | Paid — No free plan · Pro US$37/mo after a 14-day trial |

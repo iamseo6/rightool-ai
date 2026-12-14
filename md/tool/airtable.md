@@ -1,8 +1,8 @@
 ---
-title: "Airtable — What It Does, Pricing, Pros & Cons | RighTool.ai"
+title: "What Is Airtable Best For? Pricing, Pros & Cons | RighTool.ai"
 canonical: https://rightool.ai/tool/airtable
 markdown: https://rightool.ai/md/tool/airtable.md
-lastmod: 2026-12-12
+lastmod: 2026-12-14
 description: "What is Airtable best for? Teams running trackers and lightweight operations that outgrew spreadsheets. Spreadsheet-database hybrid for running operations, now with AI fields. Pricing: Freemium — Free tier · Team from $20/user/mo billed yearly."
 ---
 
@@ -70,5 +70,5 @@ Pick Airtable over HubSpot when teams run trackers and lightweight operations th
 ## Also in Business & Automation
 
 - [HubSpot](https://rightool.ai/tool/hubspot): CRM platform with AI (Breeze) across marketing, sales and service (Freemium — Free CRM · paid hubs and AI credits scale with seats)
-- [Zapier](https://rightool.ai/tool/zapier): Connects 7,000+ apps so your tools do the busywork for you (Freemium — Free tier · Starter from $20/mo billed yearly)
-- [Make](https://rightool.ai/tool/make): Visual automation builder with more power per dollar than rivals (Freemium — Free tier · Core from $9/mo)
+- [n8n](https://rightool.ai/tool/n8n): Workflow automation you can self-host (Freemium — Free self-hosted Community · Cloud from €20/mo billed annually)
+- [Lindy](https://rightool.ai/tool/lindy): AI teammate for inbox, meetings and routines (Paid — Paid by credits · Plus US$29.99/user/mo on pricing page)

@@ -1,8 +1,8 @@
 ---
-title: "Windsurf — What It Does, Pricing, Pros & Cons | RighTool.ai"
+title: "What Is Windsurf Best For? Pricing, Pros & Cons | RighTool.ai"
 canonical: https://rightool.ai/tool/windsurf
 markdown: https://rightool.ai/md/tool/windsurf.md
-lastmod: 2026-12-12
+lastmod: 2026-12-14
 description: "What is Windsurf best for? Developers who want Cursor-style agent editing for less. Agentic code editor with a generous free tier. Pricing: Freemium — Free tier · Pro from $15/mo."
 ---
 
@@ -70,8 +70,8 @@ Pick Windsurf over Cursor when you want Cursor-style agent editing for less: Cas
 ## Also in Coding
 
 - [Cursor](https://rightool.ai/tool/cursor): AI-first code editor that edits whole features, not just lines (Freemium — Free tier · Pro from $20/mo)
-- [GitHub Copilot](https://rightool.ai/tool/github-copilot): AI pair programmer inside your editor and across GitHub (Freemium — Free tier · Pro from $10/mo)
 - [Replit](https://rightool.ai/tool/replit): Describe an app and watch it get built and deployed in your browser (Freemium — Free tier · Core from $20/mo billed yearly)
+- [Claude Code](https://rightool.ai/tool/claude-code): Agentic coding in your terminal and editor (Paid — Included with paid Claude plans · Pro US$17/mo billed yearly)
 
 ## Guides featuring Windsurf
 

@@ -1,8 +1,8 @@
 ---
-title: "Perplexity — What It Does, Pricing, Pros & Cons | RighTool.ai"
+title: "What Is Perplexity Best For? Pricing, Pros & Cons | RighTool.ai"
 canonical: https://rightool.ai/tool/perplexity
 markdown: https://rightool.ai/md/tool/perplexity.md
-lastmod: 2026-12-12
+lastmod: 2026-12-14
 description: "What is Perplexity best for? Research, fact-checking and any question where you need to see the sources. An answer engine that searches the live web and cites its sources. Pricing: Freemium — Free tier · Pro from $20/mo."
 ---
 
@@ -70,8 +70,8 @@ Pick Perplexity over ChatGPT when the answer is only useful if you can check whe
 ## Also in Chatbots & Assistants
 
 - [ChatGPT](https://rightool.ai/tool/chatgpt): The all-round AI assistant for writing, analysis, coding and images (Freemium — Free tier · Plus from $20/mo)
-- [Claude](https://rightool.ai/tool/claude): Thoughtful AI assistant that excels at long documents and natural writing (Freemium — Free tier · Pro from $20/mo)
-- [Gemini](https://rightool.ai/tool/gemini): Google’s AI assistant, woven into Search, Gmail, Docs and Android (Freemium — Free tier · Google AI Pro from $19.99/mo)
+- [Microsoft Copilot](https://rightool.ai/tool/microsoft-copilot): AI built into Windows, Edge and Microsoft 365 apps (Freemium — Free tier · Copilot Pro from $20/mo)
+- [Grok](https://rightool.ai/tool/grok): xAI's chatbot, now bundled with X and Grok Build (Freemium — Free limited · Plus US$8/mo, Premium US$30/mo)
 
 ## Guides featuring Perplexity
 

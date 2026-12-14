@@ -1,8 +1,8 @@
 ---
-title: "Microsoft Copilot — What It Does, Pricing, Pros & Cons | RighTool.ai"
+title: "What Is Microsoft Copilot Best For? Pricing, Pros & Cons | RighTool.ai"
 canonical: https://rightool.ai/tool/microsoft-copilot
 markdown: https://rightool.ai/md/tool/microsoft-copilot.md
-lastmod: 2026-12-12
+lastmod: 2026-12-14
 description: "What is Microsoft Copilot best for? Microsoft 365 shops that want AI inside Word, Excel, Outlook and Teams. AI built into Windows, Edge and Microsoft 365 apps. Pricing: Freemium — Free tier · Copilot Pro from $20/mo."
 ---
 
@@ -70,8 +70,8 @@ Pick Microsoft Copilot over ChatGPT when your office is standardised on Microsof
 ## Also in Chatbots & Assistants
 
 - [ChatGPT](https://rightool.ai/tool/chatgpt): The all-round AI assistant for writing, analysis, coding and images (Freemium — Free tier · Plus from $20/mo)
-- [Claude](https://rightool.ai/tool/claude): Thoughtful AI assistant that excels at long documents and natural writing (Freemium — Free tier · Pro from $20/mo)
-- [Gemini](https://rightool.ai/tool/gemini): Google’s AI assistant, woven into Search, Gmail, Docs and Android (Freemium — Free tier · Google AI Pro from $19.99/mo)
+- [Grok](https://rightool.ai/tool/grok): xAI's chatbot, now bundled with X and Grok Build (Freemium — Free limited · Plus US$8/mo, Premium US$30/mo)
+- [DeepSeek](https://rightool.ai/tool/deepseek): Free chat with a low-cost developer API behind it (Free — Free chat · API billed per token)
 
 ## Guides featuring Microsoft Copilot
 
