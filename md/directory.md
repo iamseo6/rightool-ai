@@ -1,5 +1,5 @@
 ---
-title: "Which AI Tool Do You Need? — 88 Curated Tools by Job | RighTool.ai"
+title: "Which AI Tool Do You Need? — 89 Curated Tools by Job | RighTool.ai"
 canonical: https://rightool.ai/directory
 markdown: https://rightool.ai/md/directory.md
 lastmod: 2026-12-20
@@ -9,7 +9,7 @@ lastmod: 2026-12-20
 
 Canonical: https://rightool.ai/directory · Markdown: https://rightool.ai/md/directory.md
 
-Every tool we list, in one place — 88 curated AI tools across 10 categories. Check the real pricing model before you click out. Rankings are editorial, never paid.
+Every tool we list, in one place — 89 curated AI tools across 10 categories. Check the real pricing model before you click out. Rankings are editorial, never paid.
 
 ## [Chatbots & Assistants](https://rightool.ai/category/chatbots) — Ask, brainstorm, reason
 
@@ -148,3 +148,4 @@ Every tool we list, in one place — 88 curated AI tools across 10 categories. C
 | [Gumloop](https://rightool.ai/tool/gumloop) | Business & Automation | Team AI agents on one flat fee | Paid — No free plan · Pro US$37/mo after a 14-day trial |
 | [Outreach Index](https://rightool.ai/tool/outreach-index) | Business & Automation | Compare B2B outreach tools with sourced review and pricing research | Free — Free to use |
 | [AIVane](https://rightool.ai/tool/aivane) | Business & Automation | Browser, desktop and Android automation from a plain-language prompt | Freemium — Free 3 automations · 300 credits once · paid from US$12/month |
+| [Unicorn Screener](https://rightool.ai/tool/unicorn-screener) | Business & Automation | AI scoring for startup deal flow, from a name or website | Freemium — First screening free · then US$9/memo, no subscription |

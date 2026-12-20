@@ -6032,6 +6032,23 @@
       ]
     },
     {
+      "source": "/tool/unicorn-screener",
+      "headers": [
+        {
+          "key": "Link",
+          "value": "</md/tool/unicorn-screener.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\", </sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\""
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
       "source": "/md/tool/aivane.md",
       "headers": [
         {
@@ -6053,6 +6070,27 @@
       ]
     },
     {
+      "source": "/md/tool/unicorn-screener.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=300, s-maxage=3600, stale-while-revalidate=86400"
+        },
+        {
+          "key": "Link",
+          "value": "</tool/unicorn-screener>; rel=\"canonical\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+        }
+      ]
+    },
+    {
       "source": "/tool/aivane.md",
       "headers": [
         {
@@ -6070,6 +6108,27 @@
         {
           "key": "Link",
           "value": "</tool/aivane>; rel=\"canonical\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+        }
+      ]
+    },
+    {
+      "source": "/tool/unicorn-screener.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=300, s-maxage=3600, stale-while-revalidate=86400"
+        },
+        {
+          "key": "Link",
+          "value": "</tool/unicorn-screener>; rel=\"canonical\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
         }
       ]
     },
@@ -8835,6 +8894,17 @@
       "destination": "/md/tool/aivane.md"
     },
     {
+      "source": "/tool/unicorn-screener",
+      "has": [
+        {
+          "type": "header",
+          "key": "Accept",
+          "value": ".*text/markdown.*"
+        }
+      ],
+      "destination": "/md/tool/unicorn-screener.md"
+    },
+    {
       "source": "/roundups",
       "has": [
         {
@@ -9539,6 +9609,10 @@
       "destination": "/md/tool/aivane.md"
     },
     {
+      "source": "/tool/unicorn-screener.md",
+      "destination": "/md/tool/unicorn-screener.md"
+    },
+    {
       "source": "/roundups.md",
       "destination": "/md/roundups.md"
     },
@@ -10045,6 +10119,10 @@
     {
       "source": "/tool/aivane",
       "destination": "/pages/tool/aivane.html"
+    },
+    {
+      "source": "/tool/unicorn-screener",
+      "destination": "/pages/tool/unicorn-screener.html"
     },
     {
       "source": "/roundups",

@@ -3,18 +3,18 @@ title: "About RighTool.ai | RighTool.ai"
 canonical: https://rightool.ai/about
 markdown: https://rightool.ai/md/about.md
 lastmod: 2026-12-20
-description: "RighTool.ai is a human-curated directory of 88 AI tools across 10 categories, organised by the job you need done — with honest pros, cons and pricing, labelled sponsorships, and rankings that are never for sale."
+description: "RighTool.ai is a human-curated directory of 89 AI tools across 10 categories, organised by the job you need done — with honest pros, cons and pricing, labelled sponsorships, and rankings that are never for sale."
 ---
 
 # About RighTool.ai
 
 Canonical: https://rightool.ai/about · Markdown: https://rightool.ai/md/about.md
 
-RighTool.ai is a human-curated directory of 88 AI tools across 10 categories, organised by the job you need done — with honest pros, cons and pricing, labelled sponsorships, and rankings that are never for sale.
+RighTool.ai is a human-curated directory of 89 AI tools across 10 categories, organised by the job you need done — with honest pros, cons and pricing, labelled sponsorships, and rankings that are never for sale.
 
 ## What RighTool is
 
-RighTool.ai is a directory of 88 AI tools across 10 categories, organised by the job you need done: writing, image generation, video, coding, meetings, marketing and more. Most directories rank tools by hype or by who advertises. We organise by task, because nobody wakes up wanting "an AI tool" — they wake up wanting a video edited, a deck built, or a support inbox emptied.
+RighTool.ai is a directory of 89 AI tools across 10 categories, organised by the job you need done: writing, image generation, video, coding, meetings, marketing and more. Most directories rank tools by hype or by who advertises. We organise by task, because nobody wakes up wanting "an AI tool" — they wake up wanting a video edited, a deck built, or a support inbox emptied.
 
 ## How listings are made
 

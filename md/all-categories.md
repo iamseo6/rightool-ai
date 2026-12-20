@@ -20,6 +20,6 @@ The directory is organised by the job you need done. Pick the job and you'll fin
 - [Productivity](https://rightool.ai/category/productivity) — Meetings, notes, decks (10 tools: Notion AI, Otter.ai, Fireflies.ai, Motion, Gamma, Granola, Fathom, Read AI, AccurateScribe.ai, OLVA.ai)
 - [Marketing](https://rightool.ai/category/marketing) — Copy, ads, SEO (8 tools: Copy.ai, AdCreative.ai, Surfer SEO, Anyword, Semrush, Predis.ai, Taplio, Content Operator)
 - [Design](https://rightool.ai/category/design) — Interfaces, logos, sites (9 tools: Canva, Figma, Framer, Looka, Uizard, Relume, Khroma, Pixmage, Paper Animator)
-- [Business & Automation](https://rightool.ai/category/business) — Workflows, CRM, ops (9 tools: Zapier, Make, HubSpot, Airtable, n8n, Lindy, Gumloop, Outreach Index, AIVane)
+- [Business & Automation](https://rightool.ai/category/business) — Workflows, CRM, ops (10 tools: Zapier, Make, HubSpot, Airtable, n8n, Lindy, Gumloop, Outreach Index, AIVane, Unicorn Screener)
 
 Not sure which job yours is? Start from the task, not the tool name: [how to choose the right AI tool](https://rightool.ai/blog/how-to-choose-the-right-ai-tool), or browse the [full directory](https://rightool.ai/directory).

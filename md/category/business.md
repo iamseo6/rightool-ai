@@ -1,9 +1,9 @@
 ---
-title: "What is the best AI business and automation tool for operations? (9 Curated Picks) | RighTool.ai"
+title: "What is the best AI business and automation tool for operations? (10 Curated Picks) | RighTool.ai"
 canonical: https://rightool.ai/category/business
 markdown: https://rightool.ai/md/category/business.md
 lastmod: 2026-12-20
-description: "What is the best AI business and automation tool for operations? Compare 9 curated business & automation tools with honest pros, cons and real pricing."
+description: "What is the best AI business and automation tool for operations? Compare 10 curated business & automation tools with honest pros, cons and real pricing."
 ---
 
 # What is the best AI business and automation tool for operations?
@@ -12,7 +12,7 @@ Canonical: https://rightool.ai/category/business · Markdown: https://rightool.a
 
 Business and automation tools are for operators connecting the apps they already pay for, running a CRM, or tracking operations that outgrew spreadsheets. The trade-off is ease versus power versus metering: the biggest integration library, visual complex logic, an all-in-one customer platform and a flexible database each charge differently as volume grows.
 
-**What to avoid:** Avoid automating a broken process and avoid ignoring the meter — task, operation, seat and AI-credit pricing decide the real cost once the workflow runs every day. Compare the 9 curated picks below, filter the [full directory](https://rightool.ai/directory) by pricing, or start from [free AI tools](https://rightool.ai/free-ai-tools) if budget decides it.
+**What to avoid:** Avoid automating a broken process and avoid ignoring the meter — task, operation, seat and AI-credit pricing decide the real cost once the workflow runs every day. Compare the 10 curated picks below, filter the [full directory](https://rightool.ai/directory) by pricing, or start from [free AI tools](https://rightool.ai/free-ai-tools) if budget decides it.
 
 ## The picks
 
@@ -27,6 +27,7 @@ Business and automation tools are for operators connecting the apps they already
 | [Gumloop](https://rightool.ai/tool/gumloop) | Team AI agents on one flat fee | Paid — No free plan · Pro US$37/mo after a 14-day trial |
 | [Outreach Index](https://rightool.ai/tool/outreach-index) | Compare B2B outreach tools with sourced review and pricing research | Free — Free to use |
 | [AIVane](https://rightool.ai/tool/aivane) | Browser, desktop and Android automation from a plain-language prompt | Freemium — Free 3 automations · 300 credits once · paid from US$12/month |
+| [Unicorn Screener](https://rightool.ai/tool/unicorn-screener) | AI scoring for startup deal flow, from a name or website | Freemium — First screening free · then US$9/memo, no subscription |
 
 ### [Zapier](https://rightool.ai/tool/zapier)
 
@@ -82,6 +83,12 @@ Outreach Index compares B2B outreach tools and helps estimate team costs with AI
 
 AIVane is no-code automation: describe a task in plain words or record it once, and AI turns it into editable steps you can review and rerun. Web tasks run in AIVane Cloud; the desktop app records Windows and macOS steps, and Android automations can be described or recorded on your phone. Results can go to Google Sheets, Slack and other apps, and saved automations can be run from AI tools through its MCP server. Free plan: 3 saved automations and 300 AI credits once at sign-up; paid plans from US$12/month.
 
+### [Unicorn Screener](https://rightool.ai/tool/unicorn-screener)
+
+**Best for:** Angel investors and VC teams doing a first pass on a startup before deeper diligence.
+
+Unicorn Screener turns a startup name or official website into a first-pass investment memo and a score out of 100 across five dimensions: Founder Background, Strategic Position, Execution Velocity, Traction Momentum, and Market & Scalability, with a separate data-confidence measure. The vendor says four AI agents research team, traction, market, execution and strategy in parallel, and the submission describes a 20-page PDF plus an audio briefing; the vendor FAQ describes a web memo with an audio brief where available, taking around 20 to 30 minutes. The first individual screening is free with no account or subscription; each new memo after that is US$9, refreshing a published memo is US$5, and Bulk Analysis is US$9 per startup for up to 20 companies, tax included and with no subscription (vendor pricing, checked 2026-12-20). The vendor is explicit that the score is research support for a first pass — not a probability of success and not investment advice.
+
 ## Guides & comparisons
 
 - [Which AI meeting-notes tool is best? Otter vs Fireflies vs Notion AI](https://rightool.ai/blog/ai-meeting-notes-tools)
@@ -96,7 +103,7 @@ Start with Zapier, Make, HubSpot. Avoid automating a broken process and avoid ig
 
 ### Are there free business & automation AI tools?
 
-Yes — 7 of the 9 tools in this category are free or have a free tier. Every card shows the pricing model before you click through.
+Yes — 8 of the 10 tools in this category are free or have a free tier. Every card shows the pricing model before you click through.
 
 ### How does RighTool rank business & automation tools?
 

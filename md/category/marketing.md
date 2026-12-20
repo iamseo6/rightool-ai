@@ -99,4 +99,4 @@ Editorially, on merit for the job: output quality, honest pricing, and whether w
 - [Coding](https://rightool.ai/category/coding) — Write and ship code (8 tools)
 - [Productivity](https://rightool.ai/category/productivity) — Meetings, notes, decks (10 tools)
 - [Design](https://rightool.ai/category/design) — Interfaces, logos, sites (9 tools)
-- [Business & Automation](https://rightool.ai/category/business) — Workflows, CRM, ops (9 tools)
+- [Business & Automation](https://rightool.ai/category/business) — Workflows, CRM, ops (10 tools)

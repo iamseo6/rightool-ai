@@ -500,6 +500,11 @@
     <image:image><image:loc>https://rightool.ai/assets/logos/aivane.svg</image:loc><image:title>AIVane logo</image:title></image:image>
   </url>
   <url>
+    <loc>https://rightool.ai/tool/unicorn-screener</loc>
+    <lastmod>2026-12-20</lastmod>
+    <image:image><image:loc>https://rightool.ai/assets/logos/unicorn-screener.svg</image:loc><image:title>Unicorn Screener logo</image:title></image:image>
+  </url>
+  <url>
     <loc>https://rightool.ai/roundups</loc>
     <lastmod>2026-12-20</lastmod>
   </url>

@@ -9,7 +9,7 @@ lastmod: 2026-12-20
 
 Canonical: https://rightool.ai/freemium-ai-tools · Markdown: https://rightool.ai/md/freemium-ai-tools.md
 
-**63 of the 88 tools** in this directory are freemium: free to start, with paid plans when you outgrow the free tier. Every listing shows the real pricing model before you click through.
+**64 of the 89 tools** in this directory are freemium: free to start, with paid plans when you outgrow the free tier. Every listing shows the real pricing model before you click through.
 
 | Tool | Category | What it does | Pricing |
 |---|---|---|---|
@@ -76,6 +76,7 @@ Canonical: https://rightool.ai/freemium-ai-tools · Markdown: https://rightool.a
 | [Airtable](https://rightool.ai/tool/airtable) | Business & Automation | Spreadsheet-database hybrid for running operations, now with AI fields | Freemium — Free tier · Team from $20/user/mo billed yearly |
 | [n8n](https://rightool.ai/tool/n8n) | Business & Automation | Workflow automation you can self-host | Freemium — Free self-hosted Community · Cloud from €20/mo billed annually |
 | [AIVane](https://rightool.ai/tool/aivane) | Business & Automation | Browser, desktop and Android automation from a plain-language prompt | Freemium — Free 3 automations · 300 credits once · paid from US$12/month |
+| [Unicorn Screener](https://rightool.ai/tool/unicorn-screener) | Business & Automation | AI scoring for startup deal flow, from a name or website | Freemium — First screening free · then US$9/memo, no subscription |
 
 ## Frequently asked questions
 

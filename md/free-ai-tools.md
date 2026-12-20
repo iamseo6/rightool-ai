@@ -9,7 +9,7 @@ lastmod: 2026-12-20
 
 Canonical: https://rightool.ai/free-ai-tools · Markdown: https://rightool.ai/md/free-ai-tools.md
 
-**DeepSeek, Stable Diffusion, Khroma, Outreach Index** are the 4 tools listed as Free in this directory. DeepSeek chat is free, while its API is billed separately per token. Below them are the **63 best free tiers** — freemium tools whose free plans finish real jobs, not just demos.
+**DeepSeek, Stable Diffusion, Khroma, Outreach Index** are the 4 tools listed as Free in this directory. DeepSeek chat is free, while its API is billed separately per token. Below them are the **64 best free tiers** — freemium tools whose free plans finish real jobs, not just demos.
 
 ## Completely free
 
@@ -87,12 +87,13 @@ Canonical: https://rightool.ai/free-ai-tools · Markdown: https://rightool.ai/md
 | [Airtable](https://rightool.ai/tool/airtable) | Business & Automation | Spreadsheet-database hybrid for running operations, now with AI fields | Freemium — Free tier · Team from $20/user/mo billed yearly |
 | [n8n](https://rightool.ai/tool/n8n) | Business & Automation | Workflow automation you can self-host | Freemium — Free self-hosted Community · Cloud from €20/mo billed annually |
 | [AIVane](https://rightool.ai/tool/aivane) | Business & Automation | Browser, desktop and Android automation from a plain-language prompt | Freemium — Free 3 automations · 300 credits once · paid from US$12/month |
+| [Unicorn Screener](https://rightool.ai/tool/unicorn-screener) | Business & Automation | AI scoring for startup deal flow, from a name or website | Freemium — First screening free · then US$9/memo, no subscription |
 
 ## Frequently asked questions
 
 ### Which AI tools are completely free?
 
-Of the 88 tools in this directory, 4 are listed as Free: DeepSeek, Stable Diffusion, Khroma, Outreach Index. DeepSeek chat is free, while its API is billed separately per token. The rest of this page lists freemium tools whose free tiers are generous enough to finish real jobs — we label them as free tiers, not free tools.
+Of the 89 tools in this directory, 4 are listed as Free: DeepSeek, Stable Diffusion, Khroma, Outreach Index. DeepSeek chat is free, while its API is billed separately per token. The rest of this page lists freemium tools whose free tiers are generous enough to finish real jobs — we label them as free tiers, not free tools.
 
 ### Are free tiers actually usable?
 

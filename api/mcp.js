@@ -3,7 +3,7 @@
 // MCP spec 2026-07-28: mandatory server/discover, no initialize handshake
 // or session required, per-request _meta (protocol version / client info).
 // Legacy initialize + tools/list + tools/call kept for older clients.
-// Serves the directory's real data: 88 tools, 10 categories, 13 guides +
+// Serves the directory's real data: 89 tools, 10 categories, 13 guides +
 // 2 roundups, ranking methodology, and listing tiers — the same data as
 // the live site. GUIDES is generated from index.html POSTS/ROUNDUPS by
 // scripts/generate.mjs --sync-mcp; re-run it after any content change.
@@ -800,6 +800,15 @@ const TOOLS = [
     "pricing": "Freemium",
     "description": "Browser, desktop and Android automation from a plain-language prompt",
     "homepage": "https://aivane.net",
+    "listingTier": "free"
+  },
+  {
+    "id": "unicorn-screener",
+    "name": "Unicorn Screener",
+    "category": "business",
+    "pricing": "Freemium",
+    "description": "AI scoring for startup deal flow, from a name or website",
+    "homepage": "https://unicornscreener.vc/",
     "listingTier": "free"
   }
 ];
