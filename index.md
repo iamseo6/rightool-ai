@@ -1,28 +1,28 @@
 ---
-title: "Best AI Tools for Every Job — 86 Curated Picks | RighTool.ai"
+title: "Best AI Tools for Every Job — 88 Curated Picks | RighTool.ai"
 canonical: https://rightool.ai/
 markdown: https://rightool.ai/index.md
 lastmod: 2026-12-20
-description: "What is the best AI tool for the job? ChatGPT for everyday questions, Claude for long documents, Cursor for coding, ElevenLabs for voice and Canva for design — 86 curated tools with honest pros, cons and pricing."
+description: "What is the best AI tool for the job? ChatGPT for everyday questions, Claude for long documents, Cursor for coding, ElevenLabs for voice and Canva for design — 88 curated tools with honest pros, cons and pricing."
 ---
 
 # What is the right AI tool for the job?
 
 Canonical: https://rightool.ai/ · Markdown: https://rightool.ai/index.md
 
-The best AI tool depends on the job: [ChatGPT](https://rightool.ai/tool/chatgpt) for everyday questions, [Claude](https://rightool.ai/tool/claude) for long documents, [Cursor](https://rightool.ai/tool/cursor) for coding, [ElevenLabs](https://rightool.ai/tool/elevenlabs) for voice and [Canva](https://rightool.ai/tool/canva) for design. RighTool curates 86 tools across 10 categories with honest pros, cons and pricing — organised by the job you need done. 86 tools hand-picked, not scraped; 10 categories organised by job, not hype; zero paid rankings ([how we rank](https://rightool.ai/how-we-rank)). Sponsored placements are always labelled.
+The best AI tool depends on the job: [ChatGPT](https://rightool.ai/tool/chatgpt) for everyday questions, [Claude](https://rightool.ai/tool/claude) for long documents, [Cursor](https://rightool.ai/tool/cursor) for coding, [ElevenLabs](https://rightool.ai/tool/elevenlabs) for voice and [Canva](https://rightool.ai/tool/canva) for design. RighTool curates 88 tools across 10 categories with honest pros, cons and pricing — organised by the job you need done. 88 tools hand-picked, not scraped; 10 categories organised by job, not hype; zero paid rankings ([how we rank](https://rightool.ai/how-we-rank)). Sponsored placements are always labelled.
 
 ## Browse by job
 
 - [Chatbots & Assistants](https://rightool.ai/category/chatbots) — Ask, brainstorm, reason (10 tools)
 - [Writing](https://rightool.ai/category/writing) — Drafts, editing, polish (6 tools)
-- [Image Generation](https://rightool.ai/category/image) — Art, photos, graphics (8 tools)
+- [Image Generation](https://rightool.ai/category/image) — Art, photos, graphics (9 tools)
 - [Video](https://rightool.ai/category/video) — Create, edit, repurpose (11 tools)
 - [Audio & Voice](https://rightool.ai/category/audio) — Voices, music, sound (8 tools)
 - [Coding](https://rightool.ai/category/coding) — Write and ship code (8 tools)
 - [Productivity](https://rightool.ai/category/productivity) — Meetings, notes, decks (10 tools)
 - [Marketing](https://rightool.ai/category/marketing) — Copy, ads, SEO (8 tools)
-- [Design](https://rightool.ai/category/design) — Interfaces, logos, sites (8 tools)
+- [Design](https://rightool.ai/category/design) — Interfaces, logos, sites (9 tools)
 - [Business & Automation](https://rightool.ai/category/business) — Workflows, CRM, ops (9 tools)
 
 ## Editor's picks (editorial, not paid)
@@ -68,7 +68,7 @@ No. Rankings, roundups and category order are editorial and cannot be bought at 
 
 ### How many AI tools are listed?
 
-The directory currently lists 86 hand-picked tools across 10 categories. We add tools when they earn a place, not to grow the count.
+The directory currently lists 88 hand-picked tools across 10 categories. We add tools when they earn a place, not to grow the count.
 
 ### What does the "Featured" label mean?
 

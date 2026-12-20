@@ -180,6 +180,11 @@
     <image:image><image:loc>https://rightool.ai/assets/logos/krea.svg</image:loc><image:title>Krea logo</image:title></image:image>
   </url>
   <url>
+    <loc>https://rightool.ai/tool/kogashitsuka-ai</loc>
+    <lastmod>2026-12-20</lastmod>
+    <image:image><image:loc>https://rightool.ai/assets/logos/kogashitsuka-ai.svg</image:loc><image:title>Kogashitsuka AI logo</image:title></image:image>
+  </url>
+  <url>
     <loc>https://rightool.ai/tool/runway</loc>
     <lastmod>2026-12-20</lastmod>
     <image:image><image:loc>https://rightool.ai/assets/logos/runway.svg</image:loc><image:title>Runway logo</image:title></image:image>
@@ -443,6 +448,11 @@
     <loc>https://rightool.ai/tool/pixmage</loc>
     <lastmod>2026-12-19</lastmod>
     <image:image><image:loc>https://rightool.ai/assets/logos/pixmage.svg</image:loc><image:title>Pixmage logo</image:title></image:image>
+  </url>
+  <url>
+    <loc>https://rightool.ai/tool/paper-animator</loc>
+    <lastmod>2026-12-20</lastmod>
+    <image:image><image:loc>https://rightool.ai/assets/logos/paper-animator.svg</image:loc><image:title>Paper Animator logo</image:title></image:image>
   </url>
   <url>
     <loc>https://rightool.ai/tool/zapier</loc>

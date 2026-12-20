@@ -2256,6 +2256,23 @@
       ]
     },
     {
+      "source": "/tool/kogashitsuka-ai",
+      "headers": [
+        {
+          "key": "Link",
+          "value": "</md/tool/kogashitsuka-ai.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\", </sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\""
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
       "source": "/md/tool/krea.md",
       "headers": [
         {
@@ -2277,6 +2294,27 @@
       ]
     },
     {
+      "source": "/md/tool/kogashitsuka-ai.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=300, s-maxage=3600, stale-while-revalidate=86400"
+        },
+        {
+          "key": "Link",
+          "value": "</tool/kogashitsuka-ai>; rel=\"canonical\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+        }
+      ]
+    },
+    {
       "source": "/tool/krea.md",
       "headers": [
         {
@@ -2294,6 +2332,27 @@
         {
           "key": "Link",
           "value": "</tool/krea>; rel=\"canonical\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+        }
+      ]
+    },
+    {
+      "source": "/tool/kogashitsuka-ai.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=300, s-maxage=3600, stale-while-revalidate=86400"
+        },
+        {
+          "key": "Link",
+          "value": "</tool/kogashitsuka-ai>; rel=\"canonical\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
         }
       ]
     },
@@ -5383,6 +5442,23 @@
       ]
     },
     {
+      "source": "/tool/paper-animator",
+      "headers": [
+        {
+          "key": "Link",
+          "value": "</md/tool/paper-animator.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\", </sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\""
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
       "source": "/md/tool/pixmage.md",
       "headers": [
         {
@@ -5404,6 +5480,27 @@
       ]
     },
     {
+      "source": "/md/tool/paper-animator.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=300, s-maxage=3600, stale-while-revalidate=86400"
+        },
+        {
+          "key": "Link",
+          "value": "</tool/paper-animator>; rel=\"canonical\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+        }
+      ]
+    },
+    {
       "source": "/tool/pixmage.md",
       "headers": [
         {
@@ -5421,6 +5518,27 @@
         {
           "key": "Link",
           "value": "</tool/pixmage>; rel=\"canonical\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+        }
+      ]
+    },
+    {
+      "source": "/tool/paper-animator.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=300, s-maxage=3600, stale-while-revalidate=86400"
+        },
+        {
+          "key": "Link",
+          "value": "</tool/paper-animator>; rel=\"canonical\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
         }
       ]
     },
@@ -8013,6 +8131,17 @@
       "destination": "/md/tool/krea.md"
     },
     {
+      "source": "/tool/kogashitsuka-ai",
+      "has": [
+        {
+          "type": "header",
+          "key": "Accept",
+          "value": ".*text/markdown.*"
+        }
+      ],
+      "destination": "/md/tool/kogashitsuka-ai.md"
+    },
+    {
       "source": "/tool/runway",
       "has": [
         {
@@ -8594,6 +8723,17 @@
         }
       ],
       "destination": "/md/tool/pixmage.md"
+    },
+    {
+      "source": "/tool/paper-animator",
+      "has": [
+        {
+          "type": "header",
+          "key": "Accept",
+          "value": ".*text/markdown.*"
+        }
+      ],
+      "destination": "/md/tool/paper-animator.md"
     },
     {
       "source": "/tool/zapier",
@@ -9143,6 +9283,10 @@
       "destination": "/md/tool/krea.md"
     },
     {
+      "source": "/tool/kogashitsuka-ai.md",
+      "destination": "/md/tool/kogashitsuka-ai.md"
+    },
+    {
       "source": "/tool/runway.md",
       "destination": "/md/tool/runway.md"
     },
@@ -9353,6 +9497,10 @@
     {
       "source": "/tool/pixmage.md",
       "destination": "/md/tool/pixmage.md"
+    },
+    {
+      "source": "/tool/paper-animator.md",
+      "destination": "/md/tool/paper-animator.md"
     },
     {
       "source": "/tool/zapier.md",
@@ -9643,6 +9791,10 @@
       "destination": "/pages/tool/krea.html"
     },
     {
+      "source": "/tool/kogashitsuka-ai",
+      "destination": "/pages/tool/kogashitsuka-ai.html"
+    },
+    {
       "source": "/tool/runway",
       "destination": "/pages/tool/runway.html"
     },
@@ -9853,6 +10005,10 @@
     {
       "source": "/tool/pixmage",
       "destination": "/pages/tool/pixmage.html"
+    },
+    {
+      "source": "/tool/paper-animator",
+      "destination": "/pages/tool/paper-animator.html"
     },
     {
       "source": "/tool/zapier",

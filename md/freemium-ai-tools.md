@@ -9,7 +9,7 @@ lastmod: 2026-12-20
 
 Canonical: https://rightool.ai/freemium-ai-tools · Markdown: https://rightool.ai/md/freemium-ai-tools.md
 
-**61 of the 86 tools** in this directory are freemium: free to start, with paid plans when you outgrow the free tier. Every listing shows the real pricing model before you click through.
+**63 of the 88 tools** in this directory are freemium: free to start, with paid plans when you outgrow the free tier. Every listing shows the real pricing model before you click through.
 
 | Tool | Category | What it does | Pricing |
 |---|---|---|---|
@@ -30,6 +30,7 @@ Canonical: https://rightool.ai/freemium-ai-tools · Markdown: https://rightool.a
 | [Adobe Firefly](https://rightool.ai/tool/adobe-firefly) | Image Generation | Generative AI inside Photoshop and Express, trained on licensed content | Freemium — Free credits · included with many Creative Cloud plans |
 | [Recraft](https://rightool.ai/tool/recraft) | Image Generation | Brand graphics and editable SVG vectors from prompts | Freemium — Free for personal use · Basic US$10/mo billed yearly |
 | [Krea](https://rightool.ai/tool/krea) | Image Generation | Real-time canvas with many image and video models | Freemium — Free 100 units/day · Basic US$5.25/mo billed yearly |
+| [Kogashitsuka AI](https://rightool.ai/tool/kogashitsuka-ai) | Image Generation | Make blurry photos and illustrations clearer, at original size or 2x/4x | Freemium — Free points · point packs from JPY 500 |
 | [Runway](https://rightool.ai/tool/runway) | Video | Professional AI video generation and editing suite | Freemium — Free credits · Standard from $12/mo billed yearly |
 | [Descript](https://rightool.ai/tool/descript) | Video | Edit video and audio by editing the transcript | Freemium — Free tier · paid plans add transcription hours and AI tools |
 | [Opus Clip](https://rightool.ai/tool/opus-clip) | Video | Turns long videos into captioned short clips automatically | Freemium — Free tier · Pro unlocks more minutes and removes watermark |
@@ -68,6 +69,7 @@ Canonical: https://rightool.ai/freemium-ai-tools · Markdown: https://rightool.a
 | [Looka](https://rightool.ai/tool/looka) | Design | AI logo maker that hands you a full brand kit | Freemium — Free to generate · pay to download your logo files |
 | [Uizard](https://rightool.ai/tool/uizard) | Design | Prompt, screenshot or sketch to UI mockup | Freemium — Free 2 projects · Pro US$12/creator/mo billed yearly |
 | [Relume](https://rightool.ai/tool/relume) | Design | AI website builder with sitemap-to-site flow | Freemium — Free on a Relume address · Launch US$12/site/mo billed yearly |
+| [Paper Animator](https://rightool.ai/tool/paper-animator) | Design | Turn a photo into paper cut-out animations in your browser | Freemium — Free tier · Video membership US$4.99/mo |
 | [Zapier](https://rightool.ai/tool/zapier) | Business & Automation | Connects 7,000+ apps so your tools do the busywork for you | Freemium — Free tier · Starter from $20/mo billed yearly |
 | [Make](https://rightool.ai/tool/make) | Business & Automation | Visual automation builder with more power per dollar than rivals | Freemium — Free tier · Core from $9/mo |
 | [HubSpot](https://rightool.ai/tool/hubspot) | Business & Automation | CRM platform with AI (Breeze) across marketing, sales and service | Freemium — Free CRM · paid hubs and AI credits scale with seats |

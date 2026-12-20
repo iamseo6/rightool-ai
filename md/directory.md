@@ -1,5 +1,5 @@
 ---
-title: "Which AI Tool Do You Need? — 86 Curated Tools by Job | RighTool.ai"
+title: "Which AI Tool Do You Need? — 88 Curated Tools by Job | RighTool.ai"
 canonical: https://rightool.ai/directory
 markdown: https://rightool.ai/md/directory.md
 lastmod: 2026-12-20
@@ -9,7 +9,7 @@ lastmod: 2026-12-20
 
 Canonical: https://rightool.ai/directory · Markdown: https://rightool.ai/md/directory.md
 
-Every tool we list, in one place — 86 curated AI tools across 10 categories. Check the real pricing model before you click out. Rankings are editorial, never paid.
+Every tool we list, in one place — 88 curated AI tools across 10 categories. Check the real pricing model before you click out. Rankings are editorial, never paid.
 
 ## [Chatbots & Assistants](https://rightool.ai/category/chatbots) — Ask, brainstorm, reason
 
@@ -49,6 +49,7 @@ Every tool we list, in one place — 86 curated AI tools across 10 categories. C
 | [FLUX (Black Forest Labs)](https://rightool.ai/tool/flux) | Image Generation | Pay-per-image models for builders, plus open weights | Paid — Pay as you go per image · no free tier listed |
 | [Recraft](https://rightool.ai/tool/recraft) | Image Generation | Brand graphics and editable SVG vectors from prompts | Freemium — Free for personal use · Basic US$10/mo billed yearly |
 | [Krea](https://rightool.ai/tool/krea) | Image Generation | Real-time canvas with many image and video models | Freemium — Free 100 units/day · Basic US$5.25/mo billed yearly |
+| [Kogashitsuka AI](https://rightool.ai/tool/kogashitsuka-ai) | Image Generation | Make blurry photos and illustrations clearer, at original size or 2x/4x | Freemium — Free points · point packs from JPY 500 |
 
 ## [Video](https://rightool.ai/category/video) — Create, edit, repurpose
 
@@ -132,6 +133,7 @@ Every tool we list, in one place — 86 curated AI tools across 10 categories. C
 | [Relume](https://rightool.ai/tool/relume) | Design | AI website builder with sitemap-to-site flow | Freemium — Free on a Relume address · Launch US$12/site/mo billed yearly |
 | [Khroma](https://rightool.ai/tool/khroma) | Design | Colour palettes trained on your taste | Free — Free in the browser · no paid plan listed |
 | [Pixmage](https://rightool.ai/tool/pixmage) | Design | AI image studio for cleanup, generation and video | Paid — Paid credits · two free cleanup runs |
+| [Paper Animator](https://rightool.ai/tool/paper-animator) | Design | Turn a photo into paper cut-out animations in your browser | Freemium — Free tier · Video membership US$4.99/mo |
 
 ## [Business & Automation](https://rightool.ai/category/business) — Workflows, CRM, ops
 

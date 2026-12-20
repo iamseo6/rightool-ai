@@ -1,9 +1,9 @@
 ---
-title: "What is the best AI image generator for your project? (8 Curated Picks) | RighTool.ai"
+title: "What is the best AI image generator for your project? (9 Curated Picks) | RighTool.ai"
 canonical: https://rightool.ai/category/image
 markdown: https://rightool.ai/md/category/image.md
 lastmod: 2026-12-20
-description: "What is the best AI image generator for your project? Compare 8 curated image generation tools with honest pros, cons and real pricing."
+description: "What is the best AI image generator for your project? Compare 9 curated image generation tools with honest pros, cons and real pricing."
 ---
 
 # What is the best AI image generator for your project?
@@ -12,7 +12,7 @@ Canonical: https://rightool.ai/category/image · Markdown: https://rightool.ai/m
 
 Image generators are for creators, designers and marketers who need illustration, product visuals, posters or assets without a photoshoot. The trade-off is beauty versus control versus rights: artistic quality, legible text, asset volume, commercial licensing and free local generation each point to a different pick.
 
-**What to avoid:** Avoid assuming a pretty result is safe to use commercially, and avoid free tiers for client work until you know whether generations are public. Check licensing and privacy before the image goes in a campaign. Compare the 8 curated picks below, filter the [full directory](https://rightool.ai/directory) by pricing, or start from [free AI tools](https://rightool.ai/free-ai-tools) if budget decides it.
+**What to avoid:** Avoid assuming a pretty result is safe to use commercially, and avoid free tiers for client work until you know whether generations are public. Check licensing and privacy before the image goes in a campaign. Compare the 9 curated picks below, filter the [full directory](https://rightool.ai/directory) by pricing, or start from [free AI tools](https://rightool.ai/free-ai-tools) if budget decides it.
 
 ## The picks
 
@@ -26,6 +26,7 @@ Image generators are for creators, designers and marketers who need illustration
 | [FLUX (Black Forest Labs)](https://rightool.ai/tool/flux) | Pay-per-image models for builders, plus open weights | Paid — Pay as you go per image · no free tier listed |
 | [Recraft](https://rightool.ai/tool/recraft) | Brand graphics and editable SVG vectors from prompts | Freemium — Free for personal use · Basic US$10/mo billed yearly |
 | [Krea](https://rightool.ai/tool/krea) | Real-time canvas with many image and video models | Freemium — Free 100 units/day · Basic US$5.25/mo billed yearly |
+| [Kogashitsuka AI](https://rightool.ai/tool/kogashitsuka-ai) | Make blurry photos and illustrations clearer, at original size or 2x/4x | Freemium — Free points · point packs from JPY 500 |
 
 ### [Midjourney](https://rightool.ai/tool/midjourney)
 
@@ -75,6 +76,12 @@ Recraft is a design-focused image studio whose own models generate raster images
 
 Krea is a creative workspace that combines its own models with many third-party image, video, 3D and lipsync models on one compute-unit balance. Real-time generation, upscaling, LoRA training on your own images and workflow nodes make it a tinkering-friendly studio. The free plan refills daily but excludes commercial use and the full model catalogue.
 
+### [Kogashitsuka AI](https://rightool.ai/tool/kogashitsuka-ai)
+
+**Best for:** Anyone with a mildly blurry photo, illustration or screenshot they need clearer without resizing it.
+
+Kogashitsuka AI makes blurry photos, illustrations and screenshots clearer in the browser: enhance at the original dimensions, or choose 2x or 4x enlargement when file limits allow. It accepts JPEG, PNG and WebP up to 10 MB (short edge up to 1440 px, long edge up to 2160 px), and processing requires sign-in and uses points, with the cost shown before processing. The vendor says images stay in your browser until processing starts, are deleted within 24 hours, and are not used for AI training; it also notes heavy motion blur or severe defocus cannot reliably be fixed. Free points include a first sign-in bonus, and one-time point packs run JPY 500 for 50 points to JPY 1,980 for 400 points, valid 365 days (vendor pricing, checked 2026-12-20).
+
 ## Guides & comparisons
 
 - [Which AI image generator is best? Midjourney vs Stable Diffusion vs Firefly vs Ideogram](https://rightool.ai/blog/ai-image-generators-compared)
@@ -88,7 +95,7 @@ Start with Midjourney, Ideogram, Leonardo AI. Avoid assuming a pretty result is 
 
 ### Are there free image generation AI tools?
 
-Yes — 6 of the 8 tools in this category are free or have a free tier. Every card shows the pricing model before you click through.
+Yes — 7 of the 9 tools in this category are free or have a free tier. Every card shows the pricing model before you click through.
 
 ### How does RighTool rank image generation tools?
 
@@ -103,5 +110,5 @@ Editorially, on merit for the job: output quality, honest pricing, and whether w
 - [Coding](https://rightool.ai/category/coding) — Write and ship code (8 tools)
 - [Productivity](https://rightool.ai/category/productivity) — Meetings, notes, decks (10 tools)
 - [Marketing](https://rightool.ai/category/marketing) — Copy, ads, SEO (8 tools)
-- [Design](https://rightool.ai/category/design) — Interfaces, logos, sites (8 tools)
+- [Design](https://rightool.ai/category/design) — Interfaces, logos, sites (9 tools)
 - [Business & Automation](https://rightool.ai/category/business) — Workflows, CRM, ops (9 tools)
