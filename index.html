@@ -47,6 +47,25 @@
       gtag('js', new Date());
       gtag('config', 'G-HQ93036WSC', { send_page_view: false });
     </script>
+    <script>
+      /* First-touch attribution for tool submissions: capture referrer,
+         landing page and UTM tags once per session so the submit form can
+         include them in the FormSubmit email to the editors. */
+      (function(){
+        try {
+          if (!sessionStorage.getItem('rt_attribution')) {
+            var q = new URLSearchParams(location.search);
+            sessionStorage.setItem('rt_attribution', JSON.stringify({
+              referrer: document.referrer || '',
+              landing_page: location.href,
+              utm_source: q.get('utm_source') || '',
+              utm_medium: q.get('utm_medium') || '',
+              utm_campaign: q.get('utm_campaign') || ''
+            }));
+          }
+        } catch (e) { /* storage unavailable: form falls back to live values */ }
+      })();
+    </script>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
@@ -2767,6 +2786,18 @@
 
     /* ---------- FORM DELIVERY ---------- */
     var CONTACT_EMAIL = 'iamseoagency@gmail.com';
+    function attributionFields(){
+      var a = {};
+      try { a = JSON.parse(sessionStorage.getItem('rt_attribution') || '{}'); } catch (e) {}
+      var q = new URLSearchParams(location.search);
+      return {
+        referrer: a.referrer || document.referrer || '(direct / none)',
+        landing_page: a.landing_page || location.href,
+        utm_source: a.utm_source || q.get('utm_source') || '',
+        utm_medium: a.utm_medium || q.get('utm_medium') || '',
+        utm_campaign: a.utm_campaign || q.get('utm_campaign') || ''
+      };
+    }
     function sendToEditors(payload){
       return fetch('https://formsubmit.co/ajax/' + CONTACT_EMAIL, {
         method:'POST',
@@ -2812,6 +2843,12 @@
       +   '<div class="full"><label for="fDesc">Anything we should know?</label><textarea id="fDesc" name="notes" rows="3" placeholder="Free plan limits, standout feature, who it\u2019s for…" toolparamdescription="Optional notes for the editors: free plan limits, standout feature, and who the tool is for"></textarea></div>'
       +   '<div><label for="fEmail">Your email *</label><input id="fEmail" name="email" required type="email" placeholder="you@company.com" toolparamdescription="Contact email for follow-up about the submission and review" /></div>'
       +   '<div><label for="fTier">Selected tier</label><input id="fTier" name="tier" readonly /></div>'
+      +   '<div class="full"><label for="fHow">How did you find us? (optional)</label><input id="fHow" name="how_did_you_find_us" placeholder="e.g. Google search, ChatGPT, a directory list, a friend…" toolparamdescription="Optional: how the submitter found RighTool.ai" /></div>'
+      +   '<input type="hidden" name="referrer" id="fReferrer" />'
+      +   '<input type="hidden" name="landing_page" id="fLanding" />'
+      +   '<input type="hidden" name="utm_source" id="fUtmSource" />'
+      +   '<input type="hidden" name="utm_medium" id="fUtmMedium" />'
+      +   '<input type="hidden" name="utm_campaign" id="fUtmCampaign" />'
       +   '<input type="text" name="_honey" id="fHoney" style="display:none" tabindex="-1" autocomplete="off" aria-hidden="true" />'
       + '</div><button class="send" type="submit">Submit for review</button>'
       + '<p style="font-size:13px;color:var(--muted);margin-top:12px">Submitting doesn\u2019t guarantee a listing — every tool is reviewed against the same bar, paid tier or not.</p>'
@@ -2821,6 +2858,12 @@
 
       var tierInput = document.getElementById('fTier');
       tierInput.value = selectedTier;
+      var attr = attributionFields();
+      document.getElementById('fReferrer').value = attr.referrer;
+      document.getElementById('fLanding').value = attr.landing_page;
+      document.getElementById('fUtmSource').value = attr.utm_source;
+      document.getElementById('fUtmMedium').value = attr.utm_medium;
+      document.getElementById('fUtmCampaign').value = attr.utm_campaign;
       Array.prototype.forEach.call(document.querySelectorAll('.tier button'), function(b){
         if (b.dataset.tier === selectedTier) b.classList.add('pick-on');
         b.addEventListener('click', function(){
@@ -2849,6 +2892,12 @@
           notes: document.getElementById('fDesc').value.trim(),
           email: email,
           tier: selectedTier,
+          how_did_you_find_us: document.getElementById('fHow').value.trim(),
+          referrer: document.getElementById('fReferrer').value,
+          landing_page: document.getElementById('fLanding').value,
+          utm_source: document.getElementById('fUtmSource').value,
+          utm_medium: document.getElementById('fUtmMedium').value,
+          utm_campaign: document.getElementById('fUtmCampaign').value,
           _subject: 'RighTool.ai tool submission — ' + (name || 'unnamed tool') + ' (' + selectedTier + ')',
           _template: 'table',
           _captcha: 'false',
