@@ -310,6 +310,11 @@
     <image:image><image:loc>https://rightool.ai/assets/logos/lovable.svg</image:loc><image:title>Lovable logo</image:title></image:image>
   </url>
   <url>
+    <loc>https://rightool.ai/tool/codeyy</loc>
+    <lastmod>2026-12-20</lastmod>
+    <image:image><image:loc>https://rightool.ai/assets/logos/codeyy.svg</image:loc><image:title>Codeyy logo</image:title></image:image>
+  </url>
+  <url>
     <loc>https://rightool.ai/tool/notion-ai</loc>
     <lastmod>2026-12-19</lastmod>
     <image:image><image:loc>https://rightool.ai/assets/logos/notion-ai.svg</image:loc><image:title>Notion AI logo</image:title></image:image>

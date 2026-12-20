@@ -1,9 +1,9 @@
 ---
-title: "What is the best AI coding tool for developers? (7 Curated Picks) | RighTool.ai"
+title: "What is the best AI coding tool for developers? (8 Curated Picks) | RighTool.ai"
 canonical: https://rightool.ai/category/coding
 markdown: https://rightool.ai/md/category/coding.md
 lastmod: 2026-12-19
-description: "What is the best AI coding tool for developers? Compare 7 curated coding tools with honest pros, cons and real pricing."
+description: "What is the best AI coding tool for developers? Compare 8 curated coding tools with honest pros, cons and real pricing."
 ---
 
 # What is the best AI coding tool for developers?
@@ -12,7 +12,7 @@ Canonical: https://rightool.ai/category/coding · Markdown: https://rightool.ai/
 
 Coding tools are for developers who want completions in their current editor, an agent that edits across a whole project, or a browser environment that deploys an app from a description. The trade-off is adoption cost versus autonomy: staying in your editor is easy, while codebase-wide agents save more time but ask you to switch tools and review bigger changes.
 
-**What to avoid:** Avoid accepting completions or agent edits unreviewed — these tools write plausible bugs. Keep tests and code review in the loop, especially when an agent runs commands for you. Compare the 7 curated picks below, filter the [full directory](https://rightool.ai/directory) by pricing, or start from [free AI tools](https://rightool.ai/free-ai-tools) if budget decides it.
+**What to avoid:** Avoid accepting completions or agent edits unreviewed — these tools write plausible bugs. Keep tests and code review in the loop, especially when an agent runs commands for you. Compare the 8 curated picks below, filter the [full directory](https://rightool.ai/directory) by pricing, or start from [free AI tools](https://rightool.ai/free-ai-tools) if budget decides it.
 
 ## The picks
 
@@ -25,6 +25,7 @@ Coding tools are for developers who want completions in their current editor, an
 | [Claude Code](https://rightool.ai/tool/claude-code) | Agentic coding in your terminal and editor | Paid — Included with paid Claude plans · Pro US$17/mo billed yearly |
 | [v0 by Vercel](https://rightool.ai/tool/v0) | Prompt-to-app builder from Vercel | Freemium — Free 7 messages/day · Plus US$30/user/mo |
 | [Lovable](https://rightool.ai/tool/lovable) | Build full-stack web apps by chatting | Freemium — Free 5 credits/day · Pro from US$25/mo |
+| [Codeyy](https://rightool.ai/tool/codeyy) | Build and revise websites and web apps from Arabic or English prompts | Freemium — Free US$0/mo pay-as-you-go · Pro US$20/mo |
 
 ### [GitHub Copilot](https://rightool.ai/tool/github-copilot)
 
@@ -68,6 +69,12 @@ v0 is Vercel's AI assistant for designing and building full-stack web applicatio
 
 Lovable turns a plain-language description into a deployed full-stack web application, handling the frontend, backend, database, authentication and hosting in one flow. It charges by workspace credits rather than seats, so unlimited collaborators can join any plan, and code syncs two ways with GitHub, GitLab or Bitbucket as a standard React and TypeScript project. Visual Edits let you click elements and adjust text, colours and layout directly.
 
+### [Codeyy](https://rightool.ai/tool/codeyy)
+
+**Best for:** Arabic-speaking founders and teams who want a site or app built from a prompt, with right-to-left layout handled from the start.
+
+Codeyy builds websites, web apps and games from Arabic or English prompts, with live previews of the web version plus iOS and Android previews in one workspace, then lets you choose how to publish. The vendor says the code is fully yours, with project-file downloads on paid accounts, and that no programming experience is needed. Free plan is US$0/month pay-as-you-go with one concurrent project; Pro is US$20/month with 2,500 credits; Enterprise is by agreement. Credits and published-site hosting are charged separately from the subscription (vendor pricing, checked 2026-12-20).
+
 ## Guides & comparisons
 
 - [Best AI coding tools in 2026: Cursor vs Copilot vs the chat assistants](https://rightool.ai/blog/best-ai-coding-tools)
@@ -80,7 +87,7 @@ Start with GitHub Copilot, Cursor, Windsurf. Avoid accepting completions or agen
 
 ### Are there free coding AI tools?
 
-Yes — 6 of the 7 tools in this category are free or have a free tier. Every card shows the pricing model before you click through.
+Yes — 7 of the 8 tools in this category are free or have a free tier. Every card shows the pricing model before you click through.
 
 ### How does RighTool rank coding tools?
 

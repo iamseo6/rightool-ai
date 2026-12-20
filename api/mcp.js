@@ -413,6 +413,14 @@ const TOOLS = [
     "homepage": "https://lovable.dev"
   },
   {
+    "id": "codeyy",
+    "name": "Codeyy",
+    "category": "coding",
+    "pricing": "Freemium",
+    "description": "Build and revise websites and web apps from Arabic or English prompts",
+    "homepage": "https://codeyy.ai/"
+  },
+  {
     "id": "notion-ai",
     "name": "Notion AI",
     "category": "productivity",

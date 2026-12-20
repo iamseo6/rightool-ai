@@ -1,5 +1,5 @@
 ---
-title: "Which AI Tool Do You Need? — 85 Curated Tools by Job | RighTool.ai"
+title: "Which AI Tool Do You Need? — 86 Curated Tools by Job | RighTool.ai"
 canonical: https://rightool.ai/directory
 markdown: https://rightool.ai/md/directory.md
 lastmod: 2026-12-19
@@ -9,7 +9,7 @@ lastmod: 2026-12-19
 
 Canonical: https://rightool.ai/directory · Markdown: https://rightool.ai/md/directory.md
 
-Every tool we list, in one place — 85 curated AI tools across 10 categories. Check the real pricing model before you click out. Rankings are editorial, never paid.
+Every tool we list, in one place — 86 curated AI tools across 10 categories. Check the real pricing model before you click out. Rankings are editorial, never paid.
 
 ## [Chatbots & Assistants](https://rightool.ai/category/chatbots) — Ask, brainstorm, reason
 
@@ -90,6 +90,7 @@ Every tool we list, in one place — 85 curated AI tools across 10 categories. C
 | [Claude Code](https://rightool.ai/tool/claude-code) | Coding | Agentic coding in your terminal and editor | Paid — Included with paid Claude plans · Pro US$17/mo billed yearly |
 | [v0 by Vercel](https://rightool.ai/tool/v0) | Coding | Prompt-to-app builder from Vercel | Freemium — Free 7 messages/day · Plus US$30/user/mo |
 | [Lovable](https://rightool.ai/tool/lovable) | Coding | Build full-stack web apps by chatting | Freemium — Free 5 credits/day · Pro from US$25/mo |
+| [Codeyy](https://rightool.ai/tool/codeyy) | Coding | Build and revise websites and web apps from Arabic or English prompts | Freemium — Free US$0/mo pay-as-you-go · Pro US$20/mo |
 
 ## [Productivity](https://rightool.ai/category/productivity) — Meetings, notes, decks
 

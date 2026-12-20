@@ -16,7 +16,7 @@ The directory is organised by the job you need done. Pick the job and you'll fin
 - [Image Generation](https://rightool.ai/category/image) — Art, photos, graphics (8 tools: Midjourney, Ideogram, Leonardo AI, Adobe Firefly, Stable Diffusion, FLUX (Black Forest Labs), Recraft, Krea)
 - [Video](https://rightool.ai/category/video) — Create, edit, repurpose (11 tools: Runway, Descript, Opus Clip, HeyGen, Synthesia, CapCut, Pika, Luma (formerly Dream Machine), Kling AI, TailoredReels, AI Trend Video)
 - [Audio & Voice](https://rightool.ai/category/audio) — Voices, music, sound (8 tools: ElevenLabs, Suno, Udio, Murf AI, Speechify, Fish Audio, Auphonic, Goxee Dealer Voice Agent)
-- [Coding](https://rightool.ai/category/coding) — Write and ship code (7 tools: GitHub Copilot, Cursor, Windsurf, Replit, Claude Code, v0 by Vercel, Lovable)
+- [Coding](https://rightool.ai/category/coding) — Write and ship code (8 tools: GitHub Copilot, Cursor, Windsurf, Replit, Claude Code, v0 by Vercel, Lovable, Codeyy)
 - [Productivity](https://rightool.ai/category/productivity) — Meetings, notes, decks (10 tools: Notion AI, Otter.ai, Fireflies.ai, Motion, Gamma, Granola, Fathom, Read AI, AccurateScribe.ai, OLVA.ai)
 - [Marketing](https://rightool.ai/category/marketing) — Copy, ads, SEO (8 tools: Copy.ai, AdCreative.ai, Surfer SEO, Anyword, Semrush, Predis.ai, Taplio, Content Operator)
 - [Design](https://rightool.ai/category/design) — Interfaces, logos, sites (8 tools: Canva, Figma, Framer, Looka, Uizard, Relume, Khroma, Pixmage)

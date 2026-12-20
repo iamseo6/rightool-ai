@@ -9,7 +9,7 @@ lastmod: 2026-12-19
 
 Canonical: https://rightool.ai/freemium-ai-tools · Markdown: https://rightool.ai/md/freemium-ai-tools.md
 
-**60 of the 85 tools** in this directory are freemium: free to start, with paid plans when you outgrow the free tier. Every listing shows the real pricing model before you click through.
+**61 of the 86 tools** in this directory are freemium: free to start, with paid plans when you outgrow the free tier. Every listing shows the real pricing model before you click through.
 
 | Tool | Category | What it does | Pricing |
 |---|---|---|---|
@@ -50,6 +50,7 @@ Canonical: https://rightool.ai/freemium-ai-tools · Markdown: https://rightool.a
 | [Replit](https://rightool.ai/tool/replit) | Coding | Describe an app and watch it get built and deployed in your browser | Freemium — Free tier · Core from $20/mo billed yearly |
 | [v0 by Vercel](https://rightool.ai/tool/v0) | Coding | Prompt-to-app builder from Vercel | Freemium — Free 7 messages/day · Plus US$30/user/mo |
 | [Lovable](https://rightool.ai/tool/lovable) | Coding | Build full-stack web apps by chatting | Freemium — Free 5 credits/day · Pro from US$25/mo |
+| [Codeyy](https://rightool.ai/tool/codeyy) | Coding | Build and revise websites and web apps from Arabic or English prompts | Freemium — Free US$0/mo pay-as-you-go · Pro US$20/mo |
 | [Otter.ai](https://rightool.ai/tool/otter) | Productivity | Meeting transcription with live notes, summaries and action items | Freemium — Free tier · Pro from $10/mo billed yearly |
 | [Fireflies.ai](https://rightool.ai/tool/fireflies) | Productivity | AI meeting notetaker that plugs notes straight into your CRM | Freemium — Free tier · Pro from $10/mo billed yearly |
 | [Gamma](https://rightool.ai/tool/gamma) | Productivity | Generate polished presentations, documents and sites from a prompt | Freemium — Free credits · Plus removes branding and adds AI volume |

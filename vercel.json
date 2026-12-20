@@ -3790,6 +3790,23 @@
       ]
     },
     {
+      "source": "/tool/codeyy",
+      "headers": [
+        {
+          "key": "Link",
+          "value": "</md/tool/codeyy.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\", </sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\""
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
       "source": "/md/tool/lovable.md",
       "headers": [
         {
@@ -3811,6 +3828,27 @@
       ]
     },
     {
+      "source": "/md/tool/codeyy.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=300, s-maxage=3600, stale-while-revalidate=86400"
+        },
+        {
+          "key": "Link",
+          "value": "</tool/codeyy>; rel=\"canonical\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+        }
+      ]
+    },
+    {
       "source": "/tool/lovable.md",
       "headers": [
         {
@@ -3828,6 +3866,27 @@
         {
           "key": "Link",
           "value": "</tool/lovable>; rel=\"canonical\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+        }
+      ]
+    },
+    {
+      "source": "/tool/codeyy.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=300, s-maxage=3600, stale-while-revalidate=86400"
+        },
+        {
+          "key": "Link",
+          "value": "</tool/codeyy>; rel=\"canonical\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
         }
       ]
     },
@@ -8240,6 +8299,17 @@
       "destination": "/md/tool/lovable.md"
     },
     {
+      "source": "/tool/codeyy",
+      "has": [
+        {
+          "type": "header",
+          "key": "Accept",
+          "value": ".*text/markdown.*"
+        }
+      ],
+      "destination": "/md/tool/codeyy.md"
+    },
+    {
       "source": "/tool/notion-ai",
       "has": [
         {
@@ -9177,6 +9247,10 @@
       "destination": "/md/tool/lovable.md"
     },
     {
+      "source": "/tool/codeyy.md",
+      "destination": "/md/tool/codeyy.md"
+    },
+    {
       "source": "/tool/notion-ai.md",
       "destination": "/md/tool/notion-ai.md"
     },
@@ -9671,6 +9745,10 @@
     {
       "source": "/tool/lovable",
       "destination": "/pages/tool/lovable.html"
+    },
+    {
+      "source": "/tool/codeyy",
+      "destination": "/pages/tool/codeyy.html"
     },
     {
       "source": "/tool/notion-ai",

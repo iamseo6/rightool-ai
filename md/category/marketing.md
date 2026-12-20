@@ -96,7 +96,7 @@ Editorially, on merit for the job: output quality, honest pricing, and whether w
 - [Image Generation](https://rightool.ai/category/image) — Art, photos, graphics (8 tools)
 - [Video](https://rightool.ai/category/video) — Create, edit, repurpose (11 tools)
 - [Audio & Voice](https://rightool.ai/category/audio) — Voices, music, sound (8 tools)
-- [Coding](https://rightool.ai/category/coding) — Write and ship code (7 tools)
+- [Coding](https://rightool.ai/category/coding) — Write and ship code (8 tools)
 - [Productivity](https://rightool.ai/category/productivity) — Meetings, notes, decks (10 tools)
 - [Design](https://rightool.ai/category/design) — Interfaces, logos, sites (8 tools)
 - [Business & Automation](https://rightool.ai/category/business) — Workflows, CRM, ops (9 tools)
