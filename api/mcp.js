@@ -3,7 +3,7 @@
 // MCP spec 2026-07-28: mandatory server/discover, no initialize handshake
 // or session required, per-request _meta (protocol version / client info).
 // Legacy initialize + tools/list + tools/call kept for older clients.
-// Serves the directory's real data: 81 tools, 10 categories, 13 guides +
+// Serves the directory's real data: 86 tools, 10 categories, 13 guides +
 // 2 roundups, ranking methodology, and listing tiers — the same data as
 // the live site. GUIDES is generated from index.html POSTS/ROUNDUPS by
 // scripts/generate.mjs --sync-mcp; re-run it after any content change.
@@ -18,7 +18,8 @@ const TOOLS = [
     "category": "chatbots",
     "pricing": "Freemium",
     "description": "The all-round AI assistant for writing, analysis, coding and images",
-    "homepage": "https://chatgpt.com"
+    "homepage": "https://chatgpt.com",
+    "listingTier": "free"
   },
   {
     "id": "claude",
@@ -26,7 +27,8 @@ const TOOLS = [
     "category": "chatbots",
     "pricing": "Freemium",
     "description": "Thoughtful AI assistant that excels at long documents and natural writing",
-    "homepage": "https://claude.ai"
+    "homepage": "https://claude.ai",
+    "listingTier": "free"
   },
   {
     "id": "gemini",
@@ -34,7 +36,8 @@ const TOOLS = [
     "category": "chatbots",
     "pricing": "Freemium",
     "description": "Google’s AI assistant, woven into Search, Gmail, Docs and Android",
-    "homepage": "https://gemini.google.com"
+    "homepage": "https://gemini.google.com",
+    "listingTier": "free"
   },
   {
     "id": "perplexity",
@@ -42,7 +45,8 @@ const TOOLS = [
     "category": "chatbots",
     "pricing": "Freemium",
     "description": "An answer engine that searches the live web and cites its sources",
-    "homepage": "https://www.perplexity.ai"
+    "homepage": "https://www.perplexity.ai",
+    "listingTier": "free"
   },
   {
     "id": "microsoft-copilot",
@@ -50,7 +54,8 @@ const TOOLS = [
     "category": "chatbots",
     "pricing": "Freemium",
     "description": "AI built into Windows, Edge and Microsoft 365 apps",
-    "homepage": "https://copilot.microsoft.com"
+    "homepage": "https://copilot.microsoft.com",
+    "listingTier": "free"
   },
   {
     "id": "grok",
@@ -58,7 +63,8 @@ const TOOLS = [
     "category": "chatbots",
     "pricing": "Freemium",
     "description": "xAI's chatbot, now bundled with X and Grok Build",
-    "homepage": "https://grok.com"
+    "homepage": "https://grok.com",
+    "listingTier": "free"
   },
   {
     "id": "deepseek",
@@ -66,7 +72,8 @@ const TOOLS = [
     "category": "chatbots",
     "pricing": "Free",
     "description": "Free chat with a low-cost developer API behind it",
-    "homepage": "https://chat.deepseek.com/"
+    "homepage": "https://chat.deepseek.com/",
+    "listingTier": "free"
   },
   {
     "id": "poe",
@@ -74,7 +81,8 @@ const TOOLS = [
     "category": "chatbots",
     "pricing": "Freemium",
     "description": "Many AI models and bots under one points balance",
-    "homepage": "https://poe.com"
+    "homepage": "https://poe.com",
+    "listingTier": "free"
   },
   {
     "id": "character-ai",
@@ -82,7 +90,8 @@ const TOOLS = [
     "category": "chatbots",
     "pricing": "Freemium",
     "description": "Chat with fictional and user-created characters",
-    "homepage": "https://character.ai"
+    "homepage": "https://character.ai",
+    "listingTier": "free"
   },
   {
     "id": "mc-helper",
@@ -90,7 +99,8 @@ const TOOLS = [
     "category": "chatbots",
     "pricing": "Paid",
     "description": "AI chat and voice receptionist that answers, captures leads and books appointments",
-    "homepage": "https://www.mchelper.com/ai/"
+    "homepage": "https://www.mchelper.com/ai/",
+    "listingTier": "free"
   },
   {
     "id": "grammarly",
@@ -98,7 +108,8 @@ const TOOLS = [
     "category": "writing",
     "pricing": "Freemium",
     "description": "Writing assistant that checks grammar, clarity and tone everywhere you type",
-    "homepage": "https://www.grammarly.com"
+    "homepage": "https://www.grammarly.com",
+    "listingTier": "free"
   },
   {
     "id": "jasper",
@@ -106,7 +117,8 @@ const TOOLS = [
     "category": "writing",
     "pricing": "Paid",
     "description": "AI writing platform built for marketing teams and brand voice",
-    "homepage": "https://www.jasper.ai"
+    "homepage": "https://www.jasper.ai",
+    "listingTier": "free"
   },
   {
     "id": "writesonic",
@@ -114,7 +126,8 @@ const TOOLS = [
     "category": "writing",
     "pricing": "Freemium",
     "description": "Affordable AI writer for SEO articles and marketing copy",
-    "homepage": "https://writesonic.com"
+    "homepage": "https://writesonic.com",
+    "listingTier": "free"
   },
   {
     "id": "quillbot",
@@ -122,7 +135,8 @@ const TOOLS = [
     "category": "writing",
     "pricing": "Freemium",
     "description": "Paraphrasing and rewriting tool loved by students and ESL writers",
-    "homepage": "https://quillbot.com"
+    "homepage": "https://quillbot.com",
+    "listingTier": "free"
   },
   {
     "id": "sudowrite",
@@ -130,7 +144,8 @@ const TOOLS = [
     "category": "writing",
     "pricing": "Paid",
     "description": "Fiction-first drafting with a story bible",
-    "homepage": "https://sudowrite.com"
+    "homepage": "https://sudowrite.com",
+    "listingTier": "free"
   },
   {
     "id": "prowritingaid",
@@ -138,7 +153,8 @@ const TOOLS = [
     "category": "writing",
     "pricing": "Freemium",
     "description": "Deep style reports for long-form manuscripts",
-    "homepage": "https://prowritingaid.com"
+    "homepage": "https://prowritingaid.com",
+    "listingTier": "free"
   },
   {
     "id": "midjourney",
@@ -146,7 +162,8 @@ const TOOLS = [
     "category": "image",
     "pricing": "Paid",
     "description": "The benchmark for beautiful, artistic AI images",
-    "homepage": "https://www.midjourney.com"
+    "homepage": "https://www.midjourney.com",
+    "listingTier": "free"
   },
   {
     "id": "ideogram",
@@ -154,7 +171,8 @@ const TOOLS = [
     "category": "image",
     "pricing": "Freemium",
     "description": "AI image generator that actually gets text in images right",
-    "homepage": "https://ideogram.ai"
+    "homepage": "https://ideogram.ai",
+    "listingTier": "free"
   },
   {
     "id": "leonardo",
@@ -162,7 +180,8 @@ const TOOLS = [
     "category": "image",
     "pricing": "Freemium",
     "description": "Image platform for game assets, textures and production art",
-    "homepage": "https://leonardo.ai"
+    "homepage": "https://leonardo.ai",
+    "listingTier": "free"
   },
   {
     "id": "adobe-firefly",
@@ -170,7 +189,8 @@ const TOOLS = [
     "category": "image",
     "pricing": "Freemium",
     "description": "Generative AI inside Photoshop and Express, trained on licensed content",
-    "homepage": "https://firefly.adobe.com"
+    "homepage": "https://firefly.adobe.com",
+    "listingTier": "free"
   },
   {
     "id": "stable-diffusion",
@@ -178,7 +198,8 @@ const TOOLS = [
     "category": "image",
     "pricing": "Free",
     "description": "Free, open-source image generation you can run on your own computer",
-    "homepage": "https://stability.ai"
+    "homepage": "https://stability.ai",
+    "listingTier": "free"
   },
   {
     "id": "flux",
@@ -186,7 +207,8 @@ const TOOLS = [
     "category": "image",
     "pricing": "Paid",
     "description": "Pay-per-image models for builders, plus open weights",
-    "homepage": "https://bfl.ai"
+    "homepage": "https://bfl.ai",
+    "listingTier": "free"
   },
   {
     "id": "recraft",
@@ -194,7 +216,8 @@ const TOOLS = [
     "category": "image",
     "pricing": "Freemium",
     "description": "Brand graphics and editable SVG vectors from prompts",
-    "homepage": "https://www.recraft.ai"
+    "homepage": "https://www.recraft.ai",
+    "listingTier": "free"
   },
   {
     "id": "krea",
@@ -202,7 +225,8 @@ const TOOLS = [
     "category": "image",
     "pricing": "Freemium",
     "description": "Real-time canvas with many image and video models",
-    "homepage": "https://www.krea.ai"
+    "homepage": "https://www.krea.ai",
+    "listingTier": "free"
   },
   {
     "id": "runway",
@@ -210,7 +234,8 @@ const TOOLS = [
     "category": "video",
     "pricing": "Freemium",
     "description": "Professional AI video generation and editing suite",
-    "homepage": "https://runwayml.com"
+    "homepage": "https://runwayml.com",
+    "listingTier": "free"
   },
   {
     "id": "descript",
@@ -218,7 +243,8 @@ const TOOLS = [
     "category": "video",
     "pricing": "Freemium",
     "description": "Edit video and audio by editing the transcript",
-    "homepage": "https://www.descript.com"
+    "homepage": "https://www.descript.com",
+    "listingTier": "free"
   },
   {
     "id": "opus-clip",
@@ -226,7 +252,8 @@ const TOOLS = [
     "category": "video",
     "pricing": "Freemium",
     "description": "Turns long videos into captioned short clips automatically",
-    "homepage": "https://www.opus.pro"
+    "homepage": "https://www.opus.pro",
+    "listingTier": "free"
   },
   {
     "id": "heygen",
@@ -234,7 +261,8 @@ const TOOLS = [
     "category": "video",
     "pricing": "Freemium",
     "description": "Realistic AI avatar videos and automatic video translation",
-    "homepage": "https://www.heygen.com"
+    "homepage": "https://www.heygen.com",
+    "listingTier": "free"
   },
   {
     "id": "synthesia",
@@ -242,7 +270,8 @@ const TOOLS = [
     "category": "video",
     "pricing": "Paid",
     "description": "Enterprise AI avatar videos for training and internal comms",
-    "homepage": "https://www.synthesia.io"
+    "homepage": "https://www.synthesia.io",
+    "listingTier": "free"
   },
   {
     "id": "capcut",
@@ -250,7 +279,8 @@ const TOOLS = [
     "category": "video",
     "pricing": "Freemium",
     "description": "Free, friendly video editor with strong AI captions and cleanup tools",
-    "homepage": "https://www.capcut.com"
+    "homepage": "https://www.capcut.com",
+    "listingTier": "free"
   },
   {
     "id": "pika",
@@ -258,7 +288,8 @@ const TOOLS = [
     "category": "video",
     "pricing": "Freemium",
     "description": "Short AI clips from many models on one credit balance",
-    "homepage": "https://pika.art"
+    "homepage": "https://pika.art",
+    "listingTier": "free"
   },
   {
     "id": "luma-dream-machine",
@@ -266,7 +297,8 @@ const TOOLS = [
     "category": "video",
     "pricing": "Paid",
     "description": "Ray video models in an agent-assisted creative workspace",
-    "homepage": "https://lumalabs.ai"
+    "homepage": "https://lumalabs.ai",
+    "listingTier": "free"
   },
   {
     "id": "kling-ai",
@@ -274,7 +306,8 @@ const TOOLS = [
     "category": "video",
     "pricing": "Freemium",
     "description": "Low entry price for capable video and image generation",
-    "homepage": "https://kling.ai"
+    "homepage": "https://kling.ai",
+    "listingTier": "free"
   },
   {
     "id": "tailoredreels",
@@ -282,7 +315,8 @@ const TOOLS = [
     "category": "video",
     "pricing": "Freemium",
     "description": "AI creative studio for images, video, avatars and reels",
-    "homepage": "https://tailoredreels.com"
+    "homepage": "https://tailoredreels.com",
+    "listingTier": "free"
   },
   {
     "id": "ai-trend-video",
@@ -290,7 +324,8 @@ const TOOLS = [
     "category": "video",
     "pricing": "Paid",
     "description": "Turn a photo into short AI trend videos, no prompt needed",
-    "homepage": "https://aitrendvideo.io"
+    "homepage": "https://aitrendvideo.io",
+    "listingTier": "free"
   },
   {
     "id": "elevenlabs",
@@ -298,7 +333,8 @@ const TOOLS = [
     "category": "audio",
     "pricing": "Freemium",
     "description": "The most natural AI voices — text-to-speech and voice cloning",
-    "homepage": "https://elevenlabs.io"
+    "homepage": "https://elevenlabs.io",
+    "listingTier": "free"
   },
   {
     "id": "suno",
@@ -306,7 +342,8 @@ const TOOLS = [
     "category": "audio",
     "pricing": "Freemium",
     "description": "Generate complete songs — vocals included — from a text prompt",
-    "homepage": "https://suno.com"
+    "homepage": "https://suno.com",
+    "listingTier": "free"
   },
   {
     "id": "udio",
@@ -314,7 +351,8 @@ const TOOLS = [
     "category": "audio",
     "pricing": "Freemium",
     "description": "High-fidelity AI music generation with remix and extend tools",
-    "homepage": "https://www.udio.com"
+    "homepage": "https://www.udio.com",
+    "listingTier": "free"
   },
   {
     "id": "murf",
@@ -322,7 +360,8 @@ const TOOLS = [
     "category": "audio",
     "pricing": "Paid",
     "description": "Voiceover studio with a large voice library and timeline editing",
-    "homepage": "https://murf.ai"
+    "homepage": "https://murf.ai",
+    "listingTier": "free"
   },
   {
     "id": "speechify",
@@ -330,7 +369,8 @@ const TOOLS = [
     "category": "audio",
     "pricing": "Freemium",
     "description": "Turns documents and web pages into listening",
-    "homepage": "https://speechify.com"
+    "homepage": "https://speechify.com",
+    "listingTier": "free"
   },
   {
     "id": "fish-audio",
@@ -338,7 +378,8 @@ const TOOLS = [
     "category": "audio",
     "pricing": "Freemium",
     "description": "Voice generation and cloning with a usable free tier",
-    "homepage": "https://fish.audio"
+    "homepage": "https://fish.audio",
+    "listingTier": "free"
   },
   {
     "id": "auphonic",
@@ -346,7 +387,8 @@ const TOOLS = [
     "category": "audio",
     "pricing": "Freemium",
     "description": "Automatic loudness, cleanup and shownotes for recordings",
-    "homepage": "https://auphonic.com/"
+    "homepage": "https://auphonic.com/",
+    "listingTier": "free"
   },
   {
     "id": "goxee",
@@ -354,7 +396,8 @@ const TOOLS = [
     "category": "audio",
     "pricing": "Paid",
     "description": "AI phone agent for car dealerships' missed and after-hours calls",
-    "homepage": "https://www.goxeedealer.com/"
+    "homepage": "https://www.goxeedealer.com/",
+    "listingTier": "free"
   },
   {
     "id": "github-copilot",
@@ -362,7 +405,8 @@ const TOOLS = [
     "category": "coding",
     "pricing": "Freemium",
     "description": "AI pair programmer inside your editor and across GitHub",
-    "homepage": "https://github.com/features/copilot"
+    "homepage": "https://github.com/features/copilot",
+    "listingTier": "free"
   },
   {
     "id": "cursor",
@@ -370,7 +414,8 @@ const TOOLS = [
     "category": "coding",
     "pricing": "Freemium",
     "description": "AI-first code editor that edits whole features, not just lines",
-    "homepage": "https://cursor.com"
+    "homepage": "https://cursor.com",
+    "listingTier": "free"
   },
   {
     "id": "windsurf",
@@ -378,7 +423,8 @@ const TOOLS = [
     "category": "coding",
     "pricing": "Freemium",
     "description": "Agentic code editor with a generous free tier",
-    "homepage": "https://windsurf.com"
+    "homepage": "https://windsurf.com",
+    "listingTier": "free"
   },
   {
     "id": "replit",
@@ -386,7 +432,8 @@ const TOOLS = [
     "category": "coding",
     "pricing": "Freemium",
     "description": "Describe an app and watch it get built and deployed in your browser",
-    "homepage": "https://replit.com"
+    "homepage": "https://replit.com",
+    "listingTier": "free"
   },
   {
     "id": "claude-code",
@@ -394,7 +441,8 @@ const TOOLS = [
     "category": "coding",
     "pricing": "Paid",
     "description": "Agentic coding in your terminal and editor",
-    "homepage": "https://claude.com"
+    "homepage": "https://claude.com",
+    "listingTier": "free"
   },
   {
     "id": "v0",
@@ -402,7 +450,8 @@ const TOOLS = [
     "category": "coding",
     "pricing": "Freemium",
     "description": "Prompt-to-app builder from Vercel",
-    "homepage": "https://v0.app"
+    "homepage": "https://v0.app",
+    "listingTier": "free"
   },
   {
     "id": "lovable",
@@ -410,7 +459,8 @@ const TOOLS = [
     "category": "coding",
     "pricing": "Freemium",
     "description": "Build full-stack web apps by chatting",
-    "homepage": "https://lovable.dev"
+    "homepage": "https://lovable.dev",
+    "listingTier": "free"
   },
   {
     "id": "codeyy",
@@ -418,7 +468,8 @@ const TOOLS = [
     "category": "coding",
     "pricing": "Freemium",
     "description": "Build and revise websites and web apps from Arabic or English prompts",
-    "homepage": "https://codeyy.ai/"
+    "homepage": "https://codeyy.ai/",
+    "listingTier": "free"
   },
   {
     "id": "notion-ai",
@@ -426,7 +477,8 @@ const TOOLS = [
     "category": "productivity",
     "pricing": "Paid",
     "description": "AI that searches, summarises and drafts across your Notion workspace",
-    "homepage": "https://www.notion.com/product/ai"
+    "homepage": "https://www.notion.com/product/ai",
+    "listingTier": "free"
   },
   {
     "id": "otter",
@@ -434,7 +486,8 @@ const TOOLS = [
     "category": "productivity",
     "pricing": "Freemium",
     "description": "Meeting transcription with live notes, summaries and action items",
-    "homepage": "https://otter.ai"
+    "homepage": "https://otter.ai",
+    "listingTier": "free"
   },
   {
     "id": "fireflies",
@@ -442,7 +495,8 @@ const TOOLS = [
     "category": "productivity",
     "pricing": "Freemium",
     "description": "AI meeting notetaker that plugs notes straight into your CRM",
-    "homepage": "https://fireflies.ai"
+    "homepage": "https://fireflies.ai",
+    "listingTier": "free"
   },
   {
     "id": "motion",
@@ -450,7 +504,8 @@ const TOOLS = [
     "category": "productivity",
     "pricing": "Paid",
     "description": "AI calendar that schedules your tasks around your meetings automatically",
-    "homepage": "https://www.usemotion.com"
+    "homepage": "https://www.usemotion.com",
+    "listingTier": "free"
   },
   {
     "id": "gamma",
@@ -458,7 +513,8 @@ const TOOLS = [
     "category": "productivity",
     "pricing": "Freemium",
     "description": "Generate polished presentations, documents and sites from a prompt",
-    "homepage": "https://gamma.app"
+    "homepage": "https://gamma.app",
+    "listingTier": "free"
   },
   {
     "id": "granola",
@@ -466,7 +522,8 @@ const TOOLS = [
     "category": "productivity",
     "pricing": "Freemium",
     "description": "Bot-free AI notepad for meetings",
-    "homepage": "https://www.granola.ai"
+    "homepage": "https://www.granola.ai",
+    "listingTier": "free"
   },
   {
     "id": "fathom",
@@ -474,7 +531,8 @@ const TOOLS = [
     "category": "productivity",
     "pricing": "Freemium",
     "description": "Free AI meeting recorder and summarizer",
-    "homepage": "https://www.fathom.ai"
+    "homepage": "https://www.fathom.ai",
+    "listingTier": "free"
   },
   {
     "id": "read-ai",
@@ -482,7 +540,8 @@ const TOOLS = [
     "category": "productivity",
     "pricing": "Freemium",
     "description": "Meeting reports, coach and enterprise search",
-    "homepage": "https://www.read.ai"
+    "homepage": "https://www.read.ai",
+    "listingTier": "free"
   },
   {
     "id": "accuratescribe",
@@ -490,7 +549,8 @@ const TOOLS = [
     "category": "productivity",
     "pricing": "Freemium",
     "description": "AI transcription for meetings, interviews and lectures",
-    "homepage": "https://accuratescribe.ai/"
+    "homepage": "https://accuratescribe.ai/",
+    "listingTier": "free"
   },
   {
     "id": "olva",
@@ -498,7 +558,8 @@ const TOOLS = [
     "category": "productivity",
     "pricing": "Freemium",
     "description": "Bot-free AI meeting assistant with live transcription and insights",
-    "homepage": "https://olva.ai/"
+    "homepage": "https://olva.ai/",
+    "listingTier": "free"
   },
   {
     "id": "copy-ai",
@@ -506,7 +567,8 @@ const TOOLS = [
     "category": "marketing",
     "pricing": "Freemium",
     "description": "Go-to-market AI: workflows that automate sales and marketing busywork",
-    "homepage": "https://www.copy.ai"
+    "homepage": "https://www.copy.ai",
+    "listingTier": "free"
   },
   {
     "id": "adcreative",
@@ -514,7 +576,8 @@ const TOOLS = [
     "category": "marketing",
     "pricing": "Paid",
     "description": "Generate conversion-focused ad creatives in bulk",
-    "homepage": "https://www.adcreative.ai"
+    "homepage": "https://www.adcreative.ai",
+    "listingTier": "free"
   },
   {
     "id": "surfer",
@@ -522,7 +585,8 @@ const TOOLS = [
     "category": "marketing",
     "pricing": "Paid",
     "description": "SEO content editor that tells you exactly what a ranking page needs",
-    "homepage": "https://surferseo.com"
+    "homepage": "https://surferseo.com",
+    "listingTier": "free"
   },
   {
     "id": "anyword",
@@ -530,7 +594,8 @@ const TOOLS = [
     "category": "marketing",
     "pricing": "Paid",
     "description": "Marketing copy scored by predicted performance before you publish",
-    "homepage": "https://www.anyword.com"
+    "homepage": "https://www.anyword.com",
+    "listingTier": "free"
   },
   {
     "id": "semrush",
@@ -538,7 +603,8 @@ const TOOLS = [
     "category": "marketing",
     "pricing": "Freemium",
     "description": "SEO and AI-search visibility platform",
-    "homepage": "https://www.semrush.com"
+    "homepage": "https://www.semrush.com",
+    "listingTier": "free"
   },
   {
     "id": "predis-ai",
@@ -546,7 +612,8 @@ const TOOLS = [
     "category": "marketing",
     "pricing": "Paid",
     "description": "AI ads and social content by brand",
-    "homepage": "https://predis.ai"
+    "homepage": "https://predis.ai",
+    "listingTier": "free"
   },
   {
     "id": "taplio",
@@ -554,7 +621,8 @@ const TOOLS = [
     "category": "marketing",
     "pricing": "Paid",
     "description": "LinkedIn writing, scheduling and analytics",
-    "homepage": "https://taplio.com"
+    "homepage": "https://taplio.com",
+    "listingTier": "free"
   },
   {
     "id": "content-operator",
@@ -562,7 +630,8 @@ const TOOLS = [
     "category": "marketing",
     "pricing": "Freemium",
     "description": "Local-first Windows workspace for social drafts from one source",
-    "homepage": "https://wemaide.com/content-operator"
+    "homepage": "https://wemaide.com/content-operator",
+    "listingTier": "free"
   },
   {
     "id": "canva",
@@ -570,7 +639,8 @@ const TOOLS = [
     "category": "design",
     "pricing": "Freemium",
     "description": "Design for everyone, now with a full AI studio built in",
-    "homepage": "https://www.canva.com"
+    "homepage": "https://www.canva.com",
+    "listingTier": "free"
   },
   {
     "id": "figma",
@@ -578,7 +648,8 @@ const TOOLS = [
     "category": "design",
     "pricing": "Freemium",
     "description": "The standard for UI design, adding AI prototyping with Figma Make",
-    "homepage": "https://www.figma.com"
+    "homepage": "https://www.figma.com",
+    "listingTier": "free"
   },
   {
     "id": "framer",
@@ -586,7 +657,8 @@ const TOOLS = [
     "category": "design",
     "pricing": "Freemium",
     "description": "Design and publish real websites — with AI to start the page",
-    "homepage": "https://www.framer.com"
+    "homepage": "https://www.framer.com",
+    "listingTier": "free"
   },
   {
     "id": "looka",
@@ -594,7 +666,8 @@ const TOOLS = [
     "category": "design",
     "pricing": "Freemium",
     "description": "AI logo maker that hands you a full brand kit",
-    "homepage": "https://looka.com"
+    "homepage": "https://looka.com",
+    "listingTier": "free"
   },
   {
     "id": "uizard",
@@ -602,7 +675,8 @@ const TOOLS = [
     "category": "design",
     "pricing": "Freemium",
     "description": "Prompt, screenshot or sketch to UI mockup",
-    "homepage": "https://uizard.io"
+    "homepage": "https://uizard.io",
+    "listingTier": "free"
   },
   {
     "id": "relume",
@@ -610,7 +684,8 @@ const TOOLS = [
     "category": "design",
     "pricing": "Freemium",
     "description": "AI website builder with sitemap-to-site flow",
-    "homepage": "https://www.relume.ai"
+    "homepage": "https://www.relume.ai",
+    "listingTier": "free"
   },
   {
     "id": "khroma",
@@ -618,7 +693,8 @@ const TOOLS = [
     "category": "design",
     "pricing": "Free",
     "description": "Colour palettes trained on your taste",
-    "homepage": "https://www.khroma.co"
+    "homepage": "https://www.khroma.co",
+    "listingTier": "free"
   },
   {
     "id": "pixmage",
@@ -626,7 +702,8 @@ const TOOLS = [
     "category": "design",
     "pricing": "Paid",
     "description": "AI image studio for cleanup, generation and video",
-    "homepage": "https://pixmage.org/"
+    "homepage": "https://pixmage.org/",
+    "listingTier": "free"
   },
   {
     "id": "zapier",
@@ -634,7 +711,8 @@ const TOOLS = [
     "category": "business",
     "pricing": "Freemium",
     "description": "Connects 7,000+ apps so your tools do the busywork for you",
-    "homepage": "https://zapier.com"
+    "homepage": "https://zapier.com",
+    "listingTier": "free"
   },
   {
     "id": "make",
@@ -642,7 +720,8 @@ const TOOLS = [
     "category": "business",
     "pricing": "Freemium",
     "description": "Visual automation builder with more power per dollar than rivals",
-    "homepage": "https://www.make.com"
+    "homepage": "https://www.make.com",
+    "listingTier": "free"
   },
   {
     "id": "hubspot",
@@ -650,7 +729,8 @@ const TOOLS = [
     "category": "business",
     "pricing": "Freemium",
     "description": "CRM platform with AI (Breeze) across marketing, sales and service",
-    "homepage": "https://www.hubspot.com"
+    "homepage": "https://www.hubspot.com",
+    "listingTier": "free"
   },
   {
     "id": "airtable",
@@ -658,7 +738,8 @@ const TOOLS = [
     "category": "business",
     "pricing": "Freemium",
     "description": "Spreadsheet-database hybrid for running operations, now with AI fields",
-    "homepage": "https://www.airtable.com"
+    "homepage": "https://www.airtable.com",
+    "listingTier": "free"
   },
   {
     "id": "n8n",
@@ -666,7 +747,8 @@ const TOOLS = [
     "category": "business",
     "pricing": "Freemium",
     "description": "Workflow automation you can self-host",
-    "homepage": "https://n8n.io"
+    "homepage": "https://n8n.io",
+    "listingTier": "free"
   },
   {
     "id": "lindy",
@@ -674,7 +756,8 @@ const TOOLS = [
     "category": "business",
     "pricing": "Paid",
     "description": "AI teammate for inbox, meetings and routines",
-    "homepage": "https://www.lindy.ai"
+    "homepage": "https://www.lindy.ai",
+    "listingTier": "free"
   },
   {
     "id": "gumloop",
@@ -682,7 +765,8 @@ const TOOLS = [
     "category": "business",
     "pricing": "Paid",
     "description": "Team AI agents on one flat fee",
-    "homepage": "https://www.gumloop.com"
+    "homepage": "https://www.gumloop.com",
+    "listingTier": "free"
   },
   {
     "id": "outreach-index",
@@ -690,7 +774,8 @@ const TOOLS = [
     "category": "business",
     "pricing": "Free",
     "description": "Compare B2B outreach tools with sourced review and pricing research",
-    "homepage": "https://outreach-index.com"
+    "homepage": "https://outreach-index.com",
+    "listingTier": "free"
   },
   {
     "id": "aivane",
@@ -698,7 +783,8 @@ const TOOLS = [
     "category": "business",
     "pricing": "Freemium",
     "description": "Browser, desktop and Android automation from a plain-language prompt",
-    "homepage": "https://aivane.net"
+    "homepage": "https://aivane.net",
+    "listingTier": "free"
   }
 ];
 // TOOLS:END
@@ -780,7 +866,7 @@ const GUIDES = {
 
 const METHODOLOGY = {
   rankingsForSale: false,
-  shortVersion: 'Tools earn their place here. Money can buy speed and a labelled spotlight — never a ranking.',
+  shortVersion: 'Tools earn their place here. Money can buy a richer listing and a labelled spotlight — never a ranking.',
   criteria: [
     'Does it do the job? Quality of output for its core task, tested against rivals in the same category.',
     'Is the pricing honest? A “free” tier that exists only to collect an email scores worse than a paid tool that’s upfront.',
@@ -792,13 +878,13 @@ const METHODOLOGY = {
 };
 
 const LISTING = {
-  rule: 'Payment buys speed and a labelled featured slot — it never buys a ranking, a roundup spot or a kinder review.',
+  rule: 'Payment buys a richer Enhanced listing and a labelled Featured slot — it never buys a ranking, a roundup spot or a kinder review.',
   tiers: [
     { name: 'Free Listing', price: 0, priceNote: '$0', tagline: 'For patient launches', features: ['Full directory listing with pros, cons & pricing', 'Reviewed in the standard queue (typically 3–4 weeks)', 'Eligible for roundups on merit', 'Free forever — no renewal'] },
-    { name: 'Fast-Track Review', price: 49, priceNote: '$49 one-time', tagline: 'Skip the queue', badge: 'MOST POPULAR', features: ['Everything in Free Listing', 'Reviewed and live within 48 hours', 'Category placement checked by a human editor', 'One revision round included'] },
-    { name: 'Featured Launch', price: 347, priceNote: '$347 one-time', tagline: 'Launch with a spotlight', features: ['Everything in Fast-Track Review', '30 days in the labelled Featured slot on the homepage', 'Mention in the weekly newsletter', 'Clearly labelled as a paid placement, always'] },
+    { name: 'Enhanced', price: 49, priceNote: '$49 one-time', tagline: 'A verified, richer listing', badge: 'MOST POPULAR', features: ['Everything in Free Listing', 'Verified badge — listing claimed by the maker', 'Screenshot gallery and demo video on your page', 'Custom call-to-action button', 'Deal or coupon box for RighTool visitors', 'Expanded use cases, integrations and who-it-is-for sections', 'Priority listing updates when pricing or features change', 'Reviewed and live within 48 hours'] },
+    { name: 'Featured', price: 347, priceNote: '$347 one-time', durationDays: 30, tagline: 'Launch with a spotlight', features: ['Everything in Enhanced', '30 days in the labelled Featured slot on the homepage', 'Labelled Featured slot at the top of your category page', 'Labelled sponsored slot in directory search for your category', 'One newsletter mention and one social post', 'Monthly click report: page views and outbound clicks', 'Clearly labelled as a paid placement, always'] },
   ],
-  finePrint: 'Prices are one-time payments in US dollars. The free listing has no renewal and no expiry. Submitting does not guarantee a listing.',
+  finePrint: 'Prices are one-time payments in US dollars. Featured runs 30 days and ends automatically. The free listing has no renewal and no expiry. Submitting does not guarantee a listing.',
   url: 'https://rightool.ai/listing-pricing',
 };
 
@@ -807,6 +893,8 @@ function publicTool(t) {
     id: t.id, name: t.name, category: t.category,
     categoryName: CATEGORY_NAMES[t.category], pricing: t.pricing,
     description: t.description, homepage: t.homepage,
+    listingTier: t.listingTier || 'free',
+    paidPlacement: (t.listingTier && t.listingTier !== 'free') || false,
     url: 'https://rightool.ai/tool/' + t.id,
   };
 }

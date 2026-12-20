@@ -2,15 +2,15 @@
 title: "How we rank | RighTool.ai"
 canonical: https://rightool.ai/how-we-rank
 markdown: https://rightool.ai/md/how-we-rank.md
-lastmod: 2026-12-19
-description: "Short version: tools earn their place here. Money can buy speed and a labelled spotlight — never a ranking."
+lastmod: 2026-12-20
+description: "Short version: tools earn their place here. Money can buy a richer listing and a labelled spotlight — never a ranking."
 ---
 
 # How we rank
 
 Canonical: https://rightool.ai/how-we-rank · Markdown: https://rightool.ai/md/how-we-rank.md
 
-Short version: tools earn their place here. Money can buy speed and a labelled spotlight — never a ranking.
+Short version: tools earn their place here. Money can buy a richer listing and a labelled spotlight — never a ranking.
 
 ## Picked on merit
 
@@ -29,7 +29,7 @@ Roundups and category order are editorial, full stop. No payment — at any tier
 
 ## Paid placements are labelled
 
-We do sell two things, openly: faster review (Fast-Track) and a Featured slot. Featured placements always carry a visible "Featured" label and sit in clearly marked sections, so you can weigh them accordingly. That transparency is the whole brand — a directory you can't trust is just an ad board.
+We do sell two things, openly: an Enhanced listing (verified badge, screenshots, demo video, custom call-to-action and a deal box) and a Featured slot. Featured placements always carry a visible "Featured" label and sit in clearly marked sections, so you can weigh them accordingly. That transparency is the whole brand — a directory you can't trust is just an ad board.
 
 ## Affiliate links
 

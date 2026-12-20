@@ -2,7 +2,7 @@
 title: "Which AI Tool Do You Need? — 86 Curated Tools by Job | RighTool.ai"
 canonical: https://rightool.ai/directory
 markdown: https://rightool.ai/md/directory.md
-lastmod: 2026-12-19
+lastmod: 2026-12-20
 ---
 
 # Which AI tool do you need?

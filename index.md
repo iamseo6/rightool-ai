@@ -2,7 +2,7 @@
 title: "Best AI Tools for Every Job — 86 Curated Picks | RighTool.ai"
 canonical: https://rightool.ai/
 markdown: https://rightool.ai/index.md
-lastmod: 2026-12-19
+lastmod: 2026-12-20
 description: "What is the best AI tool for the job? ChatGPT for everyday questions, Claude for long documents, Cursor for coding, ElevenLabs for voice and Canva for design — 86 curated tools with honest pros, cons and pricing."
 ---
 
@@ -25,7 +25,7 @@ The best AI tool depends on the job: [ChatGPT](https://rightool.ai/tool/chatgpt)
 - [Design](https://rightool.ai/category/design) — Interfaces, logos, sites (8 tools)
 - [Business & Automation](https://rightool.ai/category/business) — Workflows, CRM, ops (9 tools)
 
-## Featured tools (paid placements, clearly labelled)
+## Editor's picks (editorial, not paid)
 
 - [Opus Clip](https://rightool.ai/tool/opus-clip): Turns long videos into captioned short clips automatically (Freemium — Free tier · Pro unlocks more minutes and removes watermark)
 - [ElevenLabs](https://rightool.ai/tool/elevenlabs): The most natural AI voices — text-to-speech and voice cloning (Freemium — Free tier · Starter from $5/mo)

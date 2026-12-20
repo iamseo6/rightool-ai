@@ -2,7 +2,7 @@
 title: "What Are the Best AI Tools for Each Job? | RighTool.ai"
 canonical: https://rightool.ai/roundups
 markdown: https://rightool.ai/md/roundups.md
-lastmod: 2026-12-19
+lastmod: 2026-12-20
 ---
 
 # What are the best AI tools for each job?

@@ -72,4 +72,4 @@ Pick Gumloop when several departments each want their own agents and per-seat pr
 
 - [Lindy](https://rightool.ai/tool/lindy): AI teammate for inbox, meetings and routines (Paid — Paid by credits · Plus US$29.99/user/mo on pricing page)
 - [Outreach Index](https://rightool.ai/tool/outreach-index): Compare B2B outreach tools with sourced review and pricing research (Free — Free to use)
-- [Zapier](https://rightool.ai/tool/zapier): Connects 7,000+ apps so your tools do the busywork for you (Freemium — Free tier · Starter from $20/mo billed yearly)
+- [AIVane](https://rightool.ai/tool/aivane): Browser, desktop and Android automation from a plain-language prompt (Freemium — Free 3 automations · 300 credits once · paid from US$12/month)

@@ -2,7 +2,7 @@
 title: "What Is Jasper Best For? Pricing, Pros & Cons | RighTool.ai"
 canonical: https://rightool.ai/tool/jasper
 markdown: https://rightool.ai/md/tool/jasper.md
-lastmod: 2026-12-19
+lastmod: 2026-12-20
 description: "What is Jasper best for? Marketing teams that produce a high volume of on-brand copy. AI writing platform built for marketing teams and brand voice. Pricing: Paid — From $39/mo billed yearly."
 ---
 

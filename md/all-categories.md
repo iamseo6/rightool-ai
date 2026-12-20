@@ -2,7 +2,7 @@
 title: "Which AI Tool Category Fits Your Job? | RighTool.ai"
 canonical: https://rightool.ai/all-categories
 markdown: https://rightool.ai/md/all-categories.md
-lastmod: 2026-12-19
+lastmod: 2026-12-20
 ---
 
 # Which AI tool category fits your job?

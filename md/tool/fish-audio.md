@@ -72,4 +72,4 @@ Pick Fish Audio when you publish narrated content regularly and want commercial 
 
 - [ElevenLabs](https://rightool.ai/tool/elevenlabs): The most natural AI voices — text-to-speech and voice cloning (Freemium — Free tier · Starter from $5/mo)
 - [Auphonic](https://rightool.ai/tool/auphonic): Automatic loudness, cleanup and shownotes for recordings (Freemium — Free 2 hrs/mo with jingle · plans from US$11/mo billed yearly)
-- [Suno](https://rightool.ai/tool/suno): Generate complete songs — vocals included — from a text prompt (Freemium — Free credits daily · Pro from $8/mo with commercial rights)
+- [Goxee Dealer Voice Agent](https://rightool.ai/tool/goxee): AI phone agent for car dealerships' missed and after-hours calls (Paid — Paid, quote-based via demo · no public price listed)

@@ -2,7 +2,7 @@
 title: "What Is Anyword Best For? Pricing, Pros & Cons | RighTool.ai"
 canonical: https://rightool.ai/tool/anyword
 markdown: https://rightool.ai/md/tool/anyword.md
-lastmod: 2026-12-19
+lastmod: 2026-12-20
 description: "What is Anyword best for? Performance marketers who A/B test copy and want a head start. Marketing copy scored by predicted performance before you publish. Pricing: Paid — From $39/mo billed yearly."
 ---
 

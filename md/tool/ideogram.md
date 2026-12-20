@@ -2,7 +2,7 @@
 title: "What Is Ideogram Best For? Pricing, Pros & Cons | RighTool.ai"
 canonical: https://rightool.ai/tool/ideogram
 markdown: https://rightool.ai/md/tool/ideogram.md
-lastmod: 2026-12-19
+lastmod: 2026-12-20
 description: "What is Ideogram best for? Posters, logos, merch and social graphics with text in the design. AI image generator that actually gets text in images right. Pricing: Freemium — Free tier · paid plans add private generations and speed."
 ---
 

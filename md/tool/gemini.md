@@ -2,7 +2,7 @@
 title: "What Is Gemini Best For? Pricing, Pros & Cons | RighTool.ai"
 canonical: https://rightool.ai/tool/gemini
 markdown: https://rightool.ai/md/tool/gemini.md
-lastmod: 2026-12-19
+lastmod: 2026-12-20
 description: "What is Gemini best for? People who live in Google Workspace and want AI inside the apps they already use. Google’s AI assistant, woven into Search, Gmail, Docs and Android. Pricing: Freemium — Free tier · Google AI Pro from $19.99/mo."
 ---
 

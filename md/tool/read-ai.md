@@ -72,4 +72,4 @@ Pick Read AI when the problem is finding what was decided across meetings, inbox
 
 - [Fireflies.ai](https://rightool.ai/tool/fireflies): AI meeting notetaker that plugs notes straight into your CRM (Freemium — Free tier · Pro from $10/mo billed yearly)
 - [AccurateScribe.ai](https://rightool.ai/tool/accuratescribe): AI transcription for meetings, interviews and lectures (Freemium — Free partial-transcript trial · paid plans)
-- [Notion AI](https://rightool.ai/tool/notion-ai): AI that searches, summarises and drafts across your Notion workspace (Paid — Included in Business plans · add-on on lower tiers)
+- [OLVA.ai](https://rightool.ai/tool/olva): Bot-free AI meeting assistant with live transcription and insights (Freemium — Free 2 hours total · paid from $14.99/month)

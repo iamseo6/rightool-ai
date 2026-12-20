@@ -2,7 +2,7 @@
 title: "What Is ChatGPT Best For? Pricing, Pros & Cons | RighTool.ai"
 canonical: https://rightool.ai/tool/chatgpt
 markdown: https://rightool.ai/md/tool/chatgpt.md
-lastmod: 2026-12-19
+lastmod: 2026-12-20
 description: "What is ChatGPT best for? Everyday questions, drafting, brainstorming and coding help across almost any topic. The all-round AI assistant for writing, analysis, coding and images. Pricing: Freemium — Free tier · Plus from $20/mo."
 ---
 

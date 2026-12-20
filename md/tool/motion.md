@@ -2,7 +2,7 @@
 title: "What Is Motion Best For? Pricing, Pros & Cons | RighTool.ai"
 canonical: https://rightool.ai/tool/motion
 markdown: https://rightool.ai/md/tool/motion.md
-lastmod: 2026-12-19
+lastmod: 2026-12-20
 description: "What is Motion best for? Busy operators whose task list never survives contact with their calendar. AI calendar that schedules your tasks around your meetings automatically. Pricing: Paid — From $19/mo billed yearly."
 ---
 

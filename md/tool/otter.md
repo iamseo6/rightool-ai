@@ -2,7 +2,7 @@
 title: "What Is Otter.ai Best For? Pricing, Pros & Cons | RighTool.ai"
 canonical: https://rightool.ai/tool/otter
 markdown: https://rightool.ai/md/tool/otter.md
-lastmod: 2026-12-19
+lastmod: 2026-12-20
 description: "What is Otter.ai best for? Anyone who wants searchable, shareable records of their meetings. Meeting transcription with live notes, summaries and action items. Pricing: Freemium — Free tier · Pro from $10/mo billed yearly."
 ---
 

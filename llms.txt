@@ -167,7 +167,7 @@ Base URL: https://rightool.ai/
 ## Site pages
 
 - [All categories](https://rightool.ai/md/all-categories.md): every category and its tools in one index.
-- [Submit your tool](https://rightool.ai/md/submit.md): free listing, $49 Fast-Track review, $347 Featured Launch.
+- [Submit your tool](https://rightool.ai/md/submit.md): free listing, $49 Enhanced verified listing, $347 Featured placement for 30 days.
 - [Listing & launch pricing](https://rightool.ai/md/listing-pricing.md): the three listing tiers and what each includes.
 - [Advertise & sponsorships](https://rightool.ai/md/advertise.md): labelled Featured placements; what is never for sale.
 - [About RighTool.ai](https://rightool.ai/md/about.md): what the directory is and how listings are made.

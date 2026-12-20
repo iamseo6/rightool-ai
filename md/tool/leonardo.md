@@ -2,7 +2,7 @@
 title: "What Is Leonardo AI Best For? Pricing, Pros & Cons | RighTool.ai"
 canonical: https://rightool.ai/tool/leonardo
 markdown: https://rightool.ai/md/tool/leonardo.md
-lastmod: 2026-12-19
+lastmod: 2026-12-20
 description: "What is Leonardo AI best for? Game developers, illustrators and marketers producing lots of assets. Image platform for game assets, textures and production art. Pricing: Freemium — Free tier with daily tokens · paid plans from $10/mo."
 ---
 

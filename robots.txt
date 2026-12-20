@@ -1,6 +1,6 @@
 # robots.txt — RighTool.ai
 # Policy: visible in Search and AI answers (search / ai-input = yes),
-# NOT used to train models (ai-train = no). Reviewed 2026-12-19.
+# NOT used to train models (ai-train = no). Reviewed 2026-12-20.
 # Named groups ignore the "*" group (RFC 9309), so every token that
 # matters is named explicitly. There are no private paths to repeat:
 # the whole public site, including the read-only /mcp endpoint, is open

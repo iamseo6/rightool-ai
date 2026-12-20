@@ -71,5 +71,5 @@ Pick Character.AI when the conversation itself is the product — practising dia
 ## Also in Chatbots & Assistants
 
 - [Poe](https://rightool.ai/tool/poe): Many AI models and bots under one points balance (Freemium — Free daily points · paid point plans; prices vary by region)
+- [MC Helper AI Receptionist](https://rightool.ai/tool/mc-helper): AI chat and voice receptionist that answers, captures leads and books appointments (Paid — Chat $89/mo + $99 setup · Voice $349/mo + $199 setup)
 - [ChatGPT](https://rightool.ai/tool/chatgpt): The all-round AI assistant for writing, analysis, coding and images (Freemium — Free tier · Plus from $20/mo)
-- [Claude](https://rightool.ai/tool/claude): Thoughtful AI assistant that excels at long documents and natural writing (Freemium — Free tier · Pro from $20/mo)

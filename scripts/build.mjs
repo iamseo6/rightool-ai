@@ -101,7 +101,10 @@ const NAV_KEYS = [...indexHtml.matchAll(/data-nav="([^"]+)"/g)].map(m => m[1]);
 // Ids whose post-render mutations the assembler splices into the snapshot,
 // plus listener-only ids that need no splicing. Anything else mutated = error.
 const HANDLED = new Set(['app', 'footCats', 'dirGrid', 'dirCount', 'catChips',
-  'priceChips', 'dirEmpty', 'dirQ', 'fTier']);
+  'priceChips', 'dirEmpty', 'dirQ', 'dirSponsored', 'fTier',
+  // Submit-form attribution hidden fields: values are per-visitor, set
+  // client-side at runtime; prerender ships them empty on purpose.
+  'fReferrer', 'fLanding', 'fUtmSource', 'fUtmMedium', 'fUtmCampaign']);
 const LISTENER_ONLY = new Set(['mobileNav', 'burger', 'heroSearch', 'heroQ',
   'newsForm', 'dirSort', 'submitForm', 'contactForm', 'cCopy', 'cDownload']);
 
@@ -116,7 +119,7 @@ function renderRoute(route) {
   const navStubs = NAV_KEYS.map(k => { const a = new El('a'); a.dataset.nav = k; return a; });
   let tierStubs = null;
   const document = {
-    title: '', head, body: new El('body'), documentElement: new El('html'),
+    title: '', referrer: '', head, body: new El('body'), documentElement: new El('html'),
     getElementById: byId,
     createElement: tag => new El(tag),
     addEventListener() {}, execCommand() { return true; },
@@ -139,8 +142,9 @@ function renderRoute(route) {
   const dataLayer = [];
   const sandbox = {
     console: { info() {}, log() {}, warn() {}, error() {} },
-    document, navigator: {}, URL,
-    location: { pathname: route, search: '', hash: '', origin: 'https://rightool.ai' },
+    document, navigator: {}, URL, URLSearchParams,
+    location: { pathname: route, search: '', hash: '', origin: 'https://rightool.ai',
+      href: 'https://rightool.ai' + route },
     history: { pushState() {}, replaceState() {}, scrollRestoration: 'auto' },
     dataLayer, gtag: (...a) => dataLayer.push(a),
     addEventListener() {}, scrollTo() {},
@@ -181,6 +185,10 @@ function renderRoute(route) {
     splice('<div class="chip-row" id="priceChips"><span class="lbl">Pricing</span></div>',
       '<div class="chip-row" id="priceChips"><span class="lbl">Pricing</span>' +
         byId('priceChips').children.map(serializeEl).join('') + '</div>', 'priceChips');
+  }
+  if (registry.has('dirSponsored') && byId('dirSponsored')._innerHTML) {
+    splice('<div id="dirSponsored"></div>',
+      '<div id="dirSponsored">' + byId('dirSponsored')._innerHTML + '</div>', 'dirSponsored');
   }
   if (registry.has('fTier') && byId('fTier').value) {
     splice('<input id="fTier" name="tier" readonly />',

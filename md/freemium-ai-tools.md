@@ -2,7 +2,7 @@
 title: "Which AI Tools Are Free to Start? | RighTool.ai"
 canonical: https://rightool.ai/freemium-ai-tools
 markdown: https://rightool.ai/md/freemium-ai-tools.md
-lastmod: 2026-12-19
+lastmod: 2026-12-20
 ---
 
 # Which AI tools are free to start?

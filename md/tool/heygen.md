@@ -2,7 +2,7 @@
 title: "What Is HeyGen Best For? Pricing, Pros & Cons | RighTool.ai"
 canonical: https://rightool.ai/tool/heygen
 markdown: https://rightool.ai/md/tool/heygen.md
-lastmod: 2026-12-19
+lastmod: 2026-12-20
 description: "What is HeyGen best for? Training, marketing and explainer videos without filming anyone. Realistic AI avatar videos and automatic video translation. Pricing: Freemium — Free credits · Creator from $29/mo."
 ---
 

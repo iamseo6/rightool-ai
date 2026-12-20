@@ -2,7 +2,7 @@
 title: "What Is Synthesia Best For? Pricing, Pros & Cons | RighTool.ai"
 canonical: https://rightool.ai/tool/synthesia
 markdown: https://rightool.ai/md/tool/synthesia.md
-lastmod: 2026-12-19
+lastmod: 2026-12-20
 description: "What is Synthesia best for? Corporate training, onboarding and compliance video at scale. Enterprise AI avatar videos for training and internal comms. Pricing: Paid — Starter from $22/mo billed yearly."
 ---
 

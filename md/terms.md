@@ -22,7 +22,7 @@ Prices, plans and features change constantly, and we can't guarantee every listi
 
 ## Submissions and paid tiers
 
-Submitting a tool does not guarantee a listing; every tool is reviewed against the same editorial bar, and our decision is final. Paid tiers buy review speed (Fast-Track) and a clearly labelled Featured placement (Featured Launch) only — never a ranking, a roundup spot, or a more favourable review. Sponsored placements are always labelled as such.
+Submitting a tool does not guarantee a listing; every tool is reviewed against the same editorial bar, and our decision is final. Paid tiers buy an Enhanced listing and a clearly labelled Featured placement only — never a ranking, a roundup spot, or a more favourable review. Sponsored placements are always labelled as such.
 
 ## Acceptable use
 

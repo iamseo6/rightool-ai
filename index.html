@@ -253,6 +253,23 @@
         background:var(--amber-soft);color:var(--amber);border:1px solid var(--featured-line);
         padding:2px 8px;border-radius:999px;margin-left:auto;white-space:nowrap;
       }
+      .tool-card.is-featured{border:2px solid var(--featured-line);background:var(--featured-bg)}
+      .verified-flag{
+        font-size:11px;font-weight:800;letter-spacing:.05em;text-transform:uppercase;
+        background:var(--green-soft);color:var(--green);border:1px solid var(--green);
+        padding:2px 8px;border-radius:999px;margin-left:auto;white-space:nowrap;
+      }
+      .sponsored-slot{border:2px dashed var(--featured-line);background:var(--featured-bg);border-radius:18px;padding:18px;margin:18px 0}
+      .deal-box{border:1px solid var(--featured-line);background:var(--featured-bg);border-radius:14px;padding:16px 18px;margin:18px 0}
+      .deal-box b{font-size:16px}
+      .deal-code{font-family:monospace;font-weight:800;background:var(--panel);border:1px dashed var(--featured-line);padding:2px 8px;border-radius:6px}
+      .gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;margin:14px 0}
+      .gallery figure{margin:0}
+      .gallery img{width:100%;height:auto;border-radius:12px;border:1px solid var(--line)}
+      .gallery figcaption{font-size:12.5px;color:var(--muted);margin-top:5px}
+      .video-embed{position:relative;padding-top:56.25%;margin:14px 0}
+      .video-embed iframe,.video-embed video{position:absolute;inset:0;width:100%;height:100%;border:0;border-radius:12px}
+      .paid-disclosure{font-size:13px;color:var(--muted);border:1px solid var(--line);border-radius:10px;padding:10px 14px;margin:14px 0}
 
       /* ---------- roundup teasers ---------- */
       .teaser-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px}
@@ -636,7 +653,23 @@
     ];
     function catName(slug){ for (var i=0;i<CATEGORIES.length;i++) if (CATEGORIES[i].slug===slug) return CATEGORIES[i].name; return slug; }
 
-    /* price: model is Free | Freemium | Paid. note = what the plan situation actually is. */
+    /* price: model is Free | Freemium | Paid. note = what the plan situation actually is.
+       LISTING TIERS (paid placement, separate from tool pricing):
+       every tool is Free tier unless it carries `tier`. To activate a paying
+       customer add ONE field set to their record — see TIERS.md:
+         tier:'enhanced'  ($49)  — Verified badge + enhanced assets below
+         tier:'featured'  ($347) — everything Enhanced + labelled Featured
+                                   slots; REQUIRES featuredUntil:'YYYY-MM-DD'
+                                   (30 days). After that date the tool falls
+                                   back automatically to fallbackTier
+                                   ('enhanced' if they also bought it, else
+                                   'free' — the default).
+         enhanced:{ screenshots:[{src,alt}], videoUrl:'', ctaLabel:'',
+                    ctaUrl:'', deal:{headline,code,url,terms},
+                    useCases:[], integrations:[], whoFor:'' }
+         featuredMeta:{ newsletterMention:'', socialMention:'' }
+       editorsPick:true is EDITORIAL only (not paid) and must never be
+       labelled Featured. Paid CTAs render rel="sponsored nofollow". */
     var TOOLS = [
       /* ---- Chatbots & Assistants ---- */
       {id:'chatgpt',name:'ChatGPT',cat:'chatbots',hue:'#0e8a6d',
@@ -968,7 +1001,7 @@
        price:'Freemium',priceNote:'Free tier · Pro unlocks more minutes and removes watermark',
        pros:['Finds genuinely good moments in long recordings','Animated captions and reframing are automatic','Virality scoring helps prioritise what to post'],
        cons:['Clip picks occasionally miss the context','Free tier clips carry a watermark'],
-       tags:['shorts','reels','tiktok','repurposing','captions','podcast'],url:'https://www.opus.pro',affiliate:'',featured:true,
+       tags:['shorts','reels','tiktok','repurposing','captions','podcast'],url:'https://www.opus.pro',affiliate:'',editorsPick:true,
        rival:'capcut',
        pickWhen:'Pick Opus Clip over CapCut when the bottleneck is finding the moments, not editing them: feed it a podcast, webinar or stream and it cuts vertical clips with animated captions and a virality score to prioritise what to post.',
        useCase:'A creator turns one recorded webinar into a week of captioned Shorts and Reels, posting the highest-scored clips first.',
@@ -1080,7 +1113,7 @@
        price:'Freemium',priceNote:'Free tier · Starter from $5/mo',
        pros:['Most human-sounding voices available','Voice cloning from a short sample','Excellent API and language coverage'],
        cons:['Character-based pricing punishes long-form use','Emotional control still takes trial and error'],
-       tags:['text to speech','voice cloning','dubbing','audiobooks','api'],url:'https://elevenlabs.io',affiliate:'',featured:true,
+       tags:['text to speech','voice cloning','dubbing','audiobooks','api'],url:'https://elevenlabs.io',affiliate:'',editorsPick:true,
        rival:'murf',
        pickWhen:'Pick ElevenLabs over Murf AI when the voice itself has to convince: text-to-speech that is hard to tell from a recording, cloning from a short sample, dubbing that keeps the original speaker\'s voice, and an API for products that need speech.',
        useCase:'An audiobook producer narrates a chapter, clones the author\'s voice for pickups, and dubs a trailer while keeping the same voice.',
@@ -1192,7 +1225,7 @@
        price:'Freemium',priceNote:'Free tier · Pro from $20/mo',
        pros:['Codebase-wide awareness makes edits land first try','Multi-file agent edits save hours weekly','Familiar VS Code interface and extensions'],
        cons:['Frontier-model usage can exceed plan limits','Requires switching editors (worth it, but still)'],
-       tags:['editor','agent','refactoring','vs code','multi-file'],url:'https://cursor.com',affiliate:'',featured:true,trend:true,
+       tags:['editor','agent','refactoring','vs code','multi-file'],url:'https://cursor.com',affiliate:'',editorsPick:true,trend:true,
        rival:'github-copilot',
        pickWhen:'Pick Cursor over GitHub Copilot when you want an agent that understands and edits the whole project: codebase-aware chat, multi-file edits from one instruction, and terminal commands with self-correction, inside a familiar VS Code interface.',
        useCase:'A developer asks for a feature that touches the API, UI and tests, then reviews Cursor\'s multi-file change instead of writing each edit by hand.',
@@ -2417,18 +2450,53 @@
        tool's real affiliate URL; while empty, Visit buttons use the tool's
        plain homepage. Never guess or fabricate an affiliate URL. */
     function visitUrl(t){ return t.affiliate || t.url; }
-    function visitRel(t){ return t.affiliate ? 'noopener sponsored' : 'noopener'; }
+    /* Effective listing tier, expiry-aware. Featured without a future
+       featuredUntil is NOT featured (fail-safe: never show a paid slot
+       that has expired or was set up incompletely). */
+    function listingTier(t){
+      if (t.tier === 'featured'){
+        var today = new Date().toISOString().slice(0,10);
+        if (t.featuredUntil && t.featuredUntil >= today) return 'featured';
+        return t.fallbackTier === 'enhanced' ? 'enhanced' : 'free';
+      }
+      return t.tier === 'enhanced' ? 'enhanced' : 'free';
+    }
+    function isPaidTier(t){ return listingTier(t) !== 'free'; }
+    function visitRel(t){
+      if (isPaidTier(t) || t.affiliate) return 'noopener sponsored nofollow';
+      return 'noopener';
+    }
+    function tierFlag(t){
+      var lt = listingTier(t);
+      if (lt === 'featured') return '<span class="featured-flag" title="Paid placement">Featured · Paid</span>';
+      if (lt === 'enhanced') return '<span class="verified-flag" title="Listing claimed by the maker (Enhanced tier)">✓ Verified</span>';
+      return '';
+    }
+    function trackClickAttrs(t, placement){
+      return ' data-track-tool="' + esc(t.id) + '" data-track-tier="' + listingTier(t) + '" data-track-placement="' + esc(placement || 'visit') + '"';
+    }
     function toolCard(t, opts){
       opts = opts || {};
-      return '<a class="tool-card" href="/tool/' + t.id + '">'
+      var lt = listingTier(t);
+      var deal = (lt !== 'free' && t.enhanced && t.enhanced.deal && t.enhanced.deal.headline)
+        ? '<div class="badge-row"><span class="badge paid">Deal</span><span class="price-note">' + esc(t.enhanced.deal.headline) + '</span></div>' : '';
+      return '<a class="tool-card' + (lt === 'featured' ? ' is-featured' : '') + '" href="/tool/' + t.id + '">'
         + '<div class="tool-top">'
         +   logoMark(t)
         +   '<div><h3>' + esc(t.name) + '</h3><div class="cat-name">' + esc(catName(t.cat)) + '</div></div>'
-        +   (opts.featured ? '<span class="featured-flag">Featured</span>' : '')
+        +   tierFlag(t)
         + '</div>'
         + '<p class="tag">' + esc(t.tag) + '</p>'
         + '<div class="badge-row">' + priceBadge(t) + '<span class="price-note">' + esc(t.priceNote) + '</span></div>'
+        + deal
         + '</a>';
+    }
+    function sponsoredSlot(tools, label){
+      if (!tools.length) return '';
+      return '<section class="sponsored-slot" aria-label="Sponsored placement">'
+        + '<span class="featured-label">★ ' + esc(label) + ' · Paid placement</span>'
+        + '<p style="font-size:13.5px;color:var(--muted);margin:6px 0 14px">Sponsored — these tools paid for this labelled slot. It does not affect rankings, roundups or reviews. <a href="/how-we-rank">How we rank</a></p>'
+        + '<div class="tool-grid">' + tools.map(function(t){return toolCard(t);}).join('') + '</div></section>';
     }
     function catCard(c){
       var n = toolsInCat(c.slug).length;
@@ -2456,7 +2524,8 @@
         itemListSchema(CATEGORIES.map(function(c){return {name:c.name, path:'/category/' + c.slug};})),
         faqSchema(HOME_FAQS)
       ]);
-      var featured = TOOLS.filter(function(t){return t.featured;});
+      var featured = TOOLS.filter(function(t){return listingTier(t) === 'featured';});
+      var editorsPicks = TOOLS.filter(function(t){return t.editorsPick;});
       var trending = TOOLS.filter(function(t){return t.trend;});
       var html = ''
       + '<div class="wrap">'
@@ -2475,11 +2544,13 @@
       +   '<section class="block"><div class="sec-head"><h2>Browse by job</h2><span class="note">Start with the task, not the tool name.</span></div>'
       +   '<div class="cat-grid">' + CATEGORIES.map(catCard).join('') + '</div></section>'
 
-      +   '<section class="block"><div class="featured-strip">'
-      +     '<span class="featured-label">★ Featured tools</span>'
+      +   (featured.length ? '<section class="block"><div class="featured-strip">'
+      +     '<span class="featured-label">★ Featured tools · Paid placements</span>'
       +     '<p style="font-size:14px;color:var(--muted);margin:6px 0 18px">Paid placements, clearly labelled — that\u2019s the deal. Featured tools pay for this slot; they never buy a ranking, a review or a roundup spot. <a href="/how-we-rank">How we rank</a></p>'
-      +     '<div class="tool-grid">' + featured.map(function(t){return toolCard(t,{featured:true});}).join('') + '</div>'
-      +   '</div></section>'
+      +     '<div class="tool-grid">' + featured.map(function(t){return toolCard(t);}).join('') + '</div>'
+      +   '</div></section>' : '')
+      +   '<section class="block"><div class="sec-head"><h2>Editor\u2019s picks</h2><span class="note">Chosen by our editors on merit — nobody paid for these spots.</span></div>'
+      +   '<div class="tool-grid">' + editorsPicks.map(function(t){return toolCard(t);}).join('') + '</div></section>'
 
       +   '<section class="block"><div class="sec-head"><h2>Trending now</h2><span class="note">The tools making the most noise right now.</span><a class="more" href="/directory">Full directory →</a></div>'
       +   '<div class="tool-grid">' + trending.map(function(t){return toolCard(t);}).join('') + '</div></section>'
@@ -2506,7 +2577,7 @@
       +   '<p class="fine">Check back here for the launch list. Meanwhile, browse the <a href="/directory">directory</a> or read the <a href="/blog">latest guides</a>.</p></div>'
 
       +   '<div class="band light"><h2>Built something worth listing?</h2>'
-      +   '<p>Get in front of people searching for exactly what your tool does. Free listings are always free — paid tiers only buy speed and a labelled featured slot, never a ranking.</p>'
+      +   '<p>Get in front of people searching for exactly what your tool does. Free listings are always free — paid tiers only buy a richer listing and a labelled featured slot, never a ranking.</p>'
       +   '<form onsubmit="return false"><a href="/submit" style="display:inline-block;background:var(--accent);color:#fff;font-weight:700;padding:12px 24px;border-radius:10px">Submit your tool →</a></form></div>'
       + '</div>';
       app.innerHTML = html;
@@ -2517,6 +2588,22 @@
         route();
       });
       bindNewsletter();
+    }
+    /* Outbound click tracking for monthly Featured reports: GA4 event
+       tool_outbound_click with tool_id / listing_tier / placement.
+       Delegated once; prerender-safe (document exists in build stub? guard). */
+    if (typeof document !== 'undefined' && document.addEventListener){
+      document.addEventListener('click', function(e){
+        var a = e.target && e.target.closest ? e.target.closest('[data-track-tool]') : null;
+        if (!a) return;
+        if (typeof window !== 'undefined' && typeof window.gtag === 'function'){
+          window.gtag('event', 'tool_outbound_click', {
+            tool_id: a.getAttribute('data-track-tool'),
+            listing_tier: a.getAttribute('data-track-tier'),
+            placement: a.getAttribute('data-track-placement')
+          });
+        }
+      });
     }
     function bindNewsletter(){
       var f = document.getElementById('newsForm');
@@ -2548,6 +2635,7 @@
       +   '<div class="chip-row" id="catChips"><span class="lbl">Category</span></div>'
       +   '<div class="chip-row" id="priceChips"><span class="lbl">Pricing</span></div>'
       + '</div>'
+      + '<div id="dirSponsored"></div>'
       + '<p class="result-count" id="dirCount"></p>'
       + '<div class="tool-grid" id="dirGrid"></div>'
       + '<div class="empty hidden" id="dirEmpty"><b>No tools match that</b>Try a broader word — \u201Cwriting\u201D, \u201Cvideo\u201D, \u201Cmusic\u201D — or clear the pricing filter.<br /><br /><a href="/directory">Reset the directory</a></div>'
@@ -2597,6 +2685,11 @@
         return true;
       }
       function render(){
+        var sponsored = TOOLS.filter(function(t){
+          return listingTier(t) === 'featured' && matches(t);
+        });
+        document.getElementById('dirSponsored').innerHTML =
+          (state.q || state.cat !== 'all') ? sponsoredSlot(sponsored, 'Sponsored') : '';
         var list = TOOLS.filter(matches);
         if (state.sort === 'az') list.sort(function(a,b){return a.name.localeCompare(b.name);});
         if (state.sort === 'cat') list.sort(function(a,b){return catName(a.cat).localeCompare(catName(b.cat)) || a.name.localeCompare(b.name);});
@@ -2644,6 +2737,7 @@
       + '<p class="sub">' + esc(c.guide) + '</p>'
       + '<p class="sub" style="margin-top:10px"><b>What to avoid:</b> ' + esc(c.avoid) + ' Compare the ' + list.length + ' curated ' + esc(c.name.toLowerCase()) + ' picks below, filter the <a href="/directory">full directory</a> by pricing, or start from <a href="/free-ai-tools">free AI tools</a> if budget decides it.</p></div>'
       + '<img class="page-hero-img" src="/assets/social/category-' + c.slug + '.svg" alt="' + esc(c.question) + '" width="1200" height="630" loading="eager" decoding="async" />'
+      + sponsoredSlot(list.filter(function(t){return listingTier(t) === 'featured';}), 'Featured in ' + c.name)
       + '<div class="tool-grid" style="margin-top:18px">' + list.map(function(t){return toolCard(t);}).join('') + '</div>'
       + (catPosts.length ? '<section class="block"><div class="sec-head"><h2>Guides &amp; comparisons</h2><span class="note">From the blog, featuring tools in this category.</span><a class="more" href="/blog">All articles \u2192</a></div><div class="teaser-grid">' + catPosts.map(postTeaser).join('') + '</div></section>' : '')
       + faqBlock(catFaqs)
@@ -2664,6 +2758,46 @@
         {q:'What are the pros and cons of ' + t.name + '?', a:'Pros: ' + t.pros.join('; ') + '. Cons: ' + t.cons.join('; ') + '.'}
       ];
     }
+    function videoEmbed(url, name){
+      if (!url) return '';
+      var yt = url.match(/(?:youtube\.com\/(?:watch\?v=|embed\/)|youtu\.be\/)([A-Za-z0-9_-]{6,})/);
+      if (yt) return '<div class="video-embed"><iframe src="https://www.youtube-nocookie.com/embed/' + yt[1] + '" title="' + esc(name) + ' demo video" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>';
+      var vm = url.match(/vimeo\.com\/(\d+)/);
+      if (vm) return '<div class="video-embed"><iframe src="https://player.vimeo.com/video/' + vm[1] + '" title="' + esc(name) + ' demo video" loading="lazy" allowfullscreen></iframe></div>';
+      if (/\.mp4($|\?)/.test(url)) return '<div class="video-embed"><video controls preload="none" src="' + esc(url) + '" aria-label="' + esc(name) + ' demo video"></video></div>';
+      return '';
+    }
+    /* Enhanced/Featured page assets. Renders nothing for Free tier, and
+       nothing for fields the maker has not supplied — never placeholder
+       screenshots, deals or claims. */
+    function enhancedSections(t){
+      if (listingTier(t) === 'free') return '';
+      var e = t.enhanced || {};
+      var out = '';
+      if (e.deal && e.deal.headline){
+        out += '<div class="deal-box"><b>' + esc(e.deal.headline) + '</b>'
+          + (e.deal.code ? ' <span class="deal-code">' + esc(e.deal.code) + '</span>' : '')
+          + (e.deal.terms ? '<div style="font-size:13px;color:var(--muted);margin-top:4px">' + esc(e.deal.terms) + '</div>' : '')
+          + (e.deal.url ? '<div style="margin-top:8px"><a href="' + esc(e.deal.url) + '" target="_blank" rel="noopener sponsored nofollow"' + trackClickAttrs(t,'deal') + '>Claim this deal ↗</a></div>' : '')
+          + '</div>';
+      }
+      if (e.ctaLabel && e.ctaUrl){
+        out += '<p style="margin:14px 0"><a class="visit-btn" href="' + esc(e.ctaUrl) + '" target="_blank" rel="noopener sponsored nofollow"' + trackClickAttrs(t,'custom-cta') + '>' + esc(e.ctaLabel) + ' ↗</a></p>';
+      }
+      if (e.screenshots && e.screenshots.length){
+        out += '<h2 style="margin-top:28px">Screenshots</h2><div class="gallery">'
+          + e.screenshots.filter(function(s){return s && s.src;}).map(function(s){
+              return '<figure><img src="' + esc(s.src) + '" alt="' + esc(s.alt || (t.name + ' screenshot')) + '" loading="lazy" decoding="async" />'
+                + (s.alt ? '<figcaption>' + esc(s.alt) + '</figcaption>' : '') + '</figure>';
+            }).join('') + '</div>';
+      }
+      var vid = videoEmbed(e.videoUrl, t.name);
+      if (vid) out += '<h2 style="margin-top:28px">Demo video</h2>' + vid;
+      if (e.whoFor) out += '<h2 style="margin-top:28px">Who it\u2019s for</h2><p class="body">' + esc(e.whoFor) + '</p>';
+      if (e.useCases && e.useCases.length) out += '<h2 style="margin-top:28px">Use cases</h2><ul>' + e.useCases.map(function(u){return '<li>' + esc(u) + '</li>';}).join('') + '</ul>';
+      if (e.integrations && e.integrations.length) out += '<h2 style="margin-top:28px">Integrations</h2><div class="tagchips">' + e.integrations.map(function(u){return '<span>' + esc(u) + '</span>';}).join('') + '</div>';
+      return out;
+    }
     function viewTool(id){
       var t = toolById(id);
       if (!t){ viewDirectory({}); return; }
@@ -2680,10 +2814,12 @@
          accurate priceNote as the offer description — never invent
          a number the visible page does not state. */
       var offer = {'@type':'Offer','description':t.price + ' — ' + t.priceNote};
+      var lt = listingTier(t);
+      var tierProp = lt === 'free' ? null : {'@type':'PropertyValue','name':'listingTier','value':(lt === 'featured' ? 'Featured (paid placement)' : 'Enhanced (paid placement)')};
       if (t.price === 'Free'){ offer.price = '0'; offer.priceCurrency = 'USD'; }
       setSchema([
         {'@type':'SoftwareApplication','@id':absUrl('/tool/' + t.id),'name':t.name,'applicationCategory':catName(t.cat),'operatingSystem':'Web','url':t.url,'mainEntityOfPage':absUrl('/tool/' + t.id),'description':t.tag + '. Best for: ' + t.best + '. ' + t.desc,
-         'offers':offer},
+         'offers':offer,'additionalProperty':tierProp ? [tierProp] : undefined},
         crumbSchema([{name:'Home',path:'/'},{name:'Directory',path:'/directory'},{name:catName(t.cat),path:'/category/' + t.cat},{name:t.name,path:'/tool/' + t.id}]),
         faqSchema(faqs)
       ]);
@@ -2700,9 +2836,11 @@
       + '<p class="crumb"><a href="/">Home</a> · <a href="/directory">Directory</a> · <a href="/category/' + t.cat + '">' + esc(catName(t.cat)) + '</a> · ' + esc(t.name) + '</p>'
       + '<div class="detail-head">'
       +   logoMark(t)
-      +   '<div><h1>What is ' + esc(t.name) + ' best for?</h1><p class="tag">' + esc(t.tag) + '</p></div>'
-      +   '<a class="visit-btn" href="' + visitUrl(t) + '" target="_blank" rel="' + visitRel(t) + '">Visit ' + esc(t.name) + ' ↗</a>'
+      +   '<div><h1>What is ' + esc(t.name) + ' best for?</h1><p class="tag">' + esc(t.tag) + '</p>' + tierFlag(t) + '</div>'
+      +   '<a class="visit-btn" href="' + visitUrl(t) + '" target="_blank" rel="' + visitRel(t) + '"' + trackClickAttrs(t,'visit') + '>Visit ' + esc(t.name) + ' ↗</a>'
       + '</div>'
+      + (lt === 'free' ? '' : '<p class="paid-disclosure">' + (lt === 'featured' ? 'Featured listing' : 'Enhanced listing') + ' — this maker paid for ' + (lt === 'featured' ? 'labelled Featured placement and an enhanced page' : 'a verified, enhanced page') + '. Payment never buys a ranking, a roundup spot or a kinder review. <a href="/how-we-rank">How we rank</a></p>')
+      + enhancedSections(t)
       + answerBox('<b>' + esc(t.name) + '</b> is best for ' + esc(t.best.charAt(0).toLowerCase() + t.best.slice(1)) + '. Pricing: ' + esc(t.priceNote) + '.' + (rival ? ' Its closest alternative in this directory is <a href="/tool/' + rival.id + '">' + esc(rival.name) + '</a>; compare both in <a href="/category/' + t.cat + '">' + esc(catName(t.cat)) + '</a> before you commit.' : ''))
       + '<div class="detail-grid">'
       +   '<div><h2>What it does</h2><p class="body">' + esc(t.desc) + '</p>'
@@ -2721,7 +2859,7 @@
       +     '<div><dt>Pricing model</dt><dd>' + priceBadge(t) + '</dd></div>'
       +     '<div><dt>Price detail</dt><dd>' + esc(t.priceNote) + '</dd></div>'
       +     (t.lastReviewed ? '<div><dt>Pricing checked</dt><dd>' + esc(fmtDate(t.lastReviewed)) + '</dd></div>' : '')
-      +     '<div><dt>Website</dt><dd><a href="' + visitUrl(t) + '" target="_blank" rel="' + visitRel(t) + '">' + esc(t.url.replace('https://','').replace('www.','')) + ' ↗</a></dd></div>'
+      +     '<div><dt>Website</dt><dd><a href="' + visitUrl(t) + '" target="_blank" rel="' + visitRel(t) + '"' + trackClickAttrs(t,'website') + '>' + esc(t.url.replace('https://','').replace('www.','')) + ' ↗</a></dd></div>'
       +   '</dl>'
       +   '<p style="font-size:13px;color:var(--muted);margin-top:16px">Prices change — always check the tool\u2019s own site before you buy.</p>'
       +   '</aside>'
@@ -2802,7 +2940,12 @@
     function attributionFields(){
       var a = {};
       try { a = JSON.parse(sessionStorage.getItem('rt_attribution') || '{}'); } catch (e) {}
-      var q = new URLSearchParams(location.search);
+      /* Guard: prerender build sandbox has no URLSearchParams — an
+         unguarded call here broke every deploy after referrer tracking
+         landed (Dec 20, 2026). Browsers always have it. */
+      var q = (typeof URLSearchParams !== 'undefined')
+        ? new URLSearchParams(location.search)
+        : { get: function(){ return null; } };
       return {
         referrer: a.referrer || document.referrer || '(direct / none)',
         landing_page: a.landing_page || location.href,
@@ -2827,11 +2970,11 @@
     }
 
     /* ---------- SUBMIT ---------- */
-    var selectedTier = 'Fast-Track Review — $49';
+    var selectedTier = 'Enhanced — $49';
     function viewSubmit(){
       setMeta(
-        'Submit Your AI Tool — Free Listing, $49 Fast-Track, $347 Featured | RighTool.ai',
-        'Get your AI tool listed in front of people searching for the job it does. Free listing, $49 Fast-Track review in 48 hours, or a $347 Featured Launch. Payment never buys a ranking.',
+        'Submit Your AI Tool — Free Listing, $49 Enhanced, $347 Featured | RighTool.ai',
+        'Get your AI tool listed in front of people searching for the job it does. Free listing, $49 Enhanced verified listing, or $347 Featured placement for 30 days. Payment never buys a ranking.',
         '/submit'
       );
       setSchema([
@@ -2840,11 +2983,11 @@
       ]);
       app.innerHTML = '<div class="wrap">'
       + '<div class="page-head"><h1>Submit your tool</h1>'
-      + '<p class="sub">Get listed in front of people searching for the job your tool does. One rule, in writing: payment buys speed and a labelled featured slot — it never buys a ranking, a roundup spot or a kinder review. <a href="/how-we-rank">How we rank</a></p></div>'
+      + '<p class="sub">Get listed in front of people searching for the job your tool does. One rule, in writing: payment buys a richer listing and a labelled featured slot — it never buys a ranking, a roundup spot or a kinder review. <a href="/how-we-rank">How we rank</a></p></div>'
       + '<div class="tiers">'
-      +   '<div class="tier"><div class="t-name">Free Listing</div><div class="t-price">$0</div><p class="t-sub">For patient launches</p><ul><li>Full directory listing with pros, cons &amp; pricing</li><li>Reviewed in the standard queue (typically 3–4 weeks)</li><li>Eligible for roundups on merit</li><li>Free forever — no renewal</li></ul><button type="button" data-tier="Free Listing — $0">Choose Free</button></div>'
-      +   '<div class="tier hot"><span class="flag">Most popular</span><div class="t-name">Fast-Track Review</div><div class="t-price">$49<small> one-time</small></div><p class="t-sub">Skip the queue</p><ul><li>Everything in Free Listing</li><li>Reviewed and live within 48 hours</li><li>Category placement checked by a human editor</li><li>One revision round included</li></ul><button type="button" data-tier="Fast-Track Review — $49">Choose Fast-Track</button></div>'
-      +   '<div class="tier"><div class="t-name">Featured Launch</div><div class="t-price">$347<small> one-time</small></div><p class="t-sub">Launch with a spotlight</p><ul><li>Everything in Fast-Track Review</li><li>30 days in the labelled Featured slot on the homepage</li><li>Mention in the weekly newsletter</li><li>Clearly labelled as a paid placement, always</li></ul><button type="button" data-tier="Featured Launch — $347">Choose Featured Launch</button></div>'
+      +   '<div class="tier"><div class="t-name">Free Listing</div><div class="t-price">$0</div><p class="t-sub">For patient launches</p><ul><li>Full directory listing with pros, cons &amp; pricing</li><li>Category listing and standard tool page</li><li>Reviewed in the standard queue (typically 3–4 weeks)</li><li>Eligible for roundups on merit</li><li>Free forever — no renewal</li></ul><button type="button" data-tier="Free Listing — $0">Choose Free</button></div>'
+      +   '<div class="tier hot"><span class="flag">Most popular</span><div class="t-name">Enhanced</div><div class="t-price">$49<small> one-time</small></div><p class="t-sub">A verified, richer listing</p><ul><li>Everything in Free Listing</li><li>Verified badge — listing claimed by the maker</li><li>Screenshot gallery and demo video on your page</li><li>Custom call-to-action button</li><li>Deal or coupon box for RighTool visitors</li><li>Expanded use cases, integrations and who-it-is-for sections</li><li>Priority listing updates when pricing or features change</li><li>Reviewed and live within 48 hours</li></ul><button type="button" data-tier="Enhanced — $49">Choose Enhanced</button></div>'
+      +   '<div class="tier"><div class="t-name">Featured</div><div class="t-price">$347<small> one-time · 30 days</small></div><p class="t-sub">Launch with a spotlight</p><ul><li>Everything in Enhanced</li><li>30 days in the labelled Featured slot on the homepage</li><li>Labelled Featured slot at the top of your category page</li><li>Labelled sponsored slot in directory search for your category</li><li>One newsletter mention and one social post</li><li>Monthly click report: page views and outbound clicks</li><li>Clearly labelled as a paid placement, always</li></ul><button type="button" data-tier="Featured — $347">Choose Featured</button></div>'
       + '</div>'
       + '<div class="submit-form"><h2>Listing details</h2><p style="color:var(--muted);font-size:14.5px;margin-top:6px">Tell us about the tool and your submission is emailed straight to the editors.</p>'
       + '<form id="submitForm" toolname="submit_tool" tooldescription="Submit an AI tool to the RighTool.ai directory for editorial review and listing. Provide the tool name, website, category, pricing model, a one-line description of the job it does, optional notes for the editors, and a contact email."><div class="f-grid">'
@@ -2933,7 +3076,7 @@
     function viewRank(){
       setMeta(
         'How We Rank AI Tools — Our Methodology | RighTool.ai',
-        'Tools earn their place on RighTool. Money can buy speed and a labelled Featured slot — never a ranking, a roundup spot or a softer review. Here is exactly how we judge.',
+        'Tools earn their place on RighTool. Money can buy a richer listing and a labelled Featured slot — never a ranking, a roundup spot or a softer review. Here is exactly how we judge.',
         '/how-we-rank'
       );
       setSchema([
@@ -2942,7 +3085,7 @@
       ]);
       app.innerHTML = '<div class="wrap"><div class="prose">'
       + '<div class="page-head" style="padding-bottom:0"><h1>How we rank</h1>'
-      + '<p class="sub">Short version: tools earn their place here. Money can buy speed and a labelled spotlight — never a ranking.</p></div>'
+      + '<p class="sub">Short version: tools earn their place here. Money can buy a richer listing and a labelled spotlight — never a ranking.</p></div>'
       + '<h2>Picked on merit</h2>'
       + '<p>Every tool in this directory was chosen by a human editor because it is genuinely good at the job it claims to do. We test tools ourselves where we can, read what real users say, and check that the product is actively maintained. If a tool stops being good, it comes off the list — several well-known names didn\u2019t make the launch cut.</p>'
       + '<h2>What we judge</h2>'
@@ -2953,7 +3096,7 @@
       + '<h2>Sponsors never buy rankings</h2>'
       + '<p>Roundups and category order are editorial, full stop. No payment — at any tier, in any amount — moves a tool up a ranking, into a roundup, or softens a con in its review. If a tool is excellent, it ranks well whether or not it has ever paid us a cent; most of our top picks haven\u2019t.</p>'
       + '<h2>Paid placements are labelled</h2>'
-      + '<p>We do sell two things, openly: faster review (Fast-Track) and a Featured slot. Featured placements always carry a visible \u201CFeatured\u201D label and sit in clearly marked sections, so you can weigh them accordingly. That transparency is the whole brand — a directory you can\u2019t trust is just an ad board.</p>'
+      + '<p>We do sell two things, openly: an Enhanced listing (verified badge, screenshots, demo video, custom call-to-action and a deal box) and a Featured slot. Featured placements always carry a visible \u201CFeatured\u201D label and sit in clearly marked sections, so you can weigh them accordingly. That transparency is the whole brand — a directory you can\u2019t trust is just an ad board.</p>'
       + '<div class="callout"><b>Found an error?</b><p>Prices and features change constantly. If a listing here is wrong or out of date, that\u2019s on us — and the footer of every page carries the same reminder we work by: prices change, always check the tool\u2019s own site.</p></div>'
       + '<h2>Affiliate links</h2>'
       + '<p>Some outbound links may earn us a commission at no cost to you. Commissions never influence which tools we list or how we rank them — in several cases our top-ranked pick in a category pays us nothing at all.</p>'
@@ -3045,9 +3188,9 @@
     }
     function tierCards(){
       return '<div class="tiers">'
-      + '<div class="tier"><div class="t-name">Free Listing</div><div class="t-price">$0</div><p class="t-sub">For patient launches</p><ul><li>Full directory listing with pros, cons &amp; pricing</li><li>Reviewed in the standard queue (typically 3\u20134 weeks)</li><li>Eligible for roundups on merit</li><li>Free forever \u2014 no renewal</li></ul><a class="tier-cta" href="/submit">Choose Free</a></div>'
-      + '<div class="tier hot"><span class="flag">Most popular</span><div class="t-name">Fast-Track Review</div><div class="t-price">$49<small> one-time</small></div><p class="t-sub">Skip the queue</p><ul><li>Everything in Free Listing</li><li>Reviewed and live within 48 hours</li><li>Category placement checked by a human editor</li><li>One revision round included</li></ul><a class="tier-cta" href="/submit">Choose Fast-Track</a></div>'
-      + '<div class="tier"><div class="t-name">Featured Launch</div><div class="t-price">$347<small> one-time</small></div><p class="t-sub">Launch with a spotlight</p><ul><li>Everything in Fast-Track Review</li><li>30 days in the labelled Featured slot on the homepage</li><li>Mention in the weekly newsletter</li><li>Clearly labelled as a paid placement, always</li></ul><a class="tier-cta" href="/submit">Choose Featured Launch</a></div>'
+      + '<div class="tier"><div class="t-name">Free Listing</div><div class="t-price">$0</div><p class="t-sub">For patient launches</p><ul><li>Full directory listing with pros, cons &amp; pricing</li><li>Category listing and standard tool page</li><li>Reviewed in the standard queue (typically 3–4 weeks)</li><li>Eligible for roundups on merit</li><li>Free forever — no renewal</li></ul><a class="tier-cta" href="/submit">Choose Free</a></div>'
+      + '<div class="tier hot"><span class="flag">Most popular</span><div class="t-name">Enhanced</div><div class="t-price">$49<small> one-time</small></div><p class="t-sub">A verified, richer listing</p><ul><li>Everything in Free Listing</li><li>Verified badge — listing claimed by the maker</li><li>Screenshot gallery and demo video on your page</li><li>Custom call-to-action button</li><li>Deal or coupon box for RighTool visitors</li><li>Expanded use cases, integrations and who-it-is-for sections</li><li>Priority listing updates when pricing or features change</li><li>Reviewed and live within 48 hours</li></ul><a class="tier-cta" href="/submit">Choose Enhanced</a></div>'
+      + '<div class="tier"><div class="t-name">Featured</div><div class="t-price">$347<small> one-time · 30 days</small></div><p class="t-sub">Launch with a spotlight</p><ul><li>Everything in Enhanced</li><li>30 days in the labelled Featured slot on the homepage</li><li>Labelled Featured slot at the top of your category page</li><li>Labelled sponsored slot in directory search for your category</li><li>One newsletter mention and one social post</li><li>Monthly click report: page views and outbound clicks</li><li>Clearly labelled as a paid placement, always</li></ul><a class="tier-cta" href="/submit">Choose Featured</a></div>'
       + '</div>';
     }
 
@@ -3056,7 +3199,7 @@
       var faqs = [
         {q:'Is RighTool independent?', a:'Yes. RighTool is an independent directory. Tools cannot pay for rankings, roundup spots or kinder reviews \u2014 paid placements exist only in clearly labelled Featured slots, and they never affect a ranking.'},
         {q:'How does a tool get listed on RighTool?', a:'A human editor picks it, or its maker submits it through the submission page. Either way it is reviewed against the same bar: does it do the job, is the pricing honest, and would we hand it to a friend?'},
-        {q:'How does RighTool make money?', a:'Through listing tiers for tool makers (a free listing, a $49 Fast-Track review and a $347 Featured Launch) and labelled sponsorship placements. Some outbound links may also earn a commission at no cost to you. None of it buys position \u2014 see the advertising page for exactly what is and is not for sale.'}
+        {q:'How does RighTool make money?', a:'Through listing tiers for tool makers (a free listing, a $49 Enhanced listing and a $347 Featured placement) and labelled sponsorship placements. Some outbound links may also earn a commission at no cost to you. None of it buys position \u2014 see the advertising page for exactly what is and is not for sale.'}
       ];
       pageShell({
         path:'/about', schemaType:'AboutPage',
@@ -3072,7 +3215,7 @@
           + '<h2>Who it\u2019s for</h2>'
           + '<p>People choosing AI tools for real work: small business owners, creators, marketers, developers and teams who would rather read one honest page than open forty tabs. The <a href="/blog">blog</a> and <a href="/roundups">best-of roundups</a> are written the same way \u2014 short answer first, evidence after.</p>'
           + '<h2>How it makes money</h2>'
-          + '<p>Tool makers can pay for a faster review or a clearly labelled Featured slot, and some outbound links may earn us a commission. That is the whole model, and it has one hard rule: money never buys a ranking, a roundup spot or a softer review. The <a href="/advertise">advertising page</a> spells out exactly what is and is not for sale.</p>'
+          + '<p>Tool makers can pay for an Enhanced listing or a clearly labelled Featured slot, and some outbound links may earn us a commission. That is the whole model, and it has one hard rule: money never buys a ranking, a roundup spot or a softer review. The <a href="/advertise">advertising page</a> spells out exactly what is and is not for sale.</p>'
           + '</div>'
           + faqBlock(faqs),
         extraSchema:[faqSchema(faqs)]
@@ -3209,9 +3352,9 @@
     /* ---------- ADVERTISE ---------- */
     function viewAdvertise(){
       var faqs = [
-        {q:'Can I pay to rank higher on RighTool?', a:'No \u2014 never, at any price. Rankings, roundups and category order are editorial. Payment buys review speed and a clearly labelled Featured placement only.'},
+        {q:'Can I pay to rank higher on RighTool?', a:'No \u2014 never, at any price. Rankings, roundups and category order are editorial. Payment buys an Enhanced listing and a clearly labelled Featured placement only.'},
         {q:'How are sponsored placements labelled?', a:'Always, and visibly. Featured tools carry a \u201CFeatured\u201D label wherever they appear, and sponsored sections are marked as paid placements, so readers can weigh them accordingly.'},
-        {q:'How do I book a Featured Launch?', a:'Through the submit page: choose the Featured Launch tier when you submit your tool. It is a $347 one-time payment covering 30 days in the labelled Featured slot on the homepage plus a mention in the weekly newsletter.'}
+        {q:'How do I book Featured?', a:'Through the submit page: choose the Featured tier when you submit your tool, or contact us to upgrade an existing listing. It is a $347 one-time payment covering 30 days in the labelled Featured slots on the homepage and your category page, a labelled sponsored slot in directory search, one newsletter mention, one social post and a monthly click report.'}
       ];
       pageShell({
         path:'/advertise',
@@ -3221,8 +3364,8 @@
         sub:'RighTool readers arrive with a job to get done and a shortlist to build \u2014 the highest-intent moment in a tool\u2019s funnel. Here is what you can buy, and what you never can.',
         body: '<div class="prose">'
           + '<h2>What\u2019s available</h2>'
-          + '<ul><li><b>Featured Launch \u2014 $347 one-time.</b> 30 days in the labelled Featured slot on the homepage, plus a mention in the weekly newsletter. Your tool is reviewed against the same bar as every listing first.</li>'
-          + '<li><b>Fast-Track Review \u2014 $49 one-time.</b> Not advertising \u2014 speed. Your submission is reviewed and live within 48 hours instead of the standard queue.</li>'
+          + '<ul><li><b>Featured \u2014 $347 one-time, 30 days.</b> Everything in Enhanced, plus the labelled Featured slot on the homepage, the top of your category page, a labelled sponsored slot in directory search, one newsletter mention, one social post and a monthly click report. Your tool is reviewed against the same bar as every listing first.</li>'
+          + '<li><b>Enhanced \u2014 $49 one-time.</b> A verified badge, screenshot gallery, demo video, custom call-to-action, deal box and expanded use-case, integration and who-it\u2019s-for sections — plus review within 48 hours and priority listing updates.</li>'
           + '<li><b>Free Listing \u2014 $0.</b> Eligible for roundups and category placement on merit, forever, at no cost.</li></ul>'
           + '<h2>What is never for sale</h2>'
           + '<p>Rankings. Roundup spots. Category order. Review scores, pros and cons. No payment, at any tier, in any amount, moves a tool up a ranking or softens a con in its review. Sponsored placements are always labelled, because a directory readers can\u2019t trust is just an ad board \u2014 and worthless to advertisers too.</p>'
@@ -3238,17 +3381,17 @@
     /* ---------- LISTING & LAUNCH PRICING ---------- */
     function viewListingPricing(){
       var faqs = [
-        {q:'Does paying improve my tool\u2019s ranking?', a:'No. Payment buys review speed (Fast-Track) and a labelled Featured placement (Featured Launch). Rankings, roundups and category order are editorial and cannot be bought at any price.'},
+        {q:'Does paying improve my tool\u2019s ranking?', a:'No. Payment buys a richer Enhanced listing and a labelled Featured placement. Rankings, roundups and category order are editorial and cannot be bought at any price.'},
         {q:'Does the free listing expire?', a:'No. The Free Listing is free forever, with no renewal. Your tool stays in the directory as long as it keeps meeting the bar every listing is reviewed against.'},
-        {q:'How fast is the Fast-Track Review?', a:'Reviewed and live within 48 hours of submission, compared with typically 3\u20134 weeks in the standard free queue. One revision round is included.'},
-        {q:'What does the Featured Launch include?', a:'Everything in Fast-Track, plus 30 days in the labelled Featured slot on the homepage and a mention in the weekly newsletter. The placement is always clearly labelled as paid.'}
+        {q:'What does Enhanced include?', a:'A verified badge, screenshot gallery and demo video on your page, a custom call-to-action button, a deal or coupon box, expanded use cases, integrations and who-it\u2019s-for sections, priority listing updates, and review within 48 hours instead of the standard 3\u20134 week free queue.'},
+        {q:'What does Featured include?', a:'Everything in Enhanced, plus 30 days in the labelled Featured slot on the homepage, the labelled Featured slot at the top of your category page, a labelled sponsored slot in directory search for your category, one newsletter mention, one social post and a monthly click report. The placement is always clearly labelled as paid, and it ends automatically after 30 days.'}
       ];
       pageShell({
         path:'/listing-pricing',
         title:'Listing & launch pricing',
-        metaTitle:'Listing & Launch Pricing \u2014 Free, $49 Fast-Track, $347 Featured | RighTool.ai',
-        metaDesc:'The three ways to get an AI tool listed on RighTool: a free listing, a $49 Fast-Track review live within 48 hours, or a $347 Featured Launch. Payment buys speed and a labelled slot \u2014 never a ranking.',
-        sub:'Three ways to get listed, one rule in writing: payment buys speed and a labelled featured slot \u2014 it never buys a ranking, a roundup spot or a kinder review.',
+        metaTitle:'Listing & Launch Pricing \u2014 Free, $49 Enhanced, $347 Featured | RighTool.ai',
+        metaDesc:'The three ways to get an AI tool listed on RighTool: a free listing, a $49 Enhanced verified listing, or $347 Featured placement for 30 days. Payment buys a richer listing and a labelled slot \u2014 never a ranking.',
+        sub:'Three ways to get listed, one rule in writing: payment buys a richer listing and a labelled featured slot \u2014 it never buys a ranking, a roundup spot or a kinder review.',
         body: tierCards()
           + '<div class="prose">'
           + '<h2>What every tier includes</h2>'
@@ -3360,7 +3503,7 @@
         path:'/terms',
         title:'Terms of use',
         metaTitle:'Terms of Use | RighTool.ai',
-        metaDesc:'The terms for using RighTool.ai: directory information is provided as-is, prices change, paid tiers buy speed and labelled placement only, and submitting a tool never guarantees a listing.',
+        metaDesc:'The terms for using RighTool.ai: directory information is provided as-is, prices change, paid tiers buy a richer listing and labelled placement only, and submitting a tool never guarantees a listing.',
         sub:'Last updated Oct 26, 2026. By using RighTool.ai you agree to these terms.',
         body: '<div class="prose">'
           + '<h2>The directory</h2>'
@@ -3368,7 +3511,7 @@
           + '<h2>Prices and accuracy</h2>'
           + '<p>Prices, plans and features change constantly, and we can\u2019t guarantee every listing is current. Always check the tool\u2019s own website before you buy \u2014 the footer of every page on this site carries the same reminder. We correct errors as soon as they\u2019re reported (see the <a href="/contact">contact page</a>).</p>'
           + '<h2>Submissions and paid tiers</h2>'
-          + '<p>Submitting a tool does not guarantee a listing; every tool is reviewed against the same editorial bar, and our decision is final. Paid tiers buy review speed (Fast-Track) and a clearly labelled Featured placement (Featured Launch) only \u2014 never a ranking, a roundup spot, or a more favourable review. Sponsored placements are always labelled as such.</p>'
+          + '<p>Submitting a tool does not guarantee a listing; every tool is reviewed against the same editorial bar, and our decision is final. Paid tiers buy an Enhanced listing and a clearly labelled Featured placement only \u2014 never a ranking, a roundup spot, or a more favourable review. Sponsored placements are always labelled as such.</p>'
           + '<h2>Acceptable use</h2>'
           + '<p>Don\u2019t misrepresent a tool you submit, impersonate another company, or attempt to disrupt the site. We may remove any listing at any time if a tool stops meeting the bar, changes hands, or breaks these terms.</p>'
           + '<h2>Liability</h2>'
@@ -3754,7 +3897,7 @@
                     'Would we hand it to a friend? Setup friction, support, and whether the free experience respects the user.',
                     'Is it still alive? Recent updates, a working product, a company that answers its email.'
                   ],
-                  paidPlacements: 'Labelled Featured slots only — payment buys review speed (Fast-Track) and a clearly labelled Featured placement, never a ranking, a roundup spot, or a softer review.',
+                  paidPlacements: 'Labelled Featured slots only — payment buys an Enhanced listing and a clearly labelled Featured placement, never a ranking, a roundup spot, or a softer review.',
                   methodology: 'Every tool is picked on merit by a human editor because it is genuinely good at the job it claims to do. Roundups and category order are editorial. Featured placements always carry a visible Featured label and sit in clearly marked sections.',
                   source: '/how-we-rank',
                   url: '/how-we-rank',
@@ -3767,7 +3910,7 @@
           },
           {
             name: 'get_listing_options',
-            description: 'Get the three RighTool.ai listing tiers for tool makers — Free Listing ($0), Fast-Track Review ($49 one-time), and Featured Launch ($347 one-time) — with exactly what each tier includes. Opens the listing and launch pricing page.',
+            description: 'Get the three RighTool.ai listing tiers for tool makers — Free Listing ($0), Enhanced ($49 one-time), and Featured ($347 one-time, 30 days) — with exactly what each tier includes. Opens the listing and launch pricing page.',
             inputSchema: { type: 'object', properties: {} },
             execute: function(){
               try {
@@ -3775,10 +3918,10 @@
                 return {
                   tiers: [
                     { name: 'Free Listing', price: '$0', priceAmount: 0, billing: 'Free forever — no renewal', tagline: 'For patient launches', features: ['Full directory listing with pros, cons & pricing', 'Reviewed in the standard queue (typically 3–4 weeks)', 'Eligible for roundups on merit', 'Free forever — no renewal'] },
-                    { name: 'Fast-Track Review', price: '$49', priceAmount: 49, billing: 'one-time', tagline: 'Skip the queue', features: ['Everything in Free Listing', 'Reviewed and live within 48 hours', 'Category placement checked by a human editor', 'One revision round included'] },
-                    { name: 'Featured Launch', price: '$347', priceAmount: 347, billing: 'one-time', tagline: 'Launch with a spotlight', features: ['Everything in Fast-Track Review', '30 days in the labelled Featured slot on the homepage', 'Mention in the weekly newsletter', 'Clearly labelled as a paid placement, always'] }
+                    { name: 'Enhanced', price: '$49', priceAmount: 49, billing: 'one-time', tagline: 'A verified, richer listing', features: ['Everything in Free Listing', 'Verified badge — listing claimed by the maker', 'Screenshot gallery and demo video on your page', 'Custom call-to-action button', 'Deal or coupon box for RighTool visitors', 'Expanded use cases, integrations and who-it-is-for sections', 'Priority listing updates when pricing or features change', 'Reviewed and live within 48 hours'] },
+                    { name: 'Featured', price: '$347', priceAmount: 347, billing: 'one-time', durationDays: 30, tagline: 'Launch with a spotlight', features: ['Everything in Enhanced', '30 days in the labelled Featured slot on the homepage', 'Labelled Featured slot at the top of your category page', 'Labelled sponsored slot in directory search for your category', 'One newsletter mention and one social post', 'Monthly click report: page views and outbound clicks', 'Clearly labelled as a paid placement, always'] }
                   ],
-                  note: 'Payment buys speed and a labelled featured slot — it never buys a ranking, a roundup spot or a kinder review. Submitting doesn\u2019t guarantee a listing — every tool is reviewed against the same bar, paid tier or not.',
+                  note: 'Payment buys a richer listing and a labelled featured slot — it never buys a ranking, a roundup spot or a kinder review. Submitting doesn\u2019t guarantee a listing — every tool is reviewed against the same bar, paid tier or not.',
                   url: '/listing-pricing',
                   absoluteUrl: SITE + '/listing-pricing',
                   submitUrl: '/submit',

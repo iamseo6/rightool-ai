@@ -119,6 +119,7 @@ function write(rel, content) {
 // vsRival, guide, faqs, ...) without code changes. Known/structural fields
 // are handled by the specific renderers; affiliate/hue/icon never render.
 const IGNORE_FIELDS = new Set(['id', 'slug', 'cat', 'hue', 'icon', 'affiliate', 'trend', 'featured',
+  'tier', 'featuredUntil', 'fallbackTier', 'editorsPick', 'enhanced', 'featuredMeta',
   'url', 'tools', 'related', 'picks', 'sections', 'takeaways', 'answer', 'excerpt', 'date', 'updated',
   'lastReviewed', 'read', 'kicker', 'name', 'title', 'tag', 'desc', 'best', 'price', 'priceNote',
   'pros', 'cons', 'tags', 'blurb', 'intro', 'faqs', 'author', 'image', 'heroImage', 'ogImage',
@@ -169,6 +170,10 @@ function renderTool(route) {
   let s = frontmatter(route, 'What Is ' + t.name + ' Best For? Pricing, Pros & Cons | RighTool.ai', 'What is ' + t.name + ' best for? ' + t.best + '. ' + t.tag + '. Pricing: ' + t.price + ' — ' + t.priceNote + '.');
   s += '# What is ' + t.name + ' best for?\n\n' + canonLine(route) + '\n';
   s += '**Short answer:** ' + t.name + ' is best for ' + t.best.charAt(0).toLowerCase() + t.best.slice(1) + '. It is ' + t.price.toLowerCase() + ' (' + t.priceNote + ')' + (t.rival && toolById[t.rival] ? ', and its closest alternative in this directory is ' + link(toolById[t.rival].name, '/tool/' + t.rival) : '') + '.\n\n' + t.desc + '\n';
+  const lt = listingTier(t);
+  if (lt !== 'free') s += '\n> ' + (lt === 'featured' ? 'Featured listing' : 'Enhanced listing') + ' — paid placement, clearly labelled. Payment never buys a ranking, a roundup spot or a kinder review.\n';
+  if (lt !== 'free' && t.enhanced && t.enhanced.deal && t.enhanced.deal.headline)
+    s += '\n**Deal:** ' + t.enhanced.deal.headline + (t.enhanced.deal.code ? ' (code: ' + t.enhanced.deal.code + ')' : '') + (t.enhanced.deal.terms ? ' — ' + t.enhanced.deal.terms : '') + '\n';
   s += '\n| Fact | Detail |\n|---|---|\n';
   s += '| Category | ' + (c ? link(c.name, '/category/' + c.slug) : t.cat) + ' |\n';
   s += '| Pricing model | ' + t.price + ' |\n| Price detail | ' + t.priceNote + ' |\n';
@@ -210,6 +215,9 @@ function renderCategory(route) {
   if (c.guide) s += (Array.isArray(c.guide) ? c.guide.join('\n\n') : c.guide) + '\n';
   if (c.avoid) s += '\n**What to avoid:** ' + c.avoid + ' Compare the ' + list.length + ' curated picks below, filter the ' + link('full directory', '/directory') + ' by pricing, or start from ' + link('free AI tools', '/free-ai-tools') + ' if budget decides it.\n';
   s += extraFieldsMd(c);
+  const sponsored = list.filter(t => listingTier(t) === 'featured');
+  if (sponsored.length) s += '\n## Featured in this category (paid placements, clearly labelled)\n\n' +
+    sponsored.map(t => '- ' + link(t.name, '/tool/' + t.id) + ': ' + t.tag).join('\n') + '\n';
   s += '\n## The picks\n\n| Tool | What it does | Pricing |\n|---|---|---|\n' +
     list.map(t => '| ' + link(t.name, '/tool/' + t.id) + ' | ' + t.tag + ' | ' + t.price + ' — ' + t.priceNote + ' |').join('\n') + '\n';
   for (const t of list) s += '\n### ' + link(t.name, '/tool/' + t.id) + '\n\n**Best for:** ' + t.best + '.\n\n' + t.desc + '\n';
@@ -275,8 +283,16 @@ function toolTable(list) {
     '| ' + link(t.name, '/tool/' + t.id) + ' | ' + (catBySlug[t.cat] ? catBySlug[t.cat].name : t.cat) +
     ' | ' + t.tag + ' | ' + t.price + ' — ' + t.priceNote + ' |').join('\n') + '\n';
 }
+function listingTier(t) { // mirrors listingTier() in index.html
+  if (t.tier === 'featured') {
+    if (t.featuredUntil && t.featuredUntil >= today) return 'featured';
+    return t.fallbackTier === 'enhanced' ? 'enhanced' : 'free';
+  }
+  return t.tier === 'enhanced' ? 'enhanced' : 'free';
+}
 function renderHome(route) {
-  const featured = TOOLS.filter(t => t.featured);
+  const featured = TOOLS.filter(t => listingTier(t) === 'featured');
+  const editorsPicks = TOOLS.filter(t => t.editorsPick);
   const trending = TOOLS.filter(t => t.trend);
   let s = frontmatter(route, 'Best AI Tools for Every Job — ' + TOOLS.length + ' Curated Picks | RighTool.ai',
     'What is the best AI tool for the job? ChatGPT for everyday questions, Claude for long documents, Cursor for coding, ElevenLabs for voice and Canva for design — ' + TOOLS.length + ' curated tools with honest pros, cons and pricing.');
@@ -288,6 +304,8 @@ function renderHome(route) {
     '- ' + link(c.name, '/category/' + c.slug) + ' — ' + c.blurb + ' (' + toolsInCat(c.slug).length + ' tools)').join('\n') + '\n';
   if (featured.length) s += '\n## Featured tools (paid placements, clearly labelled)\n\n' +
     featured.map(t => '- ' + link(t.name, '/tool/' + t.id) + ': ' + t.tag + ' (' + t.price + ' — ' + t.priceNote + ')').join('\n') + '\n';
+  if (editorsPicks.length) s += "\n## Editor's picks (editorial, not paid)\n\n" +
+    editorsPicks.map(t => '- ' + link(t.name, '/tool/' + t.id) + ': ' + t.tag + ' (' + t.price + ' — ' + t.priceNote + ')').join('\n') + '\n';
   if (trending.length) s += '\n## Trending now\n\n' +
     trending.map(t => '- ' + link(t.name, '/tool/' + t.id) + ': ' + t.tag + ' (' + t.price + ' — ' + t.priceNote + ')').join('\n') + '\n';
   s += '\n## Best AI tools for…\n\n' + ROUNDUPS.map(r => '- ' + link(r.title, '/roundup/' + r.slug) + ': ' + r.intro).join('\n') +
@@ -479,7 +497,7 @@ function llmsTxt() {
   s += '\n## Site pages\n\n';
   const sitePages = [
     ['/all-categories', 'All categories', 'every category and its tools in one index'],
-    ['/submit', 'Submit your tool', 'free listing, $49 Fast-Track review, $347 Featured Launch'],
+    ['/submit', 'Submit your tool', 'free listing, $49 Enhanced verified listing, $347 Featured placement for 30 days'],
     ['/listing-pricing', 'Listing & launch pricing', 'the three listing tiers and what each includes'],
     ['/advertise', 'Advertise & sponsorships', 'labelled Featured placements; what is never for sale'],
     ['/about', 'About RighTool.ai', 'what the directory is and how listings are made'],
@@ -732,6 +750,7 @@ function syncMcp(file) {
     pricing: t.price,
     description: t.tag,
     homepage: t.url,
+    listingTier: listingTier(t),
   })), null, 2) + ';';
   const toolsRe = /\/\/ TOOLS:START[\s\S]*?\/\/ TOOLS:END/;
   if (!toolsRe.test(src)) throw new Error('TOOLS markers not found in ' + file);

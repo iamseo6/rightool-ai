@@ -71,5 +71,5 @@ Pick AccurateScribe.ai when you already have recordings to transcribe in bulk, r
 ## Also in Productivity
 
 - [Otter.ai](https://rightool.ai/tool/otter): Meeting transcription with live notes, summaries and action items (Freemium — Free tier · Pro from $10/mo billed yearly)
+- [OLVA.ai](https://rightool.ai/tool/olva): Bot-free AI meeting assistant with live transcription and insights (Freemium — Free 2 hours total · paid from $14.99/month)
 - [Notion AI](https://rightool.ai/tool/notion-ai): AI that searches, summarises and drafts across your Notion workspace (Paid — Included in Business plans · add-on on lower tiers)
-- [Fireflies.ai](https://rightool.ai/tool/fireflies): AI meeting notetaker that plugs notes straight into your CRM (Freemium — Free tier · Pro from $10/mo billed yearly)

@@ -71,5 +71,5 @@ Pick Lovable when the person with the idea is not a developer and needs logins, 
 ## Also in Coding
 
 - [v0 by Vercel](https://rightool.ai/tool/v0): Prompt-to-app builder from Vercel (Freemium — Free 7 messages/day · Plus US$30/user/mo)
+- [Codeyy](https://rightool.ai/tool/codeyy): Build and revise websites and web apps from Arabic or English prompts (Freemium — Free US$0/mo pay-as-you-go · Pro US$20/mo)
 - [GitHub Copilot](https://rightool.ai/tool/github-copilot): AI pair programmer inside your editor and across GitHub (Freemium — Free tier · Pro from $10/mo)
-- [Cursor](https://rightool.ai/tool/cursor): AI-first code editor that edits whole features, not just lines (Freemium — Free tier · Pro from $20/mo)

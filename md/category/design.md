@@ -2,7 +2,7 @@
 title: "What is the best AI design tool for graphics, logos and websites? (8 Curated Picks) | RighTool.ai"
 canonical: https://rightool.ai/category/design
 markdown: https://rightool.ai/md/category/design.md
-lastmod: 2026-12-19
+lastmod: 2026-12-20
 description: "What is the best AI design tool for graphics, logos and websites? Compare 8 curated design tools with honest pros, cons and real pricing."
 ---
 

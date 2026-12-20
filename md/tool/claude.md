@@ -2,7 +2,7 @@
 title: "What Is Claude Best For? Pricing, Pros & Cons | RighTool.ai"
 canonical: https://rightool.ai/tool/claude
 markdown: https://rightool.ai/md/tool/claude.md
-lastmod: 2026-12-19
+lastmod: 2026-12-20
 description: "What is Claude best for? Long-form writing, document analysis and coding where quality of reasoning matters. Thoughtful AI assistant that excels at long documents and natural writing. Pricing: Freemium — Free tier · Pro from $20/mo."
 ---
 

@@ -71,5 +71,5 @@ Pick Outreach Index when you are choosing an outreach tool and want sourced comp
 ## Also in Business & Automation
 
 - [HubSpot](https://rightool.ai/tool/hubspot): CRM platform with AI (Breeze) across marketing, sales and service (Freemium — Free CRM · paid hubs and AI credits scale with seats)
+- [AIVane](https://rightool.ai/tool/aivane): Browser, desktop and Android automation from a plain-language prompt (Freemium — Free 3 automations · 300 credits once · paid from US$12/month)
 - [Zapier](https://rightool.ai/tool/zapier): Connects 7,000+ apps so your tools do the busywork for you (Freemium — Free tier · Starter from $20/mo billed yearly)
-- [Make](https://rightool.ai/tool/make): Visual automation builder with more power per dollar than rivals (Freemium — Free tier · Core from $9/mo)

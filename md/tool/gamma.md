@@ -2,7 +2,7 @@
 title: "What Is Gamma Best For? Pricing, Pros & Cons | RighTool.ai"
 canonical: https://rightool.ai/tool/gamma
 markdown: https://rightool.ai/md/tool/gamma.md
-lastmod: 2026-12-19
+lastmod: 2026-12-20
 description: "What is Gamma best for? Pitches and internal decks that need to look good by this afternoon. Generate polished presentations, documents and sites from a prompt. Pricing: Freemium — Free credits · Plus removes branding and adds AI volume."
 ---
 

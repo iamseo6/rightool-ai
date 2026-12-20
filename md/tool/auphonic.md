@@ -71,5 +71,5 @@ Pick Auphonic when your recordings are edited but uneven — one guest loud, one
 ## Also in Audio & Voice
 
 - [Descript](https://rightool.ai/tool/descript): Edit video and audio by editing the transcript (Freemium — Free tier · paid plans add transcription hours and AI tools)
+- [Goxee Dealer Voice Agent](https://rightool.ai/tool/goxee): AI phone agent for car dealerships' missed and after-hours calls (Paid — Paid, quote-based via demo · no public price listed)
 - [ElevenLabs](https://rightool.ai/tool/elevenlabs): The most natural AI voices — text-to-speech and voice cloning (Freemium — Free tier · Starter from $5/mo)
-- [Suno](https://rightool.ai/tool/suno): Generate complete songs — vocals included — from a text prompt (Freemium — Free credits daily · Pro from $8/mo with commercial rights)

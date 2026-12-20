@@ -70,6 +70,6 @@ Pick OLVA.ai when you want bot-free live transcription plus in-meeting answers a
 
 ## Also in Productivity
 
+- [Granola](https://rightool.ai/tool/granola): Bot-free AI notepad for meetings (Freemium — Free Basic · Business US$14/user/mo)
 - [Notion AI](https://rightool.ai/tool/notion-ai): AI that searches, summarises and drafts across your Notion workspace (Paid — Included in Business plans · add-on on lower tiers)
 - [Otter.ai](https://rightool.ai/tool/otter): Meeting transcription with live notes, summaries and action items (Freemium — Free tier · Pro from $10/mo billed yearly)
-- [Fireflies.ai](https://rightool.ai/tool/fireflies): AI meeting notetaker that plugs notes straight into your CRM (Freemium — Free tier · Pro from $10/mo billed yearly)

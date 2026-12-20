@@ -2,7 +2,7 @@
 title: "Which AI Tools Are Actually Free? | RighTool.ai"
 canonical: https://rightool.ai/free-ai-tools
 markdown: https://rightool.ai/md/free-ai-tools.md
-lastmod: 2026-12-19
+lastmod: 2026-12-20
 ---
 
 # Which AI tools are actually free?

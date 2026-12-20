@@ -2,23 +2,23 @@
 title: "Listing & launch pricing | RighTool.ai"
 canonical: https://rightool.ai/listing-pricing
 markdown: https://rightool.ai/md/listing-pricing.md
-lastmod: 2026-12-19
-description: "Three ways to get listed, one rule in writing: payment buys speed and a labelled featured slot — it never buys a ranking, a roundup spot or a kinder review."
+lastmod: 2026-12-20
+description: "Three ways to get listed, one rule in writing: payment buys a richer listing and a labelled featured slot — it never buys a ranking, a roundup spot or a kinder review."
 ---
 
 # Listing & launch pricing
 
 Canonical: https://rightool.ai/listing-pricing · Markdown: https://rightool.ai/md/listing-pricing.md
 
-Three ways to get listed, one rule in writing: payment buys speed and a labelled featured slot — it never buys a ranking, a roundup spot or a kinder review.
+Three ways to get listed, one rule in writing: payment buys a richer listing and a labelled featured slot — it never buys a ranking, a roundup spot or a kinder review.
 
 | Tier | Price | What it includes |
 |---|---|---|
-| Free Listing | $0 | Full directory listing with pros, cons & pricing; reviewed in the standard queue (typically 3–4 weeks); eligible for roundups on merit; free forever — no renewal |
-| Fast-Track Review | $49 one-time | Everything in Free Listing; reviewed and live within 48 hours; category placement checked by a human editor; one revision round included |
-| Featured Launch | $347 one-time | Everything in Fast-Track Review; 30 days in the labelled Featured slot on the homepage; mention in the weekly newsletter; clearly labelled as a paid placement, always |
+| Free Listing | $0 | Full directory listing with pros, cons & pricing; category listing and standard tool page; reviewed in the standard queue (typically 3–4 weeks); eligible for roundups on merit; free forever — no renewal |
+| Enhanced | $49 one-time | Everything in Free Listing; Verified badge — listing claimed by the maker; screenshot gallery and demo video; custom call-to-action button; deal or coupon box; expanded use cases, integrations and who-it-is-for sections; priority listing updates; reviewed and live within 48 hours |
+| Featured | $347 one-time, 30 days | Everything in Enhanced; 30 days in the labelled Featured slot on the homepage; labelled Featured slot at the top of your category page; labelled sponsored slot in directory search for your category; one newsletter mention and one social post; monthly click report; clearly labelled as a paid placement, always |
 
-Prices are one-time payments in US dollars. The free listing has no renewal and no expiry. Submitting does not guarantee a listing.
+Prices are one-time payments in US dollars. Featured runs 30 days and ends automatically. The free listing has no renewal and no expiry. Submitting does not guarantee a listing.
 
 ## What every tier includes
 
@@ -35,16 +35,16 @@ Submitting doesn't guarantee a listing — every tool is reviewed, and some don'
 
 ### Does paying improve my tool's ranking?
 
-No. Payment buys review speed (Fast-Track) and a labelled Featured placement (Featured Launch). Rankings, roundups and category order are editorial and cannot be bought at any price.
+No. Payment buys a richer Enhanced listing and a labelled Featured placement. Rankings, roundups and category order are editorial and cannot be bought at any price.
 
 ### Does the free listing expire?
 
 No. The Free Listing is free forever, with no renewal. Your tool stays in the directory as long as it keeps meeting the bar every listing is reviewed against.
 
-### How fast is the Fast-Track Review?
+### What does Enhanced include?
 
-Reviewed and live within 48 hours of submission, compared with typically 3–4 weeks in the standard free queue. One revision round is included.
+A verified badge, screenshot gallery and demo video, a custom call-to-action button, a deal or coupon box, expanded use cases, integrations and who-it-is-for sections, priority listing updates, and review within 48 hours instead of the standard 3–4 week free queue.
 
-### What does the Featured Launch include?
+### What does Featured include?
 
-Everything in Fast-Track, plus 30 days in the labelled Featured slot on the homepage and a mention in the weekly newsletter. The placement is always clearly labelled as paid.
+Everything in Enhanced, plus 30 days in the labelled Featured slot on the homepage, the labelled Featured slot at the top of your category page, a labelled sponsored slot in directory search for your category, one newsletter mention, one social post and a monthly click report. The placement is always clearly labelled as paid, and it ends automatically after 30 days.

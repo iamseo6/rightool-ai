@@ -2,7 +2,7 @@
 title: "What is the best AI video tool for creating and editing? (11 Curated Picks) | RighTool.ai"
 canonical: https://rightool.ai/category/video
 markdown: https://rightool.ai/md/category/video.md
-lastmod: 2026-12-19
+lastmod: 2026-12-20
 description: "What is the best AI video tool for creating and editing? Compare 11 curated video tools with honest pros, cons and real pricing."
 ---
 

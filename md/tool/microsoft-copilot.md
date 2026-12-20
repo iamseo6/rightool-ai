@@ -2,7 +2,7 @@
 title: "What Is Microsoft Copilot Best For? Pricing, Pros & Cons | RighTool.ai"
 canonical: https://rightool.ai/tool/microsoft-copilot
 markdown: https://rightool.ai/md/tool/microsoft-copilot.md
-lastmod: 2026-12-19
+lastmod: 2026-12-20
 description: "What is Microsoft Copilot best for? Microsoft 365 shops that want AI inside Word, Excel, Outlook and Teams. AI built into Windows, Edge and Microsoft 365 apps. Pricing: Freemium — Free tier · Copilot Pro from $20/mo."
 ---
 

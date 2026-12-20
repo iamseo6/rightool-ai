@@ -2,7 +2,7 @@
 title: "About RighTool.ai | RighTool.ai"
 canonical: https://rightool.ai/about
 markdown: https://rightool.ai/md/about.md
-lastmod: 2026-12-19
+lastmod: 2026-12-20
 description: "RighTool.ai is a human-curated directory of 86 AI tools across 10 categories, organised by the job you need done — with honest pros, cons and pricing, labelled sponsorships, and rankings that are never for sale."
 ---
 
@@ -26,7 +26,7 @@ People choosing AI tools for real work: small business owners, creators, markete
 
 ## How it makes money
 
-Tool makers can pay for a faster review or a clearly labelled Featured slot, and some outbound links may earn us a commission. That is the whole model, and it has one hard rule: money never buys a ranking, a roundup spot or a softer review. The [advertising page](https://rightool.ai/advertise) spells out exactly what is and is not for sale.
+Tool makers can pay for an Enhanced listing or a clearly labelled Featured slot, and some outbound links may earn us a commission. That is the whole model, and it has one hard rule: money never buys a ranking, a roundup spot or a softer review. The [advertising page](https://rightool.ai/advertise) spells out exactly what is and is not for sale.
 
 ## Frequently asked questions
 
@@ -40,4 +40,4 @@ A human editor picks it, or its maker submits it through the submission page. Ei
 
 ### How does RighTool make money?
 
-Through listing tiers for tool makers (a free listing, a $49 Fast-Track review and a $347 Featured Launch) and labelled sponsorship placements. Some outbound links may also earn a commission at no cost to you. None of it buys position — see the advertising page for exactly what is and is not for sale.
+Through listing tiers for tool makers (a free listing, a $49 Enhanced listing and a $347 Featured placement) and labelled sponsorship placements. Some outbound links may also earn a commission at no cost to you. None of it buys position — see the advertising page for exactly what is and is not for sale.

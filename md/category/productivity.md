@@ -2,7 +2,7 @@
 title: "What is the best AI productivity tool for meetings, notes and decks? (10 Curated Picks) | RighTool.ai"
 canonical: https://rightool.ai/category/productivity
 markdown: https://rightool.ai/md/category/productivity.md
-lastmod: 2026-12-19
+lastmod: 2026-12-20
 description: "What is the best AI productivity tool for meetings, notes and decks? Compare 10 curated productivity tools with honest pros, cons and real pricing."
 ---
 

@@ -72,5 +72,5 @@ Pick Codeyy when you want to describe the product in Arabic and check the right-
 ## Also in Coding
 
 - [Lovable](https://rightool.ai/tool/lovable): Build full-stack web apps by chatting (Freemium — Free 5 credits/day · Pro from US$25/mo)
-- [v0 by Vercel](https://rightool.ai/tool/v0): Prompt-to-app builder from Vercel (Freemium — Free 7 messages/day · Plus US$30/user/mo)
-- [Replit](https://rightool.ai/tool/replit): Describe an app and watch it get built and deployed in your browser (Freemium — Free tier · Core from $20/mo billed yearly)
+- [GitHub Copilot](https://rightool.ai/tool/github-copilot): AI pair programmer inside your editor and across GitHub (Freemium — Free tier · Pro from $10/mo)
+- [Cursor](https://rightool.ai/tool/cursor): AI-first code editor that edits whole features, not just lines (Freemium — Free tier · Pro from $20/mo)

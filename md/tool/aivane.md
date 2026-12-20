@@ -71,6 +71,6 @@ Pick AIVane when the task lives inside a website or desktop app with no API, rat
 
 ## Also in Business & Automation
 
-- [Zapier](https://rightool.ai/tool/zapier): Connects 7,000+ apps so your tools do the busywork for you (Freemium — Free tier · Starter from $20/mo billed yearly)
 - [Make](https://rightool.ai/tool/make): Visual automation builder with more power per dollar than rivals (Freemium — Free tier · Core from $9/mo)
+- [Zapier](https://rightool.ai/tool/zapier): Connects 7,000+ apps so your tools do the busywork for you (Freemium — Free tier · Starter from $20/mo billed yearly)
 - [HubSpot](https://rightool.ai/tool/hubspot): CRM platform with AI (Breeze) across marketing, sales and service (Freemium — Free CRM · paid hubs and AI credits scale with seats)
