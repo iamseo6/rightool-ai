@@ -4,7 +4,7 @@ Read-only public data endpoints for the RighTool.ai AI tools directory. No authe
 
 ## Endpoints
 
-- `GET https://rightool.ai/llms.txt` — Full catalog of all 75 tools in Markdown (names, categories, pricing notes, homepage links). Content-Type: text/plain.
+- `GET https://rightool.ai/llms.txt` — Full catalog of all 81 tools in Markdown (names, categories, pricing notes, homepage links). Content-Type: text/plain.
 - `GET https://rightool.ai/sitemap.xml` — Sitemap of every page (directory, categories, tool pages, roundups, blog posts, site pages). Content-Type: application/xml.
 - `GET https://rightool.ai/.well-known/ai-catalog.json` — Agentic Resource Discovery capability manifest (specVersion 1.0). Content-Type: application/json.
 - `GET https://rightool.ai/.well-known/agent-skills/index.json` — Agent skills discovery index with sha256 digests. Content-Type: application/json.

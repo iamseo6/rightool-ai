@@ -2,7 +2,7 @@
 title: "What is the best AI writing tool for drafting and editing? (6 Curated Picks) | RighTool.ai"
 canonical: https://rightool.ai/category/writing
 markdown: https://rightool.ai/md/category/writing.md
-lastmod: 2026-12-14
+lastmod: 2026-12-19
 description: "What is the best AI writing tool for drafting and editing? Compare 6 curated writing tools with honest pros, cons and real pricing."
 ---
 
@@ -79,10 +79,10 @@ Editorially, on merit for the job: output quality, honest pricing, and whether w
 
 - [Chatbots & Assistants](https://rightool.ai/category/chatbots) — Ask, brainstorm, reason (9 tools)
 - [Image Generation](https://rightool.ai/category/image) — Art, photos, graphics (8 tools)
-- [Video](https://rightool.ai/category/video) — Create, edit, repurpose (9 tools)
+- [Video](https://rightool.ai/category/video) — Create, edit, repurpose (11 tools)
 - [Audio & Voice](https://rightool.ai/category/audio) — Voices, music, sound (7 tools)
 - [Coding](https://rightool.ai/category/coding) — Write and ship code (7 tools)
-- [Productivity](https://rightool.ai/category/productivity) — Meetings, notes, decks (8 tools)
-- [Marketing](https://rightool.ai/category/marketing) — Copy, ads, SEO (7 tools)
-- [Design](https://rightool.ai/category/design) — Interfaces, logos, sites (7 tools)
-- [Business & Automation](https://rightool.ai/category/business) — Workflows, CRM, ops (7 tools)
+- [Productivity](https://rightool.ai/category/productivity) — Meetings, notes, decks (9 tools)
+- [Marketing](https://rightool.ai/category/marketing) — Copy, ads, SEO (8 tools)
+- [Design](https://rightool.ai/category/design) — Interfaces, logos, sites (8 tools)
+- [Business & Automation](https://rightool.ai/category/business) — Workflows, CRM, ops (8 tools)

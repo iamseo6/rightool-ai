@@ -1,9 +1,9 @@
 ---
-title: "What is the best AI design tool for graphics, logos and websites? (7 Curated Picks) | RighTool.ai"
+title: "What is the best AI design tool for graphics, logos and websites? (8 Curated Picks) | RighTool.ai"
 canonical: https://rightool.ai/category/design
 markdown: https://rightool.ai/md/category/design.md
-lastmod: 2026-12-14
-description: "What is the best AI design tool for graphics, logos and websites? Compare 7 curated design tools with honest pros, cons and real pricing."
+lastmod: 2026-12-19
+description: "What is the best AI design tool for graphics, logos and websites? Compare 8 curated design tools with honest pros, cons and real pricing."
 ---
 
 # What is the best AI design tool for graphics, logos and websites?
@@ -12,7 +12,7 @@ Canonical: https://rightool.ai/category/design · Markdown: https://rightool.ai/
 
 Design tools range from general graphics for non-designers to collaborative product UI, published marketing websites and logo-plus-brand-kit generation. The trade-off is speed versus distinctiveness: templates and generators get a business looking legitimate fast, while product teams need components, prototyping and developer handoff.
 
-**What to avoid:** Avoid mistaking a generated logo or template layout for a brand. Check trademark and vector needs with a human, and expect template-heavy work to resemble competitors using the same library. Compare the 7 curated picks below, filter the [full directory](https://rightool.ai/directory) by pricing, or start from [free AI tools](https://rightool.ai/free-ai-tools) if budget decides it.
+**What to avoid:** Avoid mistaking a generated logo or template layout for a brand. Check trademark and vector needs with a human, and expect template-heavy work to resemble competitors using the same library. Compare the 8 curated picks below, filter the [full directory](https://rightool.ai/directory) by pricing, or start from [free AI tools](https://rightool.ai/free-ai-tools) if budget decides it.
 
 ## The picks
 
@@ -25,6 +25,7 @@ Design tools range from general graphics for non-designers to collaborative prod
 | [Uizard](https://rightool.ai/tool/uizard) | Prompt, screenshot or sketch to UI mockup | Freemium — Free 2 projects · Pro US$12/creator/mo billed yearly |
 | [Relume](https://rightool.ai/tool/relume) | AI website builder with sitemap-to-site flow | Freemium — Free on a Relume address · Launch US$12/site/mo billed yearly |
 | [Khroma](https://rightool.ai/tool/khroma) | Colour palettes trained on your taste | Free — Free in the browser · no paid plan listed |
+| [Pixmage](https://rightool.ai/tool/pixmage) | AI image studio for cleanup, generation and video | Paid — Paid credits · two free cleanup runs |
 
 ### [Canva](https://rightool.ai/tool/canva)
 
@@ -68,6 +69,12 @@ Relume builds marketing websites with AI, from brief and sitemap through wirefra
 
 Khroma is a free browser tool that learns which colours you like: you pick a set of favourites, it trains a neural network in your browser, and then generates an endless feed of colour combinations biased toward your taste. Pairs can be viewed as typography, gradients, palettes or on a custom image, searched by hue, tint, name, hex or RGB, and saved to a collection with hex, RGB, CSS code and a WCAG accessibility rating.
 
+### [Pixmage](https://rightool.ai/tool/pixmage)
+
+**Best for:** Sellers and creators cleaning up product and social images.
+
+Pixmage is an AI image studio for cleaning up photos — backgrounds, objects, text and logos on images you are authorized to edit — generating original images, and making AI video, with the model and exact credit cost shown before you run anything. Two free cleanup runs to start.
+
 ## Guides & comparisons
 
 - [What is the best AI logo maker in 2026? Looka vs Canva compared](https://rightool.ai/blog/best-ai-logo-maker)
@@ -82,7 +89,7 @@ Start with Canva, Figma, Framer. Avoid mistaking a generated logo or template la
 
 ### Are there free design AI tools?
 
-Yes — 7 of the 7 tools in this category are free or have a free tier. Every card shows the pricing model before you click through.
+Yes — 7 of the 8 tools in this category are free or have a free tier. Every card shows the pricing model before you click through.
 
 ### How does RighTool rank design tools?
 
@@ -93,9 +100,9 @@ Editorially, on merit for the job: output quality, honest pricing, and whether w
 - [Chatbots & Assistants](https://rightool.ai/category/chatbots) — Ask, brainstorm, reason (9 tools)
 - [Writing](https://rightool.ai/category/writing) — Drafts, editing, polish (6 tools)
 - [Image Generation](https://rightool.ai/category/image) — Art, photos, graphics (8 tools)
-- [Video](https://rightool.ai/category/video) — Create, edit, repurpose (9 tools)
+- [Video](https://rightool.ai/category/video) — Create, edit, repurpose (11 tools)
 - [Audio & Voice](https://rightool.ai/category/audio) — Voices, music, sound (7 tools)
 - [Coding](https://rightool.ai/category/coding) — Write and ship code (7 tools)
-- [Productivity](https://rightool.ai/category/productivity) — Meetings, notes, decks (8 tools)
-- [Marketing](https://rightool.ai/category/marketing) — Copy, ads, SEO (7 tools)
-- [Business & Automation](https://rightool.ai/category/business) — Workflows, CRM, ops (7 tools)
+- [Productivity](https://rightool.ai/category/productivity) — Meetings, notes, decks (9 tools)
+- [Marketing](https://rightool.ai/category/marketing) — Copy, ads, SEO (8 tools)
+- [Business & Automation](https://rightool.ai/category/business) — Workflows, CRM, ops (8 tools)

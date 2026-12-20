@@ -2,7 +2,7 @@
 title: "What Is Runway Best For? Pricing, Pros & Cons | RighTool.ai"
 canonical: https://rightool.ai/tool/runway
 markdown: https://rightool.ai/md/tool/runway.md
-lastmod: 2026-12-14
+lastmod: 2026-12-19
 description: "What is Runway best for? Creators and agencies producing polished AI video clips and ads. Professional AI video generation and editing suite. Pricing: Freemium — Free credits · Standard from $12/mo billed yearly."
 ---
 

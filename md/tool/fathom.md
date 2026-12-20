@@ -72,4 +72,4 @@ Pick Fathom when you want every call captured and searchable without watching a 
 
 - [Granola](https://rightool.ai/tool/granola): Bot-free AI notepad for meetings (Freemium — Free Basic · Business US$14/user/mo)
 - [Read AI](https://rightool.ai/tool/read-ai): Meeting reports, coach and enterprise search (Freemium — Free 5 transcripts/mo · Pro US$15/user/mo billed yearly)
-- [Notion AI](https://rightool.ai/tool/notion-ai): AI that searches, summarises and drafts across your Notion workspace (Paid — Included in Business plans · add-on on lower tiers)
+- [AccurateScribe.ai](https://rightool.ai/tool/accuratescribe): AI transcription for meetings, interviews and lectures (Freemium — Free partial-transcript trial · paid plans)

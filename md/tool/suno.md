@@ -2,7 +2,7 @@
 title: "What Is Suno Best For? Pricing, Pros & Cons | RighTool.ai"
 canonical: https://rightool.ai/tool/suno
 markdown: https://rightool.ai/md/tool/suno.md
-lastmod: 2026-12-14
+lastmod: 2026-12-19
 description: "What is Suno best for? Demos, jingles, fun projects and fast musical ideas. Generate complete songs — vocals included — from a text prompt. Pricing: Freemium — Free credits daily · Pro from $8/mo with commercial rights."
 ---
 

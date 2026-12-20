@@ -2,14 +2,14 @@
 title: "Which AI Tools Are Free to Start? | RighTool.ai"
 canonical: https://rightool.ai/freemium-ai-tools
 markdown: https://rightool.ai/md/freemium-ai-tools.md
-lastmod: 2026-12-14
+lastmod: 2026-12-19
 ---
 
 # Which AI tools are free to start?
 
 Canonical: https://rightool.ai/freemium-ai-tools · Markdown: https://rightool.ai/md/freemium-ai-tools.md
 
-**55 of the 75 tools** in this directory are freemium: free to start, with paid plans when you outgrow the free tier. Every listing shows the real pricing model before you click through.
+**58 of the 81 tools** in this directory are freemium: free to start, with paid plans when you outgrow the free tier. Every listing shows the real pricing model before you click through.
 
 | Tool | Category | What it does | Pricing |
 |---|---|---|---|
@@ -37,6 +37,7 @@ Canonical: https://rightool.ai/freemium-ai-tools · Markdown: https://rightool.a
 | [CapCut](https://rightool.ai/tool/capcut) | Video | Free, friendly video editor with strong AI captions and cleanup tools | Freemium — Free editor · Pro adds effects, storage and AI extras |
 | [Pika](https://rightool.ai/tool/pika) | Video | Short AI clips from many models on one credit balance | Freemium — Free credit packs · Starter US$8/mo billed yearly |
 | [Kling AI](https://rightool.ai/tool/kling-ai) | Video | Low entry price for capable video and image generation | Freemium — Free Basic · Standard renews at US$8.80/mo |
+| [TailoredReels](https://rightool.ai/tool/tailoredreels) | Video | AI creative studio for images, video, avatars and reels | Freemium — 100 free credits, no card · plans from $12/month |
 | [ElevenLabs](https://rightool.ai/tool/elevenlabs) | Audio & Voice | The most natural AI voices — text-to-speech and voice cloning | Freemium — Free tier · Starter from $5/mo |
 | [Suno](https://rightool.ai/tool/suno) | Audio & Voice | Generate complete songs — vocals included — from a text prompt | Freemium — Free credits daily · Pro from $8/mo with commercial rights |
 | [Udio](https://rightool.ai/tool/udio) | Audio & Voice | High-fidelity AI music generation with remix and extend tools | Freemium — Free credits · paid plans add credits and commercial terms |
@@ -55,8 +56,10 @@ Canonical: https://rightool.ai/freemium-ai-tools · Markdown: https://rightool.a
 | [Granola](https://rightool.ai/tool/granola) | Productivity | Bot-free AI notepad for meetings | Freemium — Free Basic · Business US$14/user/mo |
 | [Fathom](https://rightool.ai/tool/fathom) | Productivity | Free AI meeting recorder and summarizer | Freemium — Free for individuals · Premium US$16/user/mo billed yearly |
 | [Read AI](https://rightool.ai/tool/read-ai) | Productivity | Meeting reports, coach and enterprise search | Freemium — Free 5 transcripts/mo · Pro US$15/user/mo billed yearly |
+| [AccurateScribe.ai](https://rightool.ai/tool/accuratescribe) | Productivity | AI transcription for meetings, interviews and lectures | Freemium — Free partial-transcript trial · paid plans |
 | [Copy.ai](https://rightool.ai/tool/copy-ai) | Marketing | Go-to-market AI: workflows that automate sales and marketing busywork | Freemium — Free tier · paid plans scale with workflow credits |
 | [Semrush](https://rightool.ai/tool/semrush) | Marketing | SEO and AI-search visibility platform | Freemium — Limited free account · SEO plans from about US$139.95/mo |
+| [Content Operator](https://rightool.ai/tool/content-operator) | Marketing | Local-first Windows workspace for social drafts from one source | Freemium — Free 14-day beta · bring your own OpenAI API key |
 | [Canva](https://rightool.ai/tool/canva) | Design | Design for everyone, now with a full AI studio built in | Freemium — Free tier · Pro from $13/mo |
 | [Figma](https://rightool.ai/tool/figma) | Design | The standard for UI design, adding AI prototyping with Figma Make | Freemium — Free starter · per-seat pricing for pro teams |
 | [Framer](https://rightool.ai/tool/framer) | Design | Design and publish real websites — with AI to start the page | Freemium — Free tier · paid per-site plans for custom domains |

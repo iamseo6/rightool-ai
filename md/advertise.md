@@ -2,7 +2,7 @@
 title: "Advertise on RighTool | RighTool.ai"
 canonical: https://rightool.ai/advertise
 markdown: https://rightool.ai/md/advertise.md
-lastmod: 2026-12-14
+lastmod: 2026-12-19
 description: "RighTool readers arrive with a job to get done and a shortlist to build — the highest-intent moment in a tool's funnel. Here is what you can buy, and what you never can."
 ---
 

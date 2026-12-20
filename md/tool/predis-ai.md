@@ -72,4 +72,4 @@ Pick Predis.ai when you need a steady stream of on-brand social creative and sho
 
 - [AdCreative.ai](https://rightool.ai/tool/adcreative): Generate conversion-focused ad creatives in bulk (Paid — Paid plans · free trial available)
 - [Taplio](https://rightool.ai/tool/taplio): LinkedIn writing, scheduling and analytics (Paid — No free plan · AI writer from US$49/mo billed annually)
-- [Copy.ai](https://rightool.ai/tool/copy-ai): Go-to-market AI: workflows that automate sales and marketing busywork (Freemium — Free tier · paid plans scale with workflow credits)
+- [Content Operator](https://rightool.ai/tool/content-operator): Local-first Windows workspace for social drafts from one source (Freemium — Free 14-day beta · bring your own OpenAI API key)

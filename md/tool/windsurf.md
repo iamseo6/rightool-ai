@@ -2,7 +2,7 @@
 title: "What Is Windsurf Best For? Pricing, Pros & Cons | RighTool.ai"
 canonical: https://rightool.ai/tool/windsurf
 markdown: https://rightool.ai/md/tool/windsurf.md
-lastmod: 2026-12-14
+lastmod: 2026-12-19
 description: "What is Windsurf best for? Developers who want Cursor-style agent editing for less. Agentic code editor with a generous free tier. Pricing: Freemium — Free tier · Pro from $15/mo."
 ---
 

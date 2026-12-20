@@ -3,7 +3,7 @@
 // MCP spec 2026-07-28: mandatory server/discover, no initialize handshake
 // or session required, per-request _meta (protocol version / client info).
 // Legacy initialize + tools/list + tools/call kept for older clients.
-// Serves the directory's real data: 75 tools, 10 categories, 13 guides +
+// Serves the directory's real data: 81 tools, 10 categories, 13 guides +
 // 2 roundups, ranking methodology, and listing tiers — the same data as
 // the live site. GUIDES is generated from index.html POSTS/ROUNDUPS by
 // scripts/generate.mjs --sync-mcp; re-run it after any content change.
@@ -269,6 +269,22 @@ const TOOLS = [
     "homepage": "https://kling.ai"
   },
   {
+    "id": "tailoredreels",
+    "name": "TailoredReels",
+    "category": "video",
+    "pricing": "Freemium",
+    "description": "AI creative studio for images, video, avatars and reels",
+    "homepage": "https://tailoredreels.com"
+  },
+  {
+    "id": "ai-trend-video",
+    "name": "AI Trend Video",
+    "category": "video",
+    "pricing": "Paid",
+    "description": "Turn a photo into short AI trend videos, no prompt needed",
+    "homepage": "https://aitrendvideo.io"
+  },
+  {
     "id": "elevenlabs",
     "name": "ElevenLabs",
     "category": "audio",
@@ -445,6 +461,14 @@ const TOOLS = [
     "homepage": "https://www.read.ai"
   },
   {
+    "id": "accuratescribe",
+    "name": "AccurateScribe.ai",
+    "category": "productivity",
+    "pricing": "Freemium",
+    "description": "AI transcription for meetings, interviews and lectures",
+    "homepage": "https://accuratescribe.ai/"
+  },
+  {
     "id": "copy-ai",
     "name": "Copy.ai",
     "category": "marketing",
@@ -499,6 +523,14 @@ const TOOLS = [
     "pricing": "Paid",
     "description": "LinkedIn writing, scheduling and analytics",
     "homepage": "https://taplio.com"
+  },
+  {
+    "id": "content-operator",
+    "name": "Content Operator",
+    "category": "marketing",
+    "pricing": "Freemium",
+    "description": "Local-first Windows workspace for social drafts from one source",
+    "homepage": "https://wemaide.com/content-operator"
   },
   {
     "id": "canva",
@@ -557,6 +589,14 @@ const TOOLS = [
     "homepage": "https://www.khroma.co"
   },
   {
+    "id": "pixmage",
+    "name": "Pixmage",
+    "category": "design",
+    "pricing": "Paid",
+    "description": "AI image studio for cleanup, generation and video",
+    "homepage": "https://pixmage.org/"
+  },
+  {
     "id": "zapier",
     "name": "Zapier",
     "category": "business",
@@ -611,6 +651,14 @@ const TOOLS = [
     "pricing": "Paid",
     "description": "Team AI agents on one flat fee",
     "homepage": "https://www.gumloop.com"
+  },
+  {
+    "id": "outreach-index",
+    "name": "Outreach Index",
+    "category": "business",
+    "pricing": "Free",
+    "description": "Compare B2B outreach tools with sourced review and pricing research",
+    "homepage": "https://outreach-index.com"
   }
 ];
 // TOOLS:END

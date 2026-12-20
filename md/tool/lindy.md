@@ -71,5 +71,5 @@ Pick Lindy when the work is a stream of human-style requests, triage this inbox,
 ## Also in Business & Automation
 
 - [Gumloop](https://rightool.ai/tool/gumloop): Team AI agents on one flat fee (Paid — No free plan · Pro US$37/mo after a 14-day trial)
+- [Outreach Index](https://rightool.ai/tool/outreach-index): Compare B2B outreach tools with sourced review and pricing research (Free — Free to use)
 - [Zapier](https://rightool.ai/tool/zapier): Connects 7,000+ apps so your tools do the busywork for you (Freemium — Free tier · Starter from $20/mo billed yearly)
-- [Make](https://rightool.ai/tool/make): Visual automation builder with more power per dollar than rivals (Freemium — Free tier · Core from $9/mo)

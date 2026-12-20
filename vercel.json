@@ -2770,6 +2770,124 @@
       ]
     },
     {
+      "source": "/tool/tailoredreels",
+      "headers": [
+        {
+          "key": "Link",
+          "value": "</md/tool/tailoredreels.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\", </sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\""
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/md/tool/tailoredreels.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=300, s-maxage=3600, stale-while-revalidate=86400"
+        },
+        {
+          "key": "Link",
+          "value": "</tool/tailoredreels>; rel=\"canonical\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+        }
+      ]
+    },
+    {
+      "source": "/tool/tailoredreels.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=300, s-maxage=3600, stale-while-revalidate=86400"
+        },
+        {
+          "key": "Link",
+          "value": "</tool/tailoredreels>; rel=\"canonical\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+        }
+      ]
+    },
+    {
+      "source": "/tool/ai-trend-video",
+      "headers": [
+        {
+          "key": "Link",
+          "value": "</md/tool/ai-trend-video.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\", </sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\""
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/md/tool/ai-trend-video.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=300, s-maxage=3600, stale-while-revalidate=86400"
+        },
+        {
+          "key": "Link",
+          "value": "</tool/ai-trend-video>; rel=\"canonical\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+        }
+      ]
+    },
+    {
+      "source": "/tool/ai-trend-video.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=300, s-maxage=3600, stale-while-revalidate=86400"
+        },
+        {
+          "key": "Link",
+          "value": "</tool/ai-trend-video>; rel=\"canonical\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+        }
+      ]
+    },
+    {
       "source": "/tool/elevenlabs",
       "headers": [
         {
@@ -4068,6 +4186,65 @@
       ]
     },
     {
+      "source": "/tool/accuratescribe",
+      "headers": [
+        {
+          "key": "Link",
+          "value": "</md/tool/accuratescribe.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\", </sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\""
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/md/tool/accuratescribe.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=300, s-maxage=3600, stale-while-revalidate=86400"
+        },
+        {
+          "key": "Link",
+          "value": "</tool/accuratescribe>; rel=\"canonical\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+        }
+      ]
+    },
+    {
+      "source": "/tool/accuratescribe.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=300, s-maxage=3600, stale-while-revalidate=86400"
+        },
+        {
+          "key": "Link",
+          "value": "</tool/accuratescribe>; rel=\"canonical\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+        }
+      ]
+    },
+    {
       "source": "/tool/copy-ai",
       "headers": [
         {
@@ -4477,6 +4654,65 @@
         {
           "key": "Link",
           "value": "</tool/taplio>; rel=\"canonical\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+        }
+      ]
+    },
+    {
+      "source": "/tool/content-operator",
+      "headers": [
+        {
+          "key": "Link",
+          "value": "</md/tool/content-operator.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\", </sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\""
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/md/tool/content-operator.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=300, s-maxage=3600, stale-while-revalidate=86400"
+        },
+        {
+          "key": "Link",
+          "value": "</tool/content-operator>; rel=\"canonical\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+        }
+      ]
+    },
+    {
+      "source": "/tool/content-operator.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=300, s-maxage=3600, stale-while-revalidate=86400"
+        },
+        {
+          "key": "Link",
+          "value": "</tool/content-operator>; rel=\"canonical\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
         }
       ]
     },
@@ -4894,6 +5130,65 @@
       ]
     },
     {
+      "source": "/tool/pixmage",
+      "headers": [
+        {
+          "key": "Link",
+          "value": "</md/tool/pixmage.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\", </sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\""
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/md/tool/pixmage.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=300, s-maxage=3600, stale-while-revalidate=86400"
+        },
+        {
+          "key": "Link",
+          "value": "</tool/pixmage>; rel=\"canonical\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+        }
+      ]
+    },
+    {
+      "source": "/tool/pixmage.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=300, s-maxage=3600, stale-while-revalidate=86400"
+        },
+        {
+          "key": "Link",
+          "value": "</tool/pixmage>; rel=\"canonical\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+        }
+      ]
+    },
+    {
       "source": "/tool/zapier",
       "headers": [
         {
@@ -5303,6 +5598,65 @@
         {
           "key": "Link",
           "value": "</tool/gumloop>; rel=\"canonical\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+        }
+      ]
+    },
+    {
+      "source": "/tool/outreach-index",
+      "headers": [
+        {
+          "key": "Link",
+          "value": "</md/tool/outreach-index.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\", </sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\""
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/md/tool/outreach-index.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=300, s-maxage=3600, stale-while-revalidate=86400"
+        },
+        {
+          "key": "Link",
+          "value": "</tool/outreach-index>; rel=\"canonical\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+        }
+      ]
+    },
+    {
+      "source": "/tool/outreach-index.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=300, s-maxage=3600, stale-while-revalidate=86400"
+        },
+        {
+          "key": "Link",
+          "value": "</tool/outreach-index>; rel=\"canonical\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
         }
       ]
     },
@@ -7452,6 +7806,28 @@
       "destination": "/md/tool/kling-ai.md"
     },
     {
+      "source": "/tool/tailoredreels",
+      "has": [
+        {
+          "type": "header",
+          "key": "Accept",
+          "value": ".*text/markdown.*"
+        }
+      ],
+      "destination": "/md/tool/tailoredreels.md"
+    },
+    {
+      "source": "/tool/ai-trend-video",
+      "has": [
+        {
+          "type": "header",
+          "key": "Accept",
+          "value": ".*text/markdown.*"
+        }
+      ],
+      "destination": "/md/tool/ai-trend-video.md"
+    },
+    {
       "source": "/tool/elevenlabs",
       "has": [
         {
@@ -7694,6 +8070,17 @@
       "destination": "/md/tool/read-ai.md"
     },
     {
+      "source": "/tool/accuratescribe",
+      "has": [
+        {
+          "type": "header",
+          "key": "Accept",
+          "value": ".*text/markdown.*"
+        }
+      ],
+      "destination": "/md/tool/accuratescribe.md"
+    },
+    {
       "source": "/tool/copy-ai",
       "has": [
         {
@@ -7769,6 +8156,17 @@
         }
       ],
       "destination": "/md/tool/taplio.md"
+    },
+    {
+      "source": "/tool/content-operator",
+      "has": [
+        {
+          "type": "header",
+          "key": "Accept",
+          "value": ".*text/markdown.*"
+        }
+      ],
+      "destination": "/md/tool/content-operator.md"
     },
     {
       "source": "/tool/canva",
@@ -7848,6 +8246,17 @@
       "destination": "/md/tool/khroma.md"
     },
     {
+      "source": "/tool/pixmage",
+      "has": [
+        {
+          "type": "header",
+          "key": "Accept",
+          "value": ".*text/markdown.*"
+        }
+      ],
+      "destination": "/md/tool/pixmage.md"
+    },
+    {
       "source": "/tool/zapier",
       "has": [
         {
@@ -7923,6 +8332,17 @@
         }
       ],
       "destination": "/md/tool/gumloop.md"
+    },
+    {
+      "source": "/tool/outreach-index",
+      "has": [
+        {
+          "type": "header",
+          "key": "Accept",
+          "value": ".*text/markdown.*"
+        }
+      ],
+      "destination": "/md/tool/outreach-index.md"
     },
     {
       "source": "/roundups",
@@ -8405,6 +8825,14 @@
       "destination": "/md/tool/kling-ai.md"
     },
     {
+      "source": "/tool/tailoredreels.md",
+      "destination": "/md/tool/tailoredreels.md"
+    },
+    {
+      "source": "/tool/ai-trend-video.md",
+      "destination": "/md/tool/ai-trend-video.md"
+    },
+    {
       "source": "/tool/elevenlabs.md",
       "destination": "/md/tool/elevenlabs.md"
     },
@@ -8493,6 +8921,10 @@
       "destination": "/md/tool/read-ai.md"
     },
     {
+      "source": "/tool/accuratescribe.md",
+      "destination": "/md/tool/accuratescribe.md"
+    },
+    {
       "source": "/tool/copy-ai.md",
       "destination": "/md/tool/copy-ai.md"
     },
@@ -8519,6 +8951,10 @@
     {
       "source": "/tool/taplio.md",
       "destination": "/md/tool/taplio.md"
+    },
+    {
+      "source": "/tool/content-operator.md",
+      "destination": "/md/tool/content-operator.md"
     },
     {
       "source": "/tool/canva.md",
@@ -8549,6 +8985,10 @@
       "destination": "/md/tool/khroma.md"
     },
     {
+      "source": "/tool/pixmage.md",
+      "destination": "/md/tool/pixmage.md"
+    },
+    {
       "source": "/tool/zapier.md",
       "destination": "/md/tool/zapier.md"
     },
@@ -8575,6 +9015,10 @@
     {
       "source": "/tool/gumloop.md",
       "destination": "/md/tool/gumloop.md"
+    },
+    {
+      "source": "/tool/outreach-index.md",
+      "destination": "/md/tool/outreach-index.md"
     },
     {
       "source": "/roundups.md",
@@ -8861,6 +9305,14 @@
       "destination": "/pages/tool/kling-ai.html"
     },
     {
+      "source": "/tool/tailoredreels",
+      "destination": "/pages/tool/tailoredreels.html"
+    },
+    {
+      "source": "/tool/ai-trend-video",
+      "destination": "/pages/tool/ai-trend-video.html"
+    },
+    {
       "source": "/tool/elevenlabs",
       "destination": "/pages/tool/elevenlabs.html"
     },
@@ -8949,6 +9401,10 @@
       "destination": "/pages/tool/read-ai.html"
     },
     {
+      "source": "/tool/accuratescribe",
+      "destination": "/pages/tool/accuratescribe.html"
+    },
+    {
       "source": "/tool/copy-ai",
       "destination": "/pages/tool/copy-ai.html"
     },
@@ -8975,6 +9431,10 @@
     {
       "source": "/tool/taplio",
       "destination": "/pages/tool/taplio.html"
+    },
+    {
+      "source": "/tool/content-operator",
+      "destination": "/pages/tool/content-operator.html"
     },
     {
       "source": "/tool/canva",
@@ -9005,6 +9465,10 @@
       "destination": "/pages/tool/khroma.html"
     },
     {
+      "source": "/tool/pixmage",
+      "destination": "/pages/tool/pixmage.html"
+    },
+    {
       "source": "/tool/zapier",
       "destination": "/pages/tool/zapier.html"
     },
@@ -9031,6 +9495,10 @@
     {
       "source": "/tool/gumloop",
       "destination": "/pages/tool/gumloop.html"
+    },
+    {
+      "source": "/tool/outreach-index",
+      "destination": "/pages/tool/outreach-index.html"
     },
     {
       "source": "/roundups",

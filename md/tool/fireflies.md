@@ -2,7 +2,7 @@
 title: "What Is Fireflies.ai Best For? Pricing, Pros & Cons | RighTool.ai"
 canonical: https://rightool.ai/tool/fireflies
 markdown: https://rightool.ai/md/tool/fireflies.md
-lastmod: 2026-12-14
+lastmod: 2026-12-19
 description: "What is Fireflies.ai best for? Sales and customer teams that live in their CRM. AI meeting notetaker that plugs notes straight into your CRM. Pricing: Freemium — Free tier · Pro from $10/mo billed yearly."
 ---
 

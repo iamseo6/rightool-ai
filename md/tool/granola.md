@@ -72,4 +72,4 @@ Pick Granola when you take your own notes anyway and want them fleshed out witho
 
 - [Fathom](https://rightool.ai/tool/fathom): Free AI meeting recorder and summarizer (Freemium — Free for individuals · Premium US$16/user/mo billed yearly)
 - [Read AI](https://rightool.ai/tool/read-ai): Meeting reports, coach and enterprise search (Freemium — Free 5 transcripts/mo · Pro US$15/user/mo billed yearly)
-- [Notion AI](https://rightool.ai/tool/notion-ai): AI that searches, summarises and drafts across your Notion workspace (Paid — Included in Business plans · add-on on lower tiers)
+- [AccurateScribe.ai](https://rightool.ai/tool/accuratescribe): AI transcription for meetings, interviews and lectures (Freemium — Free partial-transcript trial · paid plans)

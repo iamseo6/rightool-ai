@@ -2,7 +2,7 @@
 title: "What Is Replit Best For? Pricing, Pros & Cons | RighTool.ai"
 canonical: https://rightool.ai/tool/replit
 markdown: https://rightool.ai/md/tool/replit.md
-lastmod: 2026-12-14
+lastmod: 2026-12-19
 description: "What is Replit best for? Founders and tinkerers going from idea to a live app fast. Describe an app and watch it get built and deployed in your browser. Pricing: Freemium — Free tier · Core from $20/mo billed yearly."
 ---
 

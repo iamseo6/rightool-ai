@@ -71,5 +71,5 @@ Pick Kling when you want to start making publishable clips this week without a l
 ## Also in Video
 
 - [Runway](https://rightool.ai/tool/runway): Professional AI video generation and editing suite (Freemium — Free credits · Standard from $12/mo billed yearly)
-- [Descript](https://rightool.ai/tool/descript): Edit video and audio by editing the transcript (Freemium — Free tier · paid plans add transcription hours and AI tools)
-- [Opus Clip](https://rightool.ai/tool/opus-clip): Turns long videos into captioned short clips automatically (Freemium — Free tier · Pro unlocks more minutes and removes watermark)
+- [TailoredReels](https://rightool.ai/tool/tailoredreels): AI creative studio for images, video, avatars and reels (Freemium — 100 free credits, no card · plans from $12/month)
+- [AI Trend Video](https://rightool.ai/tool/ai-trend-video): Turn a photo into short AI trend videos, no prompt needed (Paid — Packs from $9.99 · 10 credits Standard, 20 HD)

@@ -1,15 +1,15 @@
 ---
-title: "Which AI Tool Do You Need? — 75 Curated Tools by Job | RighTool.ai"
+title: "Which AI Tool Do You Need? — 81 Curated Tools by Job | RighTool.ai"
 canonical: https://rightool.ai/directory
 markdown: https://rightool.ai/md/directory.md
-lastmod: 2026-12-14
+lastmod: 2026-12-19
 ---
 
 # Which AI tool do you need?
 
 Canonical: https://rightool.ai/directory · Markdown: https://rightool.ai/md/directory.md
 
-Every tool we list, in one place — 75 curated AI tools across 10 categories. Check the real pricing model before you click out. Rankings are editorial, never paid.
+Every tool we list, in one place — 81 curated AI tools across 10 categories. Check the real pricing model before you click out. Rankings are editorial, never paid.
 
 ## [Chatbots & Assistants](https://rightool.ai/category/chatbots) — Ask, brainstorm, reason
 
@@ -62,6 +62,8 @@ Every tool we list, in one place — 75 curated AI tools across 10 categories. C
 | [Pika](https://rightool.ai/tool/pika) | Video | Short AI clips from many models on one credit balance | Freemium — Free credit packs · Starter US$8/mo billed yearly |
 | [Luma (formerly Dream Machine)](https://rightool.ai/tool/luma-dream-machine) | Video | Ray video models in an agent-assisted creative workspace | Paid — No free plan listed · Plus US$25/mo billed yearly |
 | [Kling AI](https://rightool.ai/tool/kling-ai) | Video | Low entry price for capable video and image generation | Freemium — Free Basic · Standard renews at US$8.80/mo |
+| [TailoredReels](https://rightool.ai/tool/tailoredreels) | Video | AI creative studio for images, video, avatars and reels | Freemium — 100 free credits, no card · plans from $12/month |
+| [AI Trend Video](https://rightool.ai/tool/ai-trend-video) | Video | Turn a photo into short AI trend videos, no prompt needed | Paid — Packs from $9.99 · 10 credits Standard, 20 HD |
 
 ## [Audio & Voice](https://rightool.ai/category/audio) — Voices, music, sound
 
@@ -99,6 +101,7 @@ Every tool we list, in one place — 75 curated AI tools across 10 categories. C
 | [Granola](https://rightool.ai/tool/granola) | Productivity | Bot-free AI notepad for meetings | Freemium — Free Basic · Business US$14/user/mo |
 | [Fathom](https://rightool.ai/tool/fathom) | Productivity | Free AI meeting recorder and summarizer | Freemium — Free for individuals · Premium US$16/user/mo billed yearly |
 | [Read AI](https://rightool.ai/tool/read-ai) | Productivity | Meeting reports, coach and enterprise search | Freemium — Free 5 transcripts/mo · Pro US$15/user/mo billed yearly |
+| [AccurateScribe.ai](https://rightool.ai/tool/accuratescribe) | Productivity | AI transcription for meetings, interviews and lectures | Freemium — Free partial-transcript trial · paid plans |
 
 ## [Marketing](https://rightool.ai/category/marketing) — Copy, ads, SEO
 
@@ -111,6 +114,7 @@ Every tool we list, in one place — 75 curated AI tools across 10 categories. C
 | [Semrush](https://rightool.ai/tool/semrush) | Marketing | SEO and AI-search visibility platform | Freemium — Limited free account · SEO plans from about US$139.95/mo |
 | [Predis.ai](https://rightool.ai/tool/predis-ai) | Marketing | AI ads and social content by brand | Paid — No free plan · Core US$19/mo billed yearly; 3-day trial |
 | [Taplio](https://rightool.ai/tool/taplio) | Marketing | LinkedIn writing, scheduling and analytics | Paid — No free plan · AI writer from US$49/mo billed annually |
+| [Content Operator](https://rightool.ai/tool/content-operator) | Marketing | Local-first Windows workspace for social drafts from one source | Freemium — Free 14-day beta · bring your own OpenAI API key |
 
 ## [Design](https://rightool.ai/category/design) — Interfaces, logos, sites
 
@@ -123,6 +127,7 @@ Every tool we list, in one place — 75 curated AI tools across 10 categories. C
 | [Uizard](https://rightool.ai/tool/uizard) | Design | Prompt, screenshot or sketch to UI mockup | Freemium — Free 2 projects · Pro US$12/creator/mo billed yearly |
 | [Relume](https://rightool.ai/tool/relume) | Design | AI website builder with sitemap-to-site flow | Freemium — Free on a Relume address · Launch US$12/site/mo billed yearly |
 | [Khroma](https://rightool.ai/tool/khroma) | Design | Colour palettes trained on your taste | Free — Free in the browser · no paid plan listed |
+| [Pixmage](https://rightool.ai/tool/pixmage) | Design | AI image studio for cleanup, generation and video | Paid — Paid credits · two free cleanup runs |
 
 ## [Business & Automation](https://rightool.ai/category/business) — Workflows, CRM, ops
 
@@ -135,3 +140,4 @@ Every tool we list, in one place — 75 curated AI tools across 10 categories. C
 | [n8n](https://rightool.ai/tool/n8n) | Business & Automation | Workflow automation you can self-host | Freemium — Free self-hosted Community · Cloud from €20/mo billed annually |
 | [Lindy](https://rightool.ai/tool/lindy) | Business & Automation | AI teammate for inbox, meetings and routines | Paid — Paid by credits · Plus US$29.99/user/mo on pricing page |
 | [Gumloop](https://rightool.ai/tool/gumloop) | Business & Automation | Team AI agents on one flat fee | Paid — No free plan · Pro US$37/mo after a 14-day trial |
+| [Outreach Index](https://rightool.ai/tool/outreach-index) | Business & Automation | Compare B2B outreach tools with sourced review and pricing research | Free — Free to use |

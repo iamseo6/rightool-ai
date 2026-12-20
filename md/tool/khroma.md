@@ -71,5 +71,5 @@ Pick Khroma at the start of a branding or redesign project when you know the fee
 ## Also in Design
 
 - [Canva](https://rightool.ai/tool/canva): Design for everyone, now with a full AI studio built in (Freemium — Free tier · Pro from $13/mo)
+- [Pixmage](https://rightool.ai/tool/pixmage): AI image studio for cleanup, generation and video (Paid — Paid credits · two free cleanup runs)
 - [Figma](https://rightool.ai/tool/figma): The standard for UI design, adding AI prototyping with Figma Make (Freemium — Free starter · per-seat pricing for pro teams)
-- [Framer](https://rightool.ai/tool/framer): Design and publish real websites — with AI to start the page (Freemium — Free tier · paid per-site plans for custom domains)

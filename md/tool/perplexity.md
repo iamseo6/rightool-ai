@@ -2,7 +2,7 @@
 title: "What Is Perplexity Best For? Pricing, Pros & Cons | RighTool.ai"
 canonical: https://rightool.ai/tool/perplexity
 markdown: https://rightool.ai/md/tool/perplexity.md
-lastmod: 2026-12-14
+lastmod: 2026-12-19
 description: "What is Perplexity best for? Research, fact-checking and any question where you need to see the sources. An answer engine that searches the live web and cites its sources. Pricing: Freemium — Free tier · Pro from $20/mo."
 ---
 

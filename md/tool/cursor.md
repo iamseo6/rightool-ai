@@ -2,7 +2,7 @@
 title: "What Is Cursor Best For? Pricing, Pros & Cons | RighTool.ai"
 canonical: https://rightool.ai/tool/cursor
 markdown: https://rightool.ai/md/tool/cursor.md
-lastmod: 2026-12-14
+lastmod: 2026-12-19
 description: "What is Cursor best for? Developers who want an agent that understands and edits the whole project. AI-first code editor that edits whole features, not just lines. Pricing: Freemium — Free tier · Pro from $20/mo."
 ---
 

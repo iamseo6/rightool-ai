@@ -2,7 +2,7 @@
 title: "What Is Looka Best For? Pricing, Pros & Cons | RighTool.ai"
 canonical: https://rightool.ai/tool/looka
 markdown: https://rightool.ai/md/tool/looka.md
-lastmod: 2026-12-14
+lastmod: 2026-12-19
 description: "What is Looka best for? New businesses that need a logo and basic brand kit fast. AI logo maker that hands you a full brand kit. Pricing: Freemium — Free to generate · pay to download your logo files."
 ---
 

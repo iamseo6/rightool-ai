@@ -2,7 +2,7 @@
 title: "What Is Figma Best For? Pricing, Pros & Cons | RighTool.ai"
 canonical: https://rightool.ai/tool/figma
 markdown: https://rightool.ai/md/tool/figma.md
-lastmod: 2026-12-14
+lastmod: 2026-12-19
 description: "What is Figma best for? Product and UX teams designing apps and websites collaboratively. The standard for UI design, adding AI prototyping with Figma Make. Pricing: Freemium — Free starter · per-seat pricing for pro teams."
 ---
 

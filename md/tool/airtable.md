@@ -2,7 +2,7 @@
 title: "What Is Airtable Best For? Pricing, Pros & Cons | RighTool.ai"
 canonical: https://rightool.ai/tool/airtable
 markdown: https://rightool.ai/md/tool/airtable.md
-lastmod: 2026-12-14
+lastmod: 2026-12-19
 description: "What is Airtable best for? Teams running trackers and lightweight operations that outgrew spreadsheets. Spreadsheet-database hybrid for running operations, now with AI fields. Pricing: Freemium — Free tier · Team from $20/user/mo billed yearly."
 ---
 

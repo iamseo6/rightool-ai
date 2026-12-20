@@ -2,7 +2,7 @@
 title: "What Is Descript Best For? Pricing, Pros & Cons | RighTool.ai"
 canonical: https://rightool.ai/tool/descript
 markdown: https://rightool.ai/md/tool/descript.md
-lastmod: 2026-12-14
+lastmod: 2026-12-19
 description: "What is Descript best for? Podcasters, YouTubers and anyone who edits talking-head video. Edit video and audio by editing the transcript. Pricing: Freemium — Free tier · paid plans add transcription hours and AI tools."
 ---
 

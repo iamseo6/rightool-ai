@@ -2,7 +2,7 @@
 title: "What Is Grammarly Best For? Pricing, Pros & Cons | RighTool.ai"
 canonical: https://rightool.ai/tool/grammarly
 markdown: https://rightool.ai/md/tool/grammarly.md
-lastmod: 2026-12-14
+lastmod: 2026-12-19
 description: "What is Grammarly best for? Anyone whose writing is read by customers, clients or a boss. Writing assistant that checks grammar, clarity and tone everywhere you type. Pricing: Freemium — Free tier · Pro from $12/mo billed yearly."
 ---
 

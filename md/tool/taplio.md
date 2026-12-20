@@ -71,5 +71,5 @@ Pick Taplio when LinkedIn is a real pipeline channel and you will post several t
 ## Also in Marketing
 
 - [Predis.ai](https://rightool.ai/tool/predis-ai): AI ads and social content by brand (Paid — No free plan · Core US$19/mo billed yearly; 3-day trial)
+- [Content Operator](https://rightool.ai/tool/content-operator): Local-first Windows workspace for social drafts from one source (Freemium — Free 14-day beta · bring your own OpenAI API key)
 - [Copy.ai](https://rightool.ai/tool/copy-ai): Go-to-market AI: workflows that automate sales and marketing busywork (Freemium — Free tier · paid plans scale with workflow credits)
-- [AdCreative.ai](https://rightool.ai/tool/adcreative): Generate conversion-focused ad creatives in bulk (Paid — Paid plans · free trial available)

@@ -2,7 +2,7 @@
 title: "What Is Surfer SEO Best For? Pricing, Pros & Cons | RighTool.ai"
 canonical: https://rightool.ai/tool/surfer
 markdown: https://rightool.ai/md/tool/surfer.md
-lastmod: 2026-12-14
+lastmod: 2026-12-19
 description: "What is Surfer SEO best for? Content teams writing articles that need to rank, not just exist. SEO content editor that tells you exactly what a ranking page needs. Pricing: Paid — Paid plans · priced per content editor credits."
 ---
 

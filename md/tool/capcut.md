@@ -2,7 +2,7 @@
 title: "What Is CapCut Best For? Pricing, Pros & Cons | RighTool.ai"
 canonical: https://rightool.ai/tool/capcut
 markdown: https://rightool.ai/md/tool/capcut.md
-lastmod: 2026-12-14
+lastmod: 2026-12-19
 description: "What is CapCut best for? Short-form creators who want a capable free editor on any device. Free, friendly video editor with strong AI captions and cleanup tools. Pricing: Freemium — Free editor · Pro adds effects, storage and AI extras."
 ---
 

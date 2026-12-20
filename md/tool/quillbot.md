@@ -2,7 +2,7 @@
 title: "What Is QuillBot Best For? Pricing, Pros & Cons | RighTool.ai"
 canonical: https://rightool.ai/tool/quillbot
 markdown: https://rightool.ai/md/tool/quillbot.md
-lastmod: 2026-12-14
+lastmod: 2026-12-19
 description: "What is QuillBot best for? Rewording drafts, tightening sentences and summarising source material. Paraphrasing and rewriting tool loved by students and ESL writers. Pricing: Freemium — Free tier · Premium unlocks all modes and longer inputs."
 ---
 

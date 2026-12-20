@@ -2,7 +2,7 @@
 title: "What Is Stable Diffusion Best For? Pricing, Pros & Cons | RighTool.ai"
 canonical: https://rightool.ai/tool/stable-diffusion
 markdown: https://rightool.ai/md/tool/stable-diffusion.md
-lastmod: 2026-12-14
+lastmod: 2026-12-19
 description: "What is Stable Diffusion best for? Technical users who want free, private, fully customisable image generation. Free, open-source image generation you can run on your own computer. Pricing: Free — Open source · free to run locally."
 ---
 

@@ -2,7 +2,7 @@
 title: "What Is Opus Clip Best For? Pricing, Pros & Cons | RighTool.ai"
 canonical: https://rightool.ai/tool/opus-clip
 markdown: https://rightool.ai/md/tool/opus-clip.md
-lastmod: 2026-12-14
+lastmod: 2026-12-19
 description: "What is Opus Clip best for? Repurposing podcasts, webinars and streams into TikToks, Reels and Shorts. Turns long videos into captioned short clips automatically. Pricing: Freemium — Free tier · Pro unlocks more minutes and removes watermark."
 ---
 

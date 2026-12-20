@@ -2,7 +2,7 @@
 title: "What Is Copy.ai Best For? Pricing, Pros & Cons | RighTool.ai"
 canonical: https://rightool.ai/tool/copy-ai
 markdown: https://rightool.ai/md/tool/copy-ai.md
-lastmod: 2026-12-14
+lastmod: 2026-12-19
 description: "What is Copy.ai best for? Sales and marketing teams automating prospecting and content workflows. Go-to-market AI: workflows that automate sales and marketing busywork. Pricing: Freemium — Free tier · paid plans scale with workflow credits."
 ---
 
