@@ -49,6 +49,10 @@ Cursor's codebase-wide agent edits go further; Copilot's completions still need 
 
 Compare it directly: [Cursor](https://rightool.ai/tool/cursor) · [Coding category](https://rightool.ai/category/coding)
 
+## User reviews
+
+No reviews yet — GitHub Copilot has not been reviewed by RighTool readers. Reviews are moderated, real first-hand experiences only; rate it on the [tool page](https://rightool.ai/tool/github-copilot#reviews).
+
 ## GitHub Copilot — quick answers
 
 ### What is GitHub Copilot best for?

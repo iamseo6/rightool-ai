@@ -50,6 +50,10 @@ ChatGPT is a general assistant for your team; MC Helper is a customer-facing rec
 
 Compare it directly: [ChatGPT](https://rightool.ai/tool/chatgpt) · [Chatbots & Assistants category](https://rightool.ai/category/chatbots)
 
+## User reviews
+
+No reviews yet — MC Helper AI Receptionist has not been reviewed by RighTool readers. Reviews are moderated, real first-hand experiences only; rate it on the [tool page](https://rightool.ai/tool/mc-helper#reviews).
+
 ## MC Helper AI Receptionist — quick answers
 
 ### What is MC Helper AI Receptionist best for?

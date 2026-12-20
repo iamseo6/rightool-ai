@@ -50,6 +50,10 @@ Stable Diffusion centres on open models you run yourself; FLUX's catch is that h
 
 Compare it directly: [Stable Diffusion](https://rightool.ai/tool/stable-diffusion) · [Image Generation category](https://rightool.ai/category/image)
 
+## User reviews
+
+No reviews yet — FLUX (Black Forest Labs) has not been reviewed by RighTool readers. Reviews are moderated, real first-hand experiences only; rate it on the [tool page](https://rightool.ai/tool/flux#reviews).
+
 ## FLUX (Black Forest Labs) — quick answers
 
 ### What is FLUX (Black Forest Labs) best for?

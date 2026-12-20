@@ -50,6 +50,10 @@ Descript edits audio and video by transcript; Auphonic's catch is that it finish
 
 Compare it directly: [Descript](https://rightool.ai/tool/descript) · [Audio & Voice category](https://rightool.ai/category/audio)
 
+## User reviews
+
+No reviews yet — Auphonic has not been reviewed by RighTool readers. Reviews are moderated, real first-hand experiences only; rate it on the [tool page](https://rightool.ai/tool/auphonic#reviews).
+
 ## Auphonic — quick answers
 
 ### What is Auphonic best for?

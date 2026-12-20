@@ -49,6 +49,10 @@ Writesonic undercuts it for SEO articles on a budget; Jasper is expensive for so
 
 Compare it directly: [Writesonic](https://rightool.ai/tool/writesonic) · [Writing category](https://rightool.ai/category/writing)
 
+## User reviews
+
+No reviews yet — Jasper has not been reviewed by RighTool readers. Reviews are moderated, real first-hand experiences only; rate it on the [tool page](https://rightool.ai/tool/jasper#reviews).
+
 ## Jasper — quick answers
 
 ### What is Jasper best for?

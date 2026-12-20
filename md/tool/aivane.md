@@ -51,6 +51,10 @@ Make connects apps through integrations; AIVane works through the website or app
 
 Compare it directly: [Make](https://rightool.ai/tool/make) · [Business & Automation category](https://rightool.ai/category/business)
 
+## User reviews
+
+No reviews yet — AIVane has not been reviewed by RighTool readers. Reviews are moderated, real first-hand experiences only; rate it on the [tool page](https://rightool.ai/tool/aivane#reviews).
+
 ## AIVane — quick answers
 
 ### What is AIVane best for?

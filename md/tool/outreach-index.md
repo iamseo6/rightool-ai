@@ -50,6 +50,10 @@ HubSpot runs your pipeline and campaigns; Outreach Index is independent comparis
 
 Compare it directly: [HubSpot](https://rightool.ai/tool/hubspot) · [Business & Automation category](https://rightool.ai/category/business)
 
+## User reviews
+
+No reviews yet — Outreach Index has not been reviewed by RighTool readers. Reviews are moderated, real first-hand experiences only; rate it on the [tool page](https://rightool.ai/tool/outreach-index#reviews).
+
 ## Outreach Index — quick answers
 
 ### What is Outreach Index best for?

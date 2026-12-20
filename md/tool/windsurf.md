@@ -49,6 +49,10 @@ Cursor has the larger community and plugin ecosystem; Windsurf's indexing of ver
 
 Compare it directly: [Cursor](https://rightool.ai/tool/cursor) · [Coding category](https://rightool.ai/category/coding)
 
+## User reviews
+
+No reviews yet — Windsurf has not been reviewed by RighTool readers. Reviews are moderated, real first-hand experiences only; rate it on the [tool page](https://rightool.ai/tool/windsurf#reviews).
+
 ## Windsurf — quick answers
 
 ### What is Windsurf best for?

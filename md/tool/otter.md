@@ -49,6 +49,10 @@ Fireflies wins when notes must flow into a CRM; Otter's visible bot bothers some
 
 Compare it directly: [Fireflies.ai](https://rightool.ai/tool/fireflies) · [Productivity category](https://rightool.ai/category/productivity)
 
+## User reviews
+
+No reviews yet — Otter.ai has not been reviewed by RighTool readers. Reviews are moderated, real first-hand experiences only; rate it on the [tool page](https://rightool.ai/tool/otter#reviews).
+
 ## Otter.ai — quick answers
 
 ### What is Otter.ai best for?

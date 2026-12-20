@@ -104,9 +104,11 @@ const HANDLED = new Set(['app', 'footCats', 'dirGrid', 'dirCount', 'catChips',
   'priceChips', 'dirEmpty', 'dirQ', 'dirSponsored', 'fTier',
   // Submit-form attribution hidden fields: values are per-visitor, set
   // client-side at runtime; prerender ships them empty on purpose.
-  'fReferrer', 'fLanding', 'fUtmSource', 'fUtmMedium', 'fUtmCampaign']);
+  'fReferrer', 'fLanding', 'fUtmSource', 'fUtmMedium', 'fUtmCampaign',
+  // Review-form attribution hidden fields: same per-visitor treatment.
+  'rReferrer', 'rLanding', 'rUtmSource', 'rUtmMedium', 'rUtmCampaign']);
 const LISTENER_ONLY = new Set(['mobileNav', 'burger', 'heroSearch', 'heroQ',
-  'newsForm', 'dirSort', 'submitForm', 'contactForm', 'cCopy', 'cDownload']);
+  'newsForm', 'dirSort', 'submitForm', 'contactForm', 'cCopy', 'cDownload', 'reviewForm']);
 
 function renderRoute(route) {
   const registry = new Map();

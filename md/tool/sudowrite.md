@@ -50,6 +50,10 @@ ProWritingAid analyses prose you have written; Sudowrite's catch is that it is a
 
 Compare it directly: [ProWritingAid](https://rightool.ai/tool/prowritingaid) · [Writing category](https://rightool.ai/category/writing)
 
+## User reviews
+
+No reviews yet — Sudowrite has not been reviewed by RighTool readers. Reviews are moderated, real first-hand experiences only; rate it on the [tool page](https://rightool.ai/tool/sudowrite#reviews).
+
 ## Sudowrite — quick answers
 
 ### What is Sudowrite best for?

@@ -49,6 +49,10 @@ Writesonic drafts the article for you at lower cost; following Surfer's score bl
 
 Compare it directly: [Writesonic](https://rightool.ai/tool/writesonic) · [Marketing category](https://rightool.ai/category/marketing)
 
+## User reviews
+
+No reviews yet — Surfer SEO has not been reviewed by RighTool readers. Reviews are moderated, real first-hand experiences only; rate it on the [tool page](https://rightool.ai/tool/surfer#reviews).
+
 ## Surfer SEO — quick answers
 
 ### What is Surfer SEO best for?

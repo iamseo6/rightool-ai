@@ -50,6 +50,10 @@ Fireflies is the nearest alternative in the catalogue and is a familiar bot-base
 
 Compare it directly: [Fireflies.ai](https://rightool.ai/tool/fireflies) · [Productivity category](https://rightool.ai/category/productivity)
 
+## User reviews
+
+No reviews yet — Read AI has not been reviewed by RighTool readers. Reviews are moderated, real first-hand experiences only; rate it on the [tool page](https://rightool.ai/tool/read-ai#reviews).
+
 ## Read AI — quick answers
 
 ### What is Read AI best for?

@@ -50,6 +50,10 @@ Kling AI starts far cheaper with a free tier; Luma's catch is a premium entry pr
 
 Compare it directly: [Kling AI](https://rightool.ai/tool/kling-ai) · [Video category](https://rightool.ai/category/video)
 
+## User reviews
+
+No reviews yet — Luma (formerly Dream Machine) has not been reviewed by RighTool readers. Reviews are moderated, real first-hand experiences only; rate it on the [tool page](https://rightool.ai/tool/luma-dream-machine#reviews).
+
 ## Luma (formerly Dream Machine) — quick answers
 
 ### What is Luma (formerly Dream Machine) best for?

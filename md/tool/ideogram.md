@@ -49,6 +49,10 @@ Midjourney still leads on fine photographic and artistic detail; Ideogram's free
 
 Compare it directly: [Midjourney](https://rightool.ai/tool/midjourney) · [Image Generation category](https://rightool.ai/category/image)
 
+## User reviews
+
+No reviews yet — Ideogram has not been reviewed by RighTool readers. Reviews are moderated, real first-hand experiences only; rate it on the [tool page](https://rightool.ai/tool/ideogram#reviews).
+
 ## Ideogram — quick answers
 
 ### What is Ideogram best for?

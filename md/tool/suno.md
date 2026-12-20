@@ -49,6 +49,10 @@ Udio offers richer audio and more remix/extend control; Suno gives limited contr
 
 Compare it directly: [Udio](https://rightool.ai/tool/udio) · [Audio & Voice category](https://rightool.ai/category/audio)
 
+## User reviews
+
+No reviews yet — Suno has not been reviewed by RighTool readers. Reviews are moderated, real first-hand experiences only; rate it on the [tool page](https://rightool.ai/tool/suno#reviews).
+
 ## Suno — quick answers
 
 ### What is Suno best for?

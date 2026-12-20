@@ -50,6 +50,10 @@ Ideogram is known for text in images; Recraft's catch is credit metering in exch
 
 Compare it directly: [Ideogram](https://rightool.ai/tool/ideogram) · [Image Generation category](https://rightool.ai/category/image)
 
+## User reviews
+
+No reviews yet — Recraft has not been reviewed by RighTool readers. Reviews are moderated, real first-hand experiences only; rate it on the [tool page](https://rightool.ai/tool/recraft#reviews).
+
 ## Recraft — quick answers
 
 ### What is Recraft best for?

@@ -49,6 +49,10 @@ Jasper is stronger for on-brand copy volume; Copy.ai's full platform pricing jum
 
 Compare it directly: [Jasper](https://rightool.ai/tool/jasper) · [Marketing category](https://rightool.ai/category/marketing)
 
+## User reviews
+
+No reviews yet — Copy.ai has not been reviewed by RighTool readers. Reviews are moderated, real first-hand experiences only; rate it on the [tool page](https://rightool.ai/tool/copy-ai#reviews).
+
 ## Copy.ai — quick answers
 
 ### What is Copy.ai best for?

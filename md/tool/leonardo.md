@@ -49,6 +49,10 @@ Midjourney's single-image quality is more consistent; Leonardo's token system ta
 
 Compare it directly: [Midjourney](https://rightool.ai/tool/midjourney) · [Image Generation category](https://rightool.ai/category/image)
 
+## User reviews
+
+No reviews yet — Leonardo AI has not been reviewed by RighTool readers. Reviews are moderated, real first-hand experiences only; rate it on the [tool page](https://rightool.ai/tool/leonardo#reviews).
+
 ## Leonardo AI — quick answers
 
 ### What is Leonardo AI best for?

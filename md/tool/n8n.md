@@ -50,6 +50,10 @@ Make is the nearest alternative and is friendlier visually for non-developers; t
 
 Compare it directly: [Make](https://rightool.ai/tool/make) · [Business & Automation category](https://rightool.ai/category/business)
 
+## User reviews
+
+No reviews yet — n8n has not been reviewed by RighTool readers. Reviews are moderated, real first-hand experiences only; rate it on the [tool page](https://rightool.ai/tool/n8n#reviews).
+
 ## n8n — quick answers
 
 ### What is n8n best for?

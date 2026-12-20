@@ -50,6 +50,10 @@ Canva is a full design suite; Pixmage is a focused cleanup and generation studio
 
 Compare it directly: [Canva](https://rightool.ai/tool/canva) · [Design category](https://rightool.ai/category/design)
 
+## User reviews
+
+No reviews yet — Pixmage has not been reviewed by RighTool readers. Reviews are moderated, real first-hand experiences only; rate it on the [tool page](https://rightool.ai/tool/pixmage#reviews).
+
 ## Pixmage — quick answers
 
 ### What is Pixmage best for?

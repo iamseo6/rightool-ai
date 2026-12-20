@@ -895,6 +895,7 @@ function publicTool(t) {
     description: t.description, homepage: t.homepage,
     listingTier: t.listingTier || 'free',
     paidPlacement: (t.listingTier && t.listingTier !== 'free') || false,
+    ...(t.userReviewCount ? { userRating: t.userRating, userReviewCount: t.userReviewCount } : {}),
     url: 'https://rightool.ai/tool/' + t.id,
   };
 }

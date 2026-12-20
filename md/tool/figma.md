@@ -49,6 +49,10 @@ Canva is faster for general marketing design by non-designers; Figma's full seat
 
 Compare it directly: [Canva](https://rightool.ai/tool/canva) · [Design category](https://rightool.ai/category/design)
 
+## User reviews
+
+No reviews yet — Figma has not been reviewed by RighTool readers. Reviews are moderated, real first-hand experiences only; rate it on the [tool page](https://rightool.ai/tool/figma#reviews).
+
 ## Figma — quick answers
 
 ### What is Figma best for?

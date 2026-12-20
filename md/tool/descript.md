@@ -49,6 +49,10 @@ CapCut is the freer, faster short-form editor; Descript's browser editor can str
 
 Compare it directly: [CapCut](https://rightool.ai/tool/capcut) · [Video category](https://rightool.ai/category/video)
 
+## User reviews
+
+No reviews yet — Descript has not been reviewed by RighTool readers. Reviews are moderated, real first-hand experiences only; rate it on the [tool page](https://rightool.ai/tool/descript#reviews).
+
 ## Descript — quick answers
 
 ### What is Descript best for?

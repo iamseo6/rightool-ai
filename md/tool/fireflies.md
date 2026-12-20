@@ -49,6 +49,10 @@ Otter is the cleaner default for searchable transcripts; Fireflies caps transcri
 
 Compare it directly: [Otter.ai](https://rightool.ai/tool/otter) · [Productivity category](https://rightool.ai/category/productivity)
 
+## User reviews
+
+No reviews yet — Fireflies.ai has not been reviewed by RighTool readers. Reviews are moderated, real first-hand experiences only; rate it on the [tool page](https://rightool.ai/tool/fireflies#reviews).
+
 ## Fireflies.ai — quick answers
 
 ### What is Fireflies.ai best for?

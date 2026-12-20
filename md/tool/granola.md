@@ -50,6 +50,10 @@ Fathom is the nearest alternative and gives unlimited free recordings with clips
 
 Compare it directly: [Fathom](https://rightool.ai/tool/fathom) · [Productivity category](https://rightool.ai/category/productivity)
 
+## User reviews
+
+No reviews yet — Granola has not been reviewed by RighTool readers. Reviews are moderated, real first-hand experiences only; rate it on the [tool page](https://rightool.ai/tool/granola#reviews).
+
 ## Granola — quick answers
 
 ### What is Granola best for?

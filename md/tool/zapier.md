@@ -49,6 +49,10 @@ Make is far cheaper per operation and clearer for complex logic; Zapier's task p
 
 Compare it directly: [Make](https://rightool.ai/tool/make) · [Business & Automation category](https://rightool.ai/category/business)
 
+## User reviews
+
+No reviews yet — Zapier has not been reviewed by RighTool readers. Reviews are moderated, real first-hand experiences only; rate it on the [tool page](https://rightool.ai/tool/zapier#reviews).
+
 ## Zapier — quick answers
 
 ### What is Zapier best for?

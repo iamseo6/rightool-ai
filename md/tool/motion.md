@@ -49,6 +49,10 @@ Notion AI organises knowledge; Motion only works if you commit to its system, an
 
 Compare it directly: [Notion AI](https://rightool.ai/tool/notion-ai) · [Productivity category](https://rightool.ai/category/productivity)
 
+## User reviews
+
+No reviews yet — Motion has not been reviewed by RighTool readers. Reviews are moderated, real first-hand experiences only; rate it on the [tool page](https://rightool.ai/tool/motion#reviews).
+
 ## Motion — quick answers
 
 ### What is Motion best for?

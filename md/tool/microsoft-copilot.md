@@ -49,6 +49,10 @@ ChatGPT itself can feel a step ahead on raw quality; Copilot's full value also n
 
 Compare it directly: [ChatGPT](https://rightool.ai/tool/chatgpt) · [Chatbots & Assistants category](https://rightool.ai/category/chatbots)
 
+## User reviews
+
+No reviews yet — Microsoft Copilot has not been reviewed by RighTool readers. Reviews are moderated, real first-hand experiences only; rate it on the [tool page](https://rightool.ai/tool/microsoft-copilot#reviews).
+
 ## Microsoft Copilot — quick answers
 
 ### What is Microsoft Copilot best for?

@@ -50,6 +50,10 @@ ChatGPT is the cleaner standalone assistant; Grok's catch is that its best value
 
 Compare it directly: [ChatGPT](https://rightool.ai/tool/chatgpt) · [Chatbots & Assistants category](https://rightool.ai/category/chatbots)
 
+## User reviews
+
+No reviews yet — Grok has not been reviewed by RighTool readers. Reviews are moderated, real first-hand experiences only; rate it on the [tool page](https://rightool.ai/tool/grok#reviews).
+
 ## Grok — quick answers
 
 ### What is Grok best for?

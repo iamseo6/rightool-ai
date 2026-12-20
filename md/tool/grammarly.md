@@ -49,6 +49,10 @@ QuillBot is stronger for deliberate paraphrasing in set modes; Grammarly's most 
 
 Compare it directly: [QuillBot](https://rightool.ai/tool/quillbot) · [Writing category](https://rightool.ai/category/writing)
 
+## User reviews
+
+No reviews yet — Grammarly has not been reviewed by RighTool readers. Reviews are moderated, real first-hand experiences only; rate it on the [tool page](https://rightool.ai/tool/grammarly#reviews).
+
 ## Grammarly — quick answers
 
 ### What is Grammarly best for?

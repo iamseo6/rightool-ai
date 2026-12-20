@@ -49,6 +49,10 @@ Figma is the standard for collaborative product and UI design; Canva's best AI f
 
 Compare it directly: [Figma](https://rightool.ai/tool/figma) · [Design category](https://rightool.ai/category/design)
 
+## User reviews
+
+No reviews yet — Canva has not been reviewed by RighTool readers. Reviews are moderated, real first-hand experiences only; rate it on the [tool page](https://rightool.ai/tool/canva#reviews).
+
 ## Canva — quick answers
 
 ### What is Canva best for?

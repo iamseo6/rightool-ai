@@ -50,6 +50,10 @@ Canva is the nearest catalogue alternative and applies colour inside full design
 
 Compare it directly: [Canva](https://rightool.ai/tool/canva) · [Design category](https://rightool.ai/category/design)
 
+## User reviews
+
+No reviews yet — Khroma has not been reviewed by RighTool readers. Reviews are moderated, real first-hand experiences only; rate it on the [tool page](https://rightool.ai/tool/khroma#reviews).
+
 ## Khroma — quick answers
 
 ### What is Khroma best for?

@@ -50,6 +50,10 @@ Runway is a fuller video editing suite; Pika's catch is credit economics that re
 
 Compare it directly: [Runway](https://rightool.ai/tool/runway) · [Video category](https://rightool.ai/category/video)
 
+## User reviews
+
+No reviews yet — Pika has not been reviewed by RighTool readers. Reviews are moderated, real first-hand experiences only; rate it on the [tool page](https://rightool.ai/tool/pika#reviews).
+
 ## Pika — quick answers
 
 ### What is Pika best for?

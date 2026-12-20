@@ -49,6 +49,10 @@ ChatGPT is the more consistent all-rounder across tasks; Gemini's answer quality
 
 Compare it directly: [ChatGPT](https://rightool.ai/tool/chatgpt) · [Chatbots & Assistants category](https://rightool.ai/category/chatbots)
 
+## User reviews
+
+No reviews yet — Gemini has not been reviewed by RighTool readers. Reviews are moderated, real first-hand experiences only; rate it on the [tool page](https://rightool.ai/tool/gemini#reviews).
+
 ## Gemini — quick answers
 
 ### What is Gemini best for?

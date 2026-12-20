@@ -50,6 +50,10 @@ AdCreative.ai is the nearest alternative and focuses more narrowly on performanc
 
 Compare it directly: [AdCreative.ai](https://rightool.ai/tool/adcreative) · [Marketing category](https://rightool.ai/category/marketing)
 
+## User reviews
+
+No reviews yet — Predis.ai has not been reviewed by RighTool readers. Reviews are moderated, real first-hand experiences only; rate it on the [tool page](https://rightool.ai/tool/predis-ai#reviews).
+
 ## Predis.ai — quick answers
 
 ### What is Predis.ai best for?

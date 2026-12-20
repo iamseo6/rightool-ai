@@ -49,6 +49,10 @@ Midjourney's standalone image quality is ahead; Firefly's generative credits can
 
 Compare it directly: [Midjourney](https://rightool.ai/tool/midjourney) · [Image Generation category](https://rightool.ai/category/image)
 
+## User reviews
+
+No reviews yet — Adobe Firefly has not been reviewed by RighTool readers. Reviews are moderated, real first-hand experiences only; rate it on the [tool page](https://rightool.ai/tool/adobe-firefly#reviews).
+
 ## Adobe Firefly — quick answers
 
 ### What is Adobe Firefly best for?

@@ -49,6 +49,10 @@ Otter is the dedicated live-transcription tool for calls; Notion AI is an extra 
 
 Compare it directly: [Otter.ai](https://rightool.ai/tool/otter) · [Productivity category](https://rightool.ai/category/productivity)
 
+## User reviews
+
+No reviews yet — Notion AI has not been reviewed by RighTool readers. Reviews are moderated, real first-hand experiences only; rate it on the [tool page](https://rightool.ai/tool/notion-ai#reviews).
+
 ## Notion AI — quick answers
 
 ### What is Notion AI best for?

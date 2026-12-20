@@ -50,6 +50,10 @@ Granola centres on meeting notes; OLVA.ai adds live question detection, contextu
 
 Compare it directly: [Granola](https://rightool.ai/tool/granola) · [Productivity category](https://rightool.ai/category/productivity)
 
+## User reviews
+
+No reviews yet — OLVA.ai has not been reviewed by RighTool readers. Reviews are moderated, real first-hand experiences only; rate it on the [tool page](https://rightool.ai/tool/olva#reviews).
+
 ## OLVA.ai — quick answers
 
 ### What is OLVA.ai best for?

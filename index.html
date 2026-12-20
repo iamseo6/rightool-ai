@@ -436,6 +436,28 @@
         font-weight:700;padding:13px 28px;font-size:15.5px;
       }
       .submit-form .send:hover{background:var(--accent-dark)}
+      .reviews{margin-top:36px;border-top:1px solid var(--line);padding-top:26px}
+      .reviews h2{font-size:24px;font-weight:800}
+      .review-summary{display:flex;gap:18px;align-items:center;flex-wrap:wrap;margin:14px 0}
+      .review-avg{font-size:34px;font-weight:800}
+      .stars{color:#e8a13a;letter-spacing:2px;font-size:18px}
+      .stars .off{color:var(--line)}
+      .review-dist{font-size:13.5px;color:var(--muted)}
+      .review-dist div{display:flex;gap:8px;align-items:center}
+      .review-dist .bar{width:110px;height:7px;background:var(--line);border-radius:99px;overflow:hidden}
+      .review-dist .bar i{display:block;height:100%;background:#e8a13a}
+      .review-card{border:1px solid var(--line);border-radius:14px;padding:18px;margin-top:14px;background:var(--panel)}
+      .review-card h3{font-size:16.5px;margin:6px 0}
+      .review-meta{font-size:13px;color:var(--muted)}
+      .verified-review{color:var(--green);font-weight:700}
+      .card-stars{font-size:13.5px;font-weight:700}
+      .card-stars .stars{font-size:14px}
+      .star-input{display:flex;gap:6px;flex-direction:row-reverse;justify-content:flex-end}
+      .star-input input{position:absolute;opacity:0;width:1px;height:1px}
+      .star-input label{font-size:30px;line-height:1;color:var(--line);cursor:pointer;margin:0}
+      .star-input label:hover,.star-input label:hover~label,
+      .star-input input:checked~label{color:#e8a13a}
+      .star-input input:focus-visible+label{outline:2px solid var(--accent);outline-offset:2px;border-radius:4px}
       .contact-result{margin-top:20px}
       .contact-result label{display:block;font-size:13.5px;font-weight:700;margin:16px 0 6px}
       .contact-result textarea{
@@ -668,6 +690,11 @@
                     ctaUrl:'', deal:{headline,code,url,terms},
                     useCases:[], integrations:[], whoFor:'' }
          featuredMeta:{ newsletterMention:'', socialMention:'' }
+       REVIEWS (real user reviews only — see REVIEWS.md):
+         reviews:[{author:'',rating:5,datePublished:'YYYY-MM-DD',
+                    title:'',body:'',role:'',verified:true}]
+       Absent/empty = no reviews: no stars, no aggregateRating schema.
+       Never add a review that did not come through moderation.
        editorsPick:true is EDITORIAL only (not paid) and must never be
        labelled Featured. Paid CTAs render rel="sponsored nofollow". */
     var TOOLS = [
@@ -2475,6 +2502,136 @@
     function trackClickAttrs(t, placement){
       return ' data-track-tool="' + esc(t.id) + '" data-track-tier="' + listingTier(t) + '" data-track-placement="' + esc(placement || 'visit') + '"';
     }
+    /* ---------- REVIEWS (real, moderated user reviews only) ---------- */
+    function validReviews(t){
+      return (t.reviews || []).filter(function(r){
+        return r && r.author && r.body && r.datePublished &&
+          Number(r.rating) >= 1 && Number(r.rating) <= 5;
+      });
+    }
+    function reviewStats(t){
+      var rs = validReviews(t);
+      if (!rs.length) return null;
+      var sum = rs.reduce(function(a,r){ return a + Number(r.rating); }, 0);
+      var dist = [0,0,0,0,0];
+      rs.forEach(function(r){ dist[Math.round(Number(r.rating))-1]++; });
+      return {count:rs.length, avg:Math.round((sum/rs.length)*10)/10, dist:dist};
+    }
+    function starsHtml(avg){
+      var full = Math.round(avg), out = '';
+      for (var i=1;i<=5;i++) out += '<span' + (i<=full?'':' class="off"') + '>★</span>';
+      return '<span class="stars" role="img" aria-label="Rated ' + avg + ' out of 5 stars">' + out + '</span>';
+    }
+    function reviewBadge(t){
+      var st = reviewStats(t);
+      if (!st) return '';
+      return '<div class="badge-row card-stars">' + starsHtml(st.avg)
+        + '<span>' + st.avg.toFixed(1) + ' (' + st.count + ' review' + (st.count===1?'':'s') + ')</span></div>';
+    }
+    function reviewsSection(t){
+      var rs = validReviews(t), st = reviewStats(t);
+      var out = '<section class="reviews" id="reviews"><h2>User reviews of ' + esc(t.name) + '</h2>';
+      if (!st){
+        out += '<p class="body" style="margin-top:10px">No reviews yet — ' + esc(t.name)
+          + ' has not been reviewed by RighTool readers. Used it? Be the first to rate it below. '
+          + 'Reviews are moderated: real, first-hand experiences only, no incentives, and vendors may not review their own tool without disclosure.</p>';
+      } else {
+        out += '<div class="review-summary"><span class="review-avg">' + st.avg.toFixed(1) + '</span>'
+          + starsHtml(st.avg)
+          + '<span>' + st.count + ' reader review' + (st.count===1?'':'s') + '</span>'
+          + '<div class="review-dist">' + [5,4,3,2,1].map(function(n){
+              var c = st.dist[n-1], pct = st.count ? Math.round(c/st.count*100) : 0;
+              return '<div><span>' + n + '★</span><span class="bar"><i style="width:' + pct + '%"></i></span><span>' + c + '</span></div>';
+            }).join('') + '</div></div>';
+        out += rs.slice().sort(function(a,b){ return a.datePublished < b.datePublished ? 1 : -1; })
+          .map(function(r){
+            return '<article class="review-card">' + starsHtml(Number(r.rating))
+              + (r.title ? '<h3>' + esc(r.title) + '</h3>' : '')
+              + '<p class="body">' + esc(r.body) + '</p>'
+              + '<p class="review-meta">' + esc(r.author)
+              + (r.role ? ' · ' + esc(r.role) : '')
+              + ' · <time datetime="' + esc(r.datePublished) + '">' + esc(fmtDate(r.datePublished)) + '</time>'
+              + (r.verified ? ' · <span class="verified-review">✓ Verified review</span>' : '')
+              + '</p></article>';
+          }).join('');
+      }
+      var starInputs = [5,4,3,2,1].map(function(n){
+        return '<input type="radio" id="rStar' + n + '" name="rating" value="' + n + '" required />'
+          + '<label for="rStar' + n + '" aria-label="' + n + ' star' + (n===1?'':'s') + '" title="' + n + ' star' + (n===1?'':'s') + '">★</label>';
+      }).join('');
+      out += '<div class="submit-form" style="margin-top:24px"><h2>Rate ' + esc(t.name) + '</h2>'
+        + '<p style="color:var(--muted);font-size:14.5px;margin-top:6px">Share a real, first-hand experience. Your review is emailed to the editors for moderation and only appears here if approved — nothing auto-publishes.</p>'
+        + '<form id="reviewForm"><div class="f-grid">'
+        + '<div class="full"><span id="rRatingLabel" style="display:block;font-size:13.5px;font-weight:700;margin-bottom:6px">Your rating *</span>'
+        + '<div class="star-input" role="radiogroup" aria-labelledby="rRatingLabel">' + starInputs + '</div></div>'
+        + '<div><label for="rName">Display name *</label><input id="rName" name="display_name" required maxlength="80" placeholder="e.g. Alex M." autocomplete="name" /></div>'
+        + '<div><label for="rRole">Role / company (optional)</label><input id="rRole" name="role_company" maxlength="100" placeholder="e.g. Marketing lead, Acme" /></div>'
+        + '<div class="full"><label for="rTitle">Review title *</label><input id="rTitle" name="review_title" required maxlength="120" placeholder="Sum it up in a line" /></div>'
+        + '<div class="full"><label for="rBody">Your review *</label><textarea id="rBody" name="review_body" required rows="4" maxlength="3000" placeholder="What job did you use it for? What worked, what did not?"></textarea></div>'
+        + '<div><label for="rEmail">Email (private, for verification) *</label><input id="rEmail" name="email" required type="email" placeholder="you@example.com" autocomplete="email" /></div>'
+        + '<div><label for="rHow">How did you find us? (optional)</label><input id="rHow" name="how_did_you_find_us" placeholder="e.g. Google search, ChatGPT…" /></div>'
+        + '<input type="hidden" name="referrer" id="rReferrer" />'
+        + '<input type="hidden" name="landing_page" id="rLanding" />'
+        + '<input type="hidden" name="utm_source" id="rUtmSource" />'
+        + '<input type="hidden" name="utm_medium" id="rUtmMedium" />'
+        + '<input type="hidden" name="utm_campaign" id="rUtmCampaign" />'
+        + '<input type="text" name="_honey" id="rHoney" style="display:none" tabindex="-1" autocomplete="off" aria-hidden="true" />'
+        + '</div><button class="send" type="submit">Submit review for moderation</button>'
+        + '<p style="font-size:13px;color:var(--muted);margin-top:12px">Your email is never published; we use it only to verify the review. No incentives for reviews, and if you work for ' + esc(t.name) + ' you must say so in your review. Privacy: submissions are emailed to the editors at <a href="mailto:iamseoagency@gmail.com">iamseoagency@gmail.com</a> via FormSubmit. Not a newsletter signup.</p></form>'
+        + '<div class="form-done hidden" id="reviewDone" style="margin-top:18px"></div></div></section>';
+      return out;
+    }
+    function wireReviewForm(t){
+      var form = document.getElementById('reviewForm');
+      if (!form || !form.addEventListener) return;
+      var attr = attributionFields();
+      document.getElementById('rReferrer').value = attr.referrer;
+      document.getElementById('rLanding').value = attr.landing_page;
+      document.getElementById('rUtmSource').value = attr.utm_source;
+      document.getElementById('rUtmMedium').value = attr.utm_medium;
+      document.getElementById('rUtmCampaign').value = attr.utm_campaign;
+      form.addEventListener('submit', function(e){
+        e.preventDefault();
+        var ratingEl = form.querySelector('input[name="rating"]:checked');
+        var email = document.getElementById('rEmail').value.trim();
+        var done = document.getElementById('reviewDone');
+        var btn = form.querySelector('button.send');
+        if (btn){ btn.disabled = true; btn.textContent = 'Sending…'; }
+        done.innerHTML = 'Sending your review to the editors…';
+        done.classList.remove('hidden');
+        sendToEditors({
+          submission_type: 'tool_review_for_moderation',
+          tool_id: t.id,
+          tool_name: t.name,
+          tool_url: 'https://rightool.ai/tool/' + t.id,
+          rating: ratingEl ? ratingEl.value : '',
+          display_name: document.getElementById('rName').value.trim(),
+          role_company: document.getElementById('rRole').value.trim(),
+          review_title: document.getElementById('rTitle').value.trim(),
+          review_body: document.getElementById('rBody').value.trim(),
+          email: email,
+          how_did_you_find_us: document.getElementById('rHow').value.trim(),
+          referrer: document.getElementById('rReferrer').value,
+          landing_page: document.getElementById('rLanding').value,
+          utm_source: document.getElementById('rUtmSource').value,
+          utm_medium: document.getElementById('rUtmMedium').value,
+          utm_campaign: document.getElementById('rUtmCampaign').value,
+          _subject: 'RighTool.ai review for moderation — ' + t.id + ' (' + (ratingEl ? ratingEl.value : '?') + '/5)',
+          _template: 'table',
+          _captcha: 'false',
+          _replyto: email,
+          _honey: document.getElementById('rHoney').value
+        }).then(function(){
+          done.innerHTML = 'Thanks — your review of <b>' + esc(t.name) + '</b> is with the editors for moderation. If approved, it will appear on this page; we may email you to verify it first.';
+          form.reset();
+        }).catch(function(){
+          done.innerHTML = 'Sorry — your review could not be delivered from this page. Please email it to <a href="mailto:' + CONTACT_EMAIL + '">' + CONTACT_EMAIL + '</a> so nothing is lost.';
+        }).then(function(){
+          if (btn){ btn.disabled = false; btn.textContent = 'Submit review for moderation'; }
+          done.scrollIntoView({behavior:'smooth', block:'center'});
+        });
+      });
+    }
     function toolCard(t, opts){
       opts = opts || {};
       var lt = listingTier(t);
@@ -2489,6 +2646,7 @@
         + '<p class="tag">' + esc(t.tag) + '</p>'
         + '<div class="badge-row">' + priceBadge(t) + '<span class="price-note">' + esc(t.priceNote) + '</span></div>'
         + deal
+        + reviewBadge(t)
         + '</a>';
     }
     function sponsoredSlot(tools, label){
@@ -2817,9 +2975,22 @@
       var lt = listingTier(t);
       var tierProp = lt === 'free' ? null : {'@type':'PropertyValue','name':'listingTier','value':(lt === 'featured' ? 'Featured (paid placement)' : 'Enhanced (paid placement)')};
       if (t.price === 'Free'){ offer.price = '0'; offer.priceCurrency = 'USD'; }
+      /* Reviews schema: ONLY from real, moderated, visible reviews.
+         No reviews = no aggregateRating, no review[] — never invent. */
+      var rStats = reviewStats(t);
+      var appSchema = {'@type':'SoftwareApplication','@id':absUrl('/tool/' + t.id),'name':t.name,'applicationCategory':catName(t.cat),'operatingSystem':'Web','url':t.url,'mainEntityOfPage':absUrl('/tool/' + t.id),'description':t.tag + '. Best for: ' + t.best + '. ' + t.desc,
+         'offers':offer,'additionalProperty':tierProp ? [tierProp] : undefined};
+      if (rStats){
+        appSchema.aggregateRating = {'@type':'AggregateRating','ratingValue':rStats.avg,'reviewCount':rStats.count,'bestRating':5,'worstRating':1};
+        appSchema.review = validReviews(t).map(function(r){
+          return {'@type':'Review','author':{'@type':'Person','name':r.author},
+            'datePublished':r.datePublished,
+            'reviewRating':{'@type':'Rating','ratingValue':Number(r.rating),'bestRating':5,'worstRating':1},
+            'name':r.title || undefined,'reviewBody':r.body};
+        });
+      }
       setSchema([
-        {'@type':'SoftwareApplication','@id':absUrl('/tool/' + t.id),'name':t.name,'applicationCategory':catName(t.cat),'operatingSystem':'Web','url':t.url,'mainEntityOfPage':absUrl('/tool/' + t.id),'description':t.tag + '. Best for: ' + t.best + '. ' + t.desc,
-         'offers':offer,'additionalProperty':tierProp ? [tierProp] : undefined},
+        appSchema,
         crumbSchema([{name:'Home',path:'/'},{name:'Directory',path:'/directory'},{name:catName(t.cat),path:'/category/' + t.cat},{name:t.name,path:'/tool/' + t.id}]),
         faqSchema(faqs)
       ]);
@@ -2864,10 +3035,12 @@
       +   '<p style="font-size:13px;color:var(--muted);margin-top:16px">Prices change — always check the tool\u2019s own site before you buy.</p>'
       +   '</aside>'
       + '</div>'
+      + reviewsSection(t)
       + faqBlock(faqs, t.name + ' — quick answers')
       + (related.length ? '<section class="block"><div class="sec-head"><h2>Also in ' + esc(catName(t.cat)) + '</h2><a class="more" href="/category/' + t.cat + '">See all →</a></div><div class="tool-grid">' + related.map(function(r){return toolCard(r);}).join('') + '</div></section>' : '')
       + (guides.length ? '<section class="block"><div class="sec-head"><h2>Guides featuring ' + esc(t.name) + '</h2><a class="more" href="/blog">All articles →</a></div><div class="teaser-grid">' + guides.map(postTeaser).join('') + '</div></section>' : '')
       + '</div>';
+      wireReviewForm(t);
     }
 
     /* ---------- ROUNDUPS ---------- */
@@ -3095,6 +3268,8 @@
       + '<li><b>Is it still alive?</b> Recent updates, a working product, a company that answers its email.</li></ul>'
       + '<h2>Sponsors never buy rankings</h2>'
       + '<p>Roundups and category order are editorial, full stop. No payment — at any tier, in any amount — moves a tool up a ranking, into a roundup, or softens a con in its review. If a tool is excellent, it ranks well whether or not it has ever paid us a cent; most of our top picks haven\u2019t.</p>'
+      + '<h2>Reader reviews</h2>'
+      + '<p>Tool pages carry real reader reviews, submitted through the rate-this-tool form and moderated before anything appears. We publish first-hand experiences only: no incentives for reviews, no vendor or employee reviews without clear disclosure, and no astroturfing. Star ratings shown on a page come only from those published reviews — a tool with no reviews shows no stars, and payment at any tier cannot buy, remove or soften a review.</p>'
       + '<h2>Paid placements are labelled</h2>'
       + '<p>We do sell two things, openly: an Enhanced listing (verified badge, screenshots, demo video, custom call-to-action and a deal box) and a Featured slot. Featured placements always carry a visible \u201CFeatured\u201D label and sit in clearly marked sections, so you can weigh them accordingly. That transparency is the whole brand — a directory you can\u2019t trust is just an ad board.</p>'
       + '<div class="callout"><b>Found an error?</b><p>Prices and features change constantly. If a listing here is wrong or out of date, that\u2019s on us — and the footer of every page carries the same reminder we work by: prices change, always check the tool\u2019s own site.</p></div>'
@@ -3484,7 +3659,7 @@
         sub:'Last updated Dec 14, 2026. Short version: this site has no user accounts and we never sell personal data.',
         body: '<div class="prose">'
           + '<h2>Information you give us</h2>'
-          + '<p>RighTool is a directory, not a service you sign up for \u2014 there are no accounts and no passwords. The only personal information we receive is what you choose to send us: the details in a tool submission or a contact-form message (such as your name, email and your tool\u2019s website). Form submissions on this site are delivered to the editors by email via FormSubmit, a third-party form-delivery service, and land in our inbox at iamseoagency@gmail.com. Sending a form is not a newsletter signup, and newsletter sign-ups are not open yet.</p>'
+          + '<p>RighTool is a directory, not a service you sign up for \u2014 there are no accounts and no passwords. The only personal information we receive is what you choose to send us: the details in a tool submission, a review submission or a contact-form message (such as your name, email and your tool\u2019s website). Review emails are used only to verify the review and are never published. Form submissions on this site are delivered to the editors by email via FormSubmit, a third-party form-delivery service, and land in our inbox at iamseoagency@gmail.com. Sending a form is not a newsletter signup, and newsletter sign-ups are not open yet.</p>'
           + '<h2>How we use it</h2>'
           + '<p>Submission details are used to review and manage your listing, and to reply to you about it. That\u2019s all \u2014 we don\u2019t build profiles, and we don\u2019t use your information to rank, promote or demote any tool.</p>'
           + '<h2>What we never do</h2>'

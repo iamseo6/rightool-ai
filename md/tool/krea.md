@@ -50,6 +50,10 @@ Midjourney offers a recognisable aesthetic with no free tier; Krea's catch is un
 
 Compare it directly: [Midjourney](https://rightool.ai/tool/midjourney) · [Image Generation category](https://rightool.ai/category/image)
 
+## User reviews
+
+No reviews yet — Krea has not been reviewed by RighTool readers. Reviews are moderated, real first-hand experiences only; rate it on the [tool page](https://rightool.ai/tool/krea#reviews).
+
 ## Krea — quick answers
 
 ### What is Krea best for?

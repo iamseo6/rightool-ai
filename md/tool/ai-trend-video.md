@@ -50,6 +50,10 @@ CapCut is a full editor; AI Trend Video is template-only and priced per clip in 
 
 Compare it directly: [CapCut](https://rightool.ai/tool/capcut) · [Video category](https://rightool.ai/category/video)
 
+## User reviews
+
+No reviews yet — AI Trend Video has not been reviewed by RighTool readers. Reviews are moderated, real first-hand experiences only; rate it on the [tool page](https://rightool.ai/tool/ai-trend-video#reviews).
+
 ## AI Trend Video — quick answers
 
 ### What is AI Trend Video best for?

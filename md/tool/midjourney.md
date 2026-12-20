@@ -49,6 +49,10 @@ Ideogram is far better when words must appear in the image and has a free tier; 
 
 Compare it directly: [Ideogram](https://rightool.ai/tool/ideogram) · [Image Generation category](https://rightool.ai/category/image)
 
+## User reviews
+
+No reviews yet — Midjourney has not been reviewed by RighTool readers. Reviews are moderated, real first-hand experiences only; rate it on the [tool page](https://rightool.ai/tool/midjourney#reviews).
+
 ## Midjourney — quick answers
 
 ### What is Midjourney best for?

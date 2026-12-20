@@ -50,6 +50,10 @@ Framer is the nearest alternative and is stronger for design-led sites with rich
 
 Compare it directly: [Framer](https://rightool.ai/tool/framer) · [Design category](https://rightool.ai/category/design)
 
+## User reviews
+
+No reviews yet — Relume has not been reviewed by RighTool readers. Reviews are moderated, real first-hand experiences only; rate it on the [tool page](https://rightool.ai/tool/relume#reviews).
+
 ## Relume — quick answers
 
 ### What is Relume best for?

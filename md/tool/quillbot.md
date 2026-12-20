@@ -49,6 +49,10 @@ Grammarly is better as an always-on checker while you write; QuillBot's free tie
 
 Compare it directly: [Grammarly](https://rightool.ai/tool/grammarly) · [Writing category](https://rightool.ai/category/writing)
 
+## User reviews
+
+No reviews yet — QuillBot has not been reviewed by RighTool readers. Reviews are moderated, real first-hand experiences only; rate it on the [tool page](https://rightool.ai/tool/quillbot#reviews).
+
 ## QuillBot — quick answers
 
 ### What is QuillBot best for?

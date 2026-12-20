@@ -49,6 +49,10 @@ Copilot is cheaper to adopt inside an existing editor; Cursor means switching ed
 
 Compare it directly: [GitHub Copilot](https://rightool.ai/tool/github-copilot) · [Coding category](https://rightool.ai/category/coding)
 
+## User reviews
+
+No reviews yet — Cursor has not been reviewed by RighTool readers. Reviews are moderated, real first-hand experiences only; rate it on the [tool page](https://rightool.ai/tool/cursor#reviews).
+
 ## Cursor — quick answers
 
 ### What is Cursor best for?

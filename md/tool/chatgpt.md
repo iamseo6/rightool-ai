@@ -49,6 +49,10 @@ Claude is the nearer pick for long-form writing and very large documents; ChatGP
 
 Compare it directly: [Claude](https://rightool.ai/tool/claude) · [Chatbots & Assistants category](https://rightool.ai/category/chatbots)
 
+## User reviews
+
+No reviews yet — ChatGPT has not been reviewed by RighTool readers. Reviews are moderated, real first-hand experiences only; rate it on the [tool page](https://rightool.ai/tool/chatgpt#reviews).
+
 ## ChatGPT — quick answers
 
 ### What is ChatGPT best for?

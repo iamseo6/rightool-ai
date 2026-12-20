@@ -50,6 +50,10 @@ Figma is the nearest alternative and is the professional standard for interface 
 
 Compare it directly: [Figma](https://rightool.ai/tool/figma) · [Design category](https://rightool.ai/category/design)
 
+## User reviews
+
+No reviews yet — Uizard has not been reviewed by RighTool readers. Reviews are moderated, real first-hand experiences only; rate it on the [tool page](https://rightool.ai/tool/uizard#reviews).
+
 ## Uizard — quick answers
 
 ### What is Uizard best for?

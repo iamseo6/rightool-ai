@@ -50,6 +50,10 @@ Surfer is the nearest alternative and focuses on optimizing individual articles 
 
 Compare it directly: [Surfer SEO](https://rightool.ai/tool/surfer) · [Marketing category](https://rightool.ai/category/marketing)
 
+## User reviews
+
+No reviews yet — Semrush has not been reviewed by RighTool readers. Reviews are moderated, real first-hand experiences only; rate it on the [tool page](https://rightool.ai/tool/semrush#reviews).
+
 ## Semrush — quick answers
 
 ### What is Semrush best for?

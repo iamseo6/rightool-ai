@@ -50,6 +50,10 @@ Poe offers many general models and bots; Character.AI's catch is depth in person
 
 Compare it directly: [Poe](https://rightool.ai/tool/poe) · [Chatbots & Assistants category](https://rightool.ai/category/chatbots)
 
+## User reviews
+
+No reviews yet — Character.AI has not been reviewed by RighTool readers. Reviews are moderated, real first-hand experiences only; rate it on the [tool page](https://rightool.ai/tool/character-ai#reviews).
+
 ## Character.AI — quick answers
 
 ### What is Character.AI best for?

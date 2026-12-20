@@ -50,6 +50,10 @@ HeyGen centres on avatar presenters; TailoredReels spans images, reels and produ
 
 Compare it directly: [HeyGen](https://rightool.ai/tool/heygen) · [Video category](https://rightool.ai/category/video)
 
+## User reviews
+
+No reviews yet — TailoredReels has not been reviewed by RighTool readers. Reviews are moderated, real first-hand experiences only; rate it on the [tool page](https://rightool.ai/tool/tailoredreels#reviews).
+
 ## TailoredReels — quick answers
 
 ### What is TailoredReels best for?

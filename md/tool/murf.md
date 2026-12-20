@@ -49,6 +49,10 @@ ElevenLabs' voices are more emotive and cloneable; Murf has no ongoing free plan
 
 Compare it directly: [ElevenLabs](https://rightool.ai/tool/elevenlabs) · [Audio & Voice category](https://rightool.ai/category/audio)
 
+## User reviews
+
+No reviews yet — Murf AI has not been reviewed by RighTool readers. Reviews are moderated, real first-hand experiences only; rate it on the [tool page](https://rightool.ai/tool/murf#reviews).
+
 ## Murf AI — quick answers
 
 ### What is Murf AI best for?

@@ -49,6 +49,10 @@ CapCut gives manual control in a free editor; Opus Clip occasionally misses cont
 
 Compare it directly: [CapCut](https://rightool.ai/tool/capcut) · [Video category](https://rightool.ai/category/video)
 
+## User reviews
+
+No reviews yet — Opus Clip has not been reviewed by RighTool readers. Reviews are moderated, real first-hand experiences only; rate it on the [tool page](https://rightool.ai/tool/opus-clip#reviews).
+
 ## Opus Clip — quick answers
 
 ### What is Opus Clip best for?

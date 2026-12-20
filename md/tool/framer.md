@@ -49,6 +49,10 @@ Figma is stronger for product UI and prototyping; Framer sites outgrow it for co
 
 Compare it directly: [Figma](https://rightool.ai/tool/figma) · [Design category](https://rightool.ai/category/design)
 
+## User reviews
+
+No reviews yet — Framer has not been reviewed by RighTool readers. Reviews are moderated, real first-hand experiences only; rate it on the [tool page](https://rightool.ai/tool/framer#reviews).
+
 ## Framer — quick answers
 
 ### What is Framer best for?

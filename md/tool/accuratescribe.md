@@ -50,6 +50,10 @@ Otter joins and records live meetings; AccurateScribe.ai focuses on transcribing
 
 Compare it directly: [Otter.ai](https://rightool.ai/tool/otter) · [Productivity category](https://rightool.ai/category/productivity)
 
+## User reviews
+
+No reviews yet — AccurateScribe.ai has not been reviewed by RighTool readers. Reviews are moderated, real first-hand experiences only; rate it on the [tool page](https://rightool.ai/tool/accuratescribe#reviews).
+
 ## AccurateScribe.ai — quick answers
 
 ### What is AccurateScribe.ai best for?

@@ -49,6 +49,10 @@ Descript is faster for transcript-led talking-head editing; CapCut keeps moving 
 
 Compare it directly: [Descript](https://rightool.ai/tool/descript) · [Video category](https://rightool.ai/category/video)
 
+## User reviews
+
+No reviews yet — CapCut has not been reviewed by RighTool readers. Reviews are moderated, real first-hand experiences only; rate it on the [tool page](https://rightool.ai/tool/capcut#reviews).
+
 ## CapCut — quick answers
 
 ### What is CapCut best for?

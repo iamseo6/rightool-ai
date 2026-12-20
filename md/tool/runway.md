@@ -49,6 +49,10 @@ HeyGen is the pick for avatar presenters and translation; Runway's credits burn 
 
 Compare it directly: [HeyGen](https://rightool.ai/tool/heygen) · [Video category](https://rightool.ai/category/video)
 
+## User reviews
+
+No reviews yet — Runway has not been reviewed by RighTool readers. Reviews are moderated, real first-hand experiences only; rate it on the [tool page](https://rightool.ai/tool/runway#reviews).
+
 ## Runway — quick answers
 
 ### What is Runway best for?

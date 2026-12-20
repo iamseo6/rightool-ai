@@ -49,6 +49,10 @@ Zapier is easier to start and integrates with practically everything; Make's lea
 
 Compare it directly: [Zapier](https://rightool.ai/tool/zapier) · [Business & Automation category](https://rightool.ai/category/business)
 
+## User reviews
+
+No reviews yet — Make has not been reviewed by RighTool readers. Reviews are moderated, real first-hand experiences only; rate it on the [tool page](https://rightool.ai/tool/make#reviews).
+
 ## Make — quick answers
 
 ### What is Make best for?

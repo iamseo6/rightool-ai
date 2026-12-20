@@ -49,6 +49,10 @@ ChatGPT is better for drafting and long creative work; Perplexity is not the too
 
 Compare it directly: [ChatGPT](https://rightool.ai/tool/chatgpt) · [Chatbots & Assistants category](https://rightool.ai/category/chatbots)
 
+## User reviews
+
+No reviews yet — Perplexity has not been reviewed by RighTool readers. Reviews are moderated, real first-hand experiences only; rate it on the [tool page](https://rightool.ai/tool/perplexity#reviews).
+
 ## Perplexity — quick answers
 
 ### What is Perplexity best for?

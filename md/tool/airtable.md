@@ -49,6 +49,10 @@ HubSpot is the fuller CRM and marketing platform; Airtable's per-user pricing sc
 
 Compare it directly: [HubSpot](https://rightool.ai/tool/hubspot) · [Business & Automation category](https://rightool.ai/category/business)
 
+## User reviews
+
+No reviews yet — Airtable has not been reviewed by RighTool readers. Reviews are moderated, real first-hand experiences only; rate it on the [tool page](https://rightool.ai/tool/airtable#reviews).
+
 ## Airtable — quick answers
 
 ### What is Airtable best for?

@@ -50,6 +50,10 @@ Grammarly is smoother for everyday writing everywhere; ProWritingAid's catch is 
 
 Compare it directly: [Grammarly](https://rightool.ai/tool/grammarly) · [Writing category](https://rightool.ai/category/writing)
 
+## User reviews
+
+No reviews yet — ProWritingAid has not been reviewed by RighTool readers. Reviews are moderated, real first-hand experiences only; rate it on the [tool page](https://rightool.ai/tool/prowritingaid#reviews).
+
 ## ProWritingAid — quick answers
 
 ### What is ProWritingAid best for?

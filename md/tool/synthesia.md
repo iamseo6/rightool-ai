@@ -49,6 +49,10 @@ HeyGen is more flexible for marketing and translation; Synthesia has no free pla
 
 Compare it directly: [HeyGen](https://rightool.ai/tool/heygen) · [Video category](https://rightool.ai/category/video)
 
+## User reviews
+
+No reviews yet — Synthesia has not been reviewed by RighTool readers. Reviews are moderated, real first-hand experiences only; rate it on the [tool page](https://rightool.ai/tool/synthesia#reviews).
+
 ## Synthesia — quick answers
 
 ### What is Synthesia best for?

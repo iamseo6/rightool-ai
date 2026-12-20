@@ -49,6 +49,10 @@ Canva is better when the logo is one job among many; Looka's results can resembl
 
 Compare it directly: [Canva](https://rightool.ai/tool/canva) · [Design category](https://rightool.ai/category/design)
 
+## User reviews
+
+No reviews yet — Looka has not been reviewed by RighTool readers. Reviews are moderated, real first-hand experiences only; rate it on the [tool page](https://rightool.ai/tool/looka#reviews).
+
 ## Looka — quick answers
 
 ### What is Looka best for?

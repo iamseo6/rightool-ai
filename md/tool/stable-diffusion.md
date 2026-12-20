@@ -49,6 +49,10 @@ Midjourney is far easier and more consistently beautiful out of the box; Stable 
 
 Compare it directly: [Midjourney](https://rightool.ai/tool/midjourney) · [Image Generation category](https://rightool.ai/category/image)
 
+## User reviews
+
+No reviews yet — Stable Diffusion has not been reviewed by RighTool readers. Reviews are moderated, real first-hand experiences only; rate it on the [tool page](https://rightool.ai/tool/stable-diffusion#reviews).
+
 ## Stable Diffusion — quick answers
 
 ### What is Stable Diffusion best for?

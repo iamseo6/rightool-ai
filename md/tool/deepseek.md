@@ -50,6 +50,10 @@ Claude offers paid plans with clearer capacity and support; DeepSeek's catch is 
 
 Compare it directly: [Claude](https://rightool.ai/tool/claude) · [Chatbots & Assistants category](https://rightool.ai/category/chatbots)
 
+## User reviews
+
+No reviews yet — DeepSeek has not been reviewed by RighTool readers. Reviews are moderated, real first-hand experiences only; rate it on the [tool page](https://rightool.ai/tool/deepseek#reviews).
+
 ## DeepSeek — quick answers
 
 ### What is DeepSeek best for?

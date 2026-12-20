@@ -50,6 +50,10 @@ ChatGPT gives one deep, integrated assistant; Poe's catch is breadth paid for in
 
 Compare it directly: [ChatGPT](https://rightool.ai/tool/chatgpt) · [Chatbots & Assistants category](https://rightool.ai/category/chatbots)
 
+## User reviews
+
+No reviews yet — Poe has not been reviewed by RighTool readers. Reviews are moderated, real first-hand experiences only; rate it on the [tool page](https://rightool.ai/tool/poe#reviews).
+
 ## Poe — quick answers
 
 ### What is Poe best for?

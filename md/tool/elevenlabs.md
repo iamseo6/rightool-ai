@@ -49,6 +49,10 @@ Murf is friendlier as a timeline voiceover studio for non-audio teams; ElevenLab
 
 Compare it directly: [Murf AI](https://rightool.ai/tool/murf) · [Audio & Voice category](https://rightool.ai/category/audio)
 
+## User reviews
+
+No reviews yet — ElevenLabs has not been reviewed by RighTool readers. Reviews are moderated, real first-hand experiences only; rate it on the [tool page](https://rightool.ai/tool/elevenlabs#reviews).
+
 ## ElevenLabs — quick answers
 
 ### What is ElevenLabs best for?

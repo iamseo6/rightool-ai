@@ -49,6 +49,10 @@ ChatGPT wins on breadth, voice and image generation; Claude has no image generat
 
 Compare it directly: [ChatGPT](https://rightool.ai/tool/chatgpt) · [Chatbots & Assistants category](https://rightool.ai/category/chatbots)
 
+## User reviews
+
+No reviews yet — Claude has not been reviewed by RighTool readers. Reviews are moderated, real first-hand experiences only; rate it on the [tool page](https://rightool.ai/tool/claude#reviews).
+
 ## Claude — quick answers
 
 ### What is Claude best for?

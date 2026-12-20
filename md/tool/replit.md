@@ -49,6 +49,10 @@ Cursor is the stronger home for large existing codebases; Replit's agent usage c
 
 Compare it directly: [Cursor](https://rightool.ai/tool/cursor) · [Coding category](https://rightool.ai/category/coding)
 
+## User reviews
+
+No reviews yet — Replit has not been reviewed by RighTool readers. Reviews are moderated, real first-hand experiences only; rate it on the [tool page](https://rightool.ai/tool/replit#reviews).
+
 ## Replit — quick answers
 
 ### What is Replit best for?

@@ -49,6 +49,10 @@ Jasper is the broader brand-voice platform for teams; Anyword's scores are estim
 
 Compare it directly: [Jasper](https://rightool.ai/tool/jasper) · [Marketing category](https://rightool.ai/category/marketing)
 
+## User reviews
+
+No reviews yet — Anyword has not been reviewed by RighTool readers. Reviews are moderated, real first-hand experiences only; rate it on the [tool page](https://rightool.ai/tool/anyword#reviews).
+
 ## Anyword — quick answers
 
 ### What is Anyword best for?

@@ -50,6 +50,10 @@ Lindy is the nearest alternative and feels more like a conversational teammate i
 
 Compare it directly: [Lindy](https://rightool.ai/tool/lindy) · [Business & Automation category](https://rightool.ai/category/business)
 
+## User reviews
+
+No reviews yet — Gumloop has not been reviewed by RighTool readers. Reviews are moderated, real first-hand experiences only; rate it on the [tool page](https://rightool.ai/tool/gumloop#reviews).
+
 ## Gumloop — quick answers
 
 ### What is Gumloop best for?

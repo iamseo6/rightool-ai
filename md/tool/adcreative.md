@@ -49,6 +49,10 @@ Anyword scores the copy itself and learns from ad accounts; AdCreative's designs
 
 Compare it directly: [Anyword](https://rightool.ai/tool/anyword) · [Marketing category](https://rightool.ai/category/marketing)
 
+## User reviews
+
+No reviews yet — AdCreative.ai has not been reviewed by RighTool readers. Reviews are moderated, real first-hand experiences only; rate it on the [tool page](https://rightool.ai/tool/adcreative#reviews).
+
 ## AdCreative.ai — quick answers
 
 ### What is AdCreative.ai best for?

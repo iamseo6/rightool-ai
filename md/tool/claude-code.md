@@ -50,6 +50,10 @@ Cursor is the nearest alternative and is stronger as an all-in-one editor experi
 
 Compare it directly: [Cursor](https://rightool.ai/tool/cursor) · [Coding category](https://rightool.ai/category/coding)
 
+## User reviews
+
+No reviews yet — Claude Code has not been reviewed by RighTool readers. Reviews are moderated, real first-hand experiences only; rate it on the [tool page](https://rightool.ai/tool/claude-code#reviews).
+
 ## Claude Code — quick answers
 
 ### What is Claude Code best for?

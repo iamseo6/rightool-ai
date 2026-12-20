@@ -50,6 +50,10 @@ ElevenLabs is built for generating publishable voices; Speechify's catch is that
 
 Compare it directly: [ElevenLabs](https://rightool.ai/tool/elevenlabs) · [Audio & Voice category](https://rightool.ai/category/audio)
 
+## User reviews
+
+No reviews yet — Speechify has not been reviewed by RighTool readers. Reviews are moderated, real first-hand experiences only; rate it on the [tool page](https://rightool.ai/tool/speechify#reviews).
+
 ## Speechify — quick answers
 
 ### What is Speechify best for?

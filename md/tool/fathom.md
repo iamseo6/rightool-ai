@@ -50,6 +50,10 @@ Granola is the nearest alternative and is bot-free by design with notes you stee
 
 Compare it directly: [Granola](https://rightool.ai/tool/granola) · [Productivity category](https://rightool.ai/category/productivity)
 
+## User reviews
+
+No reviews yet — Fathom has not been reviewed by RighTool readers. Reviews are moderated, real first-hand experiences only; rate it on the [tool page](https://rightool.ai/tool/fathom#reviews).
+
 ## Fathom — quick answers
 
 ### What is Fathom best for?

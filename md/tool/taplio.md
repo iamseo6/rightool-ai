@@ -50,6 +50,10 @@ Predis.ai is the nearest alternative in this batch and covers many social networ
 
 Compare it directly: [Predis.ai](https://rightool.ai/tool/predis-ai) · [Marketing category](https://rightool.ai/category/marketing)
 
+## User reviews
+
+No reviews yet — Taplio has not been reviewed by RighTool readers. Reviews are moderated, real first-hand experiences only; rate it on the [tool page](https://rightool.ai/tool/taplio#reviews).
+
 ## Taplio — quick answers
 
 ### What is Taplio best for?

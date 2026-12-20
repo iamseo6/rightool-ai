@@ -49,6 +49,10 @@ Airtable is more flexible for custom operations trackers; HubSpot's costs climb 
 
 Compare it directly: [Airtable](https://rightool.ai/tool/airtable) · [Business & Automation category](https://rightool.ai/category/business)
 
+## User reviews
+
+No reviews yet — HubSpot has not been reviewed by RighTool readers. Reviews are moderated, real first-hand experiences only; rate it on the [tool page](https://rightool.ai/tool/hubspot#reviews).
+
 ## HubSpot — quick answers
 
 ### What is HubSpot best for?

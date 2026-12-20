@@ -119,7 +119,7 @@ function write(rel, content) {
 // vsRival, guide, faqs, ...) without code changes. Known/structural fields
 // are handled by the specific renderers; affiliate/hue/icon never render.
 const IGNORE_FIELDS = new Set(['id', 'slug', 'cat', 'hue', 'icon', 'affiliate', 'trend', 'featured',
-  'tier', 'featuredUntil', 'fallbackTier', 'editorsPick', 'enhanced', 'featuredMeta',
+  'tier', 'featuredUntil', 'fallbackTier', 'editorsPick', 'enhanced', 'featuredMeta', 'reviews',
   'url', 'tools', 'related', 'picks', 'sections', 'takeaways', 'answer', 'excerpt', 'date', 'updated',
   'lastReviewed', 'read', 'kicker', 'name', 'title', 'tag', 'desc', 'best', 'price', 'priceNote',
   'pros', 'cons', 'tags', 'blurb', 'intro', 'faqs', 'author', 'image', 'heroImage', 'ogImage',
@@ -165,6 +165,31 @@ function toolFaqs(t) { // mirrors toolFaqs() in index.html
     { q: 'What are the pros and cons of ' + t.name + '?', a: 'Pros: ' + (t.pros || []).join('; ') + '. Cons: ' + (t.cons || []).join('; ') + '.' },
   ];
 }
+/* Real moderated user reviews only — mirrors validReviews()/reviewStats()
+   in index.html. No reviews = no rating anywhere. */
+function validReviews(t) {
+  return (t.reviews || []).filter(r => r && r.author && r.body && r.datePublished &&
+    Number(r.rating) >= 1 && Number(r.rating) <= 5);
+}
+function reviewStats(t) {
+  const rs = validReviews(t);
+  if (!rs.length) return null;
+  const sum = rs.reduce((a, r) => a + Number(r.rating), 0);
+  return { count: rs.length, avg: Math.round((sum / rs.length) * 10) / 10 };
+}
+function reviewsMd(t) {
+  const st = reviewStats(t);
+  if (!st) return '\n## User reviews\n\nNo reviews yet — ' + t.name +
+    ' has not been reviewed by RighTool readers. Reviews are moderated, real first-hand experiences only; rate it on the [tool page](' +
+    SITE + '/tool/' + t.id + '#reviews).\n';
+  let out = '\n## User reviews\n\n**' + st.avg.toFixed(1) + ' / 5** from ' + st.count +
+    ' reader review' + (st.count === 1 ? '' : 's') + '.\n';
+  for (const r of validReviews(t).slice().sort((a, b) => a.datePublished < b.datePublished ? 1 : -1))
+    out += '\n### ' + (r.title || (Number(r.rating) + '/5')) + ' — ' + Number(r.rating) + '/5\n\n' +
+      r.body + '\n\n— ' + r.author + (r.role ? ', ' + r.role : '') + ', ' + r.datePublished +
+      (r.verified ? ' (verified review)' : '') + '\n';
+  return out;
+}
 function renderTool(route) {
   const t = route.ref, c = catBySlug[t.cat];
   let s = frontmatter(route, 'What Is ' + t.name + ' Best For? Pricing, Pros & Cons | RighTool.ai', 'What is ' + t.name + ' best for? ' + t.best + '. ' + t.tag + '. Pricing: ' + t.price + ' — ' + t.priceNote + '.');
@@ -188,6 +213,7 @@ function renderTool(route) {
   if (t.useCase) s += '\n## A concrete use case\n\n' + t.useCase + '\n';
   if (t.compare) s += '\n## ' + t.name + (rival ? ' vs ' + rival.name : '') + ': the nearest alternative\n\n' + t.compare + (rival ? '\n\nCompare it directly: ' + link(rival.name, '/tool/' + rival.id) + ' · ' + (c ? link(c.name + ' category', '/category/' + c.slug) : '') : '') + '\n';
   s += extraFieldsMd(t);
+  s += reviewsMd(t);
   const tfaqs = (t.faqs && t.faqs.length ? t.faqs : toolFaqs(t)).concat(t.pickWhen ? [{ q: 'When should you pick ' + t.name + (rival ? ' over ' + rival.name : '') + '?', a: t.pickWhen }] : []);
   s += faqsMd(tfaqs, t.name + ' — quick answers');
   const catTools = toolsInCat(t.cat);
@@ -484,8 +510,11 @@ function llmsTxt() {
   s += '\n';
   for (const c of CATEGORIES) {
     s += '## Tools: ' + c.name + '\n\n';
-    for (const t of toolsInCat(c.slug))
-      s += '- ' + mdLink(t.name, '/tool/' + t.id) + ': ' + t.tag + ' (' + t.price + ' — ' + t.priceNote + ')\n';
+    for (const t of toolsInCat(c.slug)) {
+      const rst = reviewStats(t);
+      s += '- ' + mdLink(t.name, '/tool/' + t.id) + ': ' + t.tag + ' (' + t.price + ' — ' + t.priceNote + ')' +
+        (rst ? ' — rated ' + rst.avg.toFixed(1) + '/5 from ' + rst.count + ' reader review' + (rst.count === 1 ? '' : 's') : '') + '\n';
+    }
     s += '\n';
   }
   s += '## Roundups\n\n';
@@ -751,6 +780,7 @@ function syncMcp(file) {
     description: t.tag,
     homepage: t.url,
     listingTier: listingTier(t),
+    ...(reviewStats(t) ? { userRating: reviewStats(t).avg, userReviewCount: reviewStats(t).count } : {}),
   })), null, 2) + ';';
   const toolsRe = /\/\/ TOOLS:START[\s\S]*?\/\/ TOOLS:END/;
   if (!toolsRe.test(src)) throw new Error('TOOLS markers not found in ' + file);

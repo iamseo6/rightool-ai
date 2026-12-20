@@ -50,6 +50,10 @@ ElevenLabs is the better-known voice platform; Fish Audio's catch is monthly cre
 
 Compare it directly: [ElevenLabs](https://rightool.ai/tool/elevenlabs) · [Audio & Voice category](https://rightool.ai/category/audio)
 
+## User reviews
+
+No reviews yet — Fish Audio has not been reviewed by RighTool readers. Reviews are moderated, real first-hand experiences only; rate it on the [tool page](https://rightool.ai/tool/fish-audio#reviews).
+
 ## Fish Audio — quick answers
 
 ### What is Fish Audio best for?

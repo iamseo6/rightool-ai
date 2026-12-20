@@ -49,6 +49,10 @@ Synthesia is the enterprise training standard with LMS export and controls; HeyG
 
 Compare it directly: [Synthesia](https://rightool.ai/tool/synthesia) · [Video category](https://rightool.ai/category/video)
 
+## User reviews
+
+No reviews yet — HeyGen has not been reviewed by RighTool readers. Reviews are moderated, real first-hand experiences only; rate it on the [tool page](https://rightool.ai/tool/heygen#reviews).
+
 ## HeyGen — quick answers
 
 ### What is HeyGen best for?

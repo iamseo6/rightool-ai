@@ -49,6 +49,10 @@ Suno is faster and simpler for a finished song in one prompt; Udio's credits lim
 
 Compare it directly: [Suno](https://rightool.ai/tool/suno) · [Audio & Voice category](https://rightool.ai/category/audio)
 
+## User reviews
+
+No reviews yet — Udio has not been reviewed by RighTool readers. Reviews are moderated, real first-hand experiences only; rate it on the [tool page](https://rightool.ai/tool/udio#reviews).
+
 ## Udio — quick answers
 
 ### What is Udio best for?

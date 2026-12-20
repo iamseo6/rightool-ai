@@ -49,6 +49,10 @@ Jasper is the stronger brand-voice platform for larger teams; Writesonic's word 
 
 Compare it directly: [Jasper](https://rightool.ai/tool/jasper) · [Writing category](https://rightool.ai/category/writing)
 
+## User reviews
+
+No reviews yet — Writesonic has not been reviewed by RighTool readers. Reviews are moderated, real first-hand experiences only; rate it on the [tool page](https://rightool.ai/tool/writesonic#reviews).
+
 ## Writesonic — quick answers
 
 ### What is Writesonic best for?

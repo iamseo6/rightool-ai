@@ -51,6 +51,10 @@ Taplio is a hosted LinkedIn growth tool; Content Operator is a local Windows bet
 
 Compare it directly: [Taplio](https://rightool.ai/tool/taplio) · [Marketing category](https://rightool.ai/category/marketing)
 
+## User reviews
+
+No reviews yet — Content Operator has not been reviewed by RighTool readers. Reviews are moderated, real first-hand experiences only; rate it on the [tool page](https://rightool.ai/tool/content-operator#reviews).
+
 ## Content Operator — quick answers
 
 ### What is Content Operator best for?

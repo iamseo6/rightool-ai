@@ -50,6 +50,10 @@ Runway bundles generation with editing tools; Kling's catch is expiring credits 
 
 Compare it directly: [Runway](https://rightool.ai/tool/runway) · [Video category](https://rightool.ai/category/video)
 
+## User reviews
+
+No reviews yet — Kling AI has not been reviewed by RighTool readers. Reviews are moderated, real first-hand experiences only; rate it on the [tool page](https://rightool.ai/tool/kling-ai#reviews).
+
 ## Kling AI — quick answers
 
 ### What is Kling AI best for?

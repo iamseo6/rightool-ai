@@ -49,6 +49,10 @@ Canva covers the wider design job with templates and print; Gamma's PowerPoint e
 
 Compare it directly: [Canva](https://rightool.ai/tool/canva) · [Productivity category](https://rightool.ai/category/productivity)
 
+## User reviews
+
+No reviews yet — Gamma has not been reviewed by RighTool readers. Reviews are moderated, real first-hand experiences only; rate it on the [tool page](https://rightool.ai/tool/gamma#reviews).
+
 ## Gamma — quick answers
 
 ### What is Gamma best for?

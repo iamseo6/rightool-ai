@@ -50,6 +50,10 @@ v0 by Vercel is the nearest alternative and is stronger for design-led React pro
 
 Compare it directly: [v0 by Vercel](https://rightool.ai/tool/v0) · [Coding category](https://rightool.ai/category/coding)
 
+## User reviews
+
+No reviews yet — Lovable has not been reviewed by RighTool readers. Reviews are moderated, real first-hand experiences only; rate it on the [tool page](https://rightool.ai/tool/lovable#reviews).
+
 ## Lovable — quick answers
 
 ### What is Lovable best for?

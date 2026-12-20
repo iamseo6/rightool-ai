@@ -51,6 +51,10 @@ Lovable is the nearest alternative for prompt-to-app building in English with a 
 
 Compare it directly: [Lovable](https://rightool.ai/tool/lovable) · [Coding category](https://rightool.ai/category/coding)
 
+## User reviews
+
+No reviews yet — Codeyy has not been reviewed by RighTool readers. Reviews are moderated, real first-hand experiences only; rate it on the [tool page](https://rightool.ai/tool/codeyy#reviews).
+
 ## Codeyy — quick answers
 
 ### What is Codeyy best for?
