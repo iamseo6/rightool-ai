@@ -1,9 +1,9 @@
 ---
-title: "What is the best AI audio tool for voices and music? (7 Curated Picks) | RighTool.ai"
+title: "What is the best AI audio tool for voices and music? (8 Curated Picks) | RighTool.ai"
 canonical: https://rightool.ai/category/audio
 markdown: https://rightool.ai/md/category/audio.md
 lastmod: 2026-12-19
-description: "What is the best AI audio tool for voices and music? Compare 7 curated audio & voice tools with honest pros, cons and real pricing."
+description: "What is the best AI audio tool for voices and music? Compare 8 curated audio & voice tools with honest pros, cons and real pricing."
 ---
 
 # What is the best AI audio tool for voices and music?
@@ -12,7 +12,7 @@ Canonical: https://rightool.ai/category/audio · Markdown: https://rightool.ai/m
 
 Audio and voice tools are for voiceovers, audiobooks, dubbing, e-learning narration and original songs. The trade-off is realism versus control: the most human voices and full songs with vocals come with character or credit pricing, while studio-style timeline tools give non-audio people predictable timing.
 
-**What to avoid:** Avoid using a cloned or generated voice or song commercially until you have checked the plan's rights. Long-form work is where per-character and credit pricing quietly becomes the real cost. Compare the 7 curated picks below, filter the [full directory](https://rightool.ai/directory) by pricing, or start from [free AI tools](https://rightool.ai/free-ai-tools) if budget decides it.
+**What to avoid:** Avoid using a cloned or generated voice or song commercially until you have checked the plan's rights. Long-form work is where per-character and credit pricing quietly becomes the real cost. Compare the 8 curated picks below, filter the [full directory](https://rightool.ai/directory) by pricing, or start from [free AI tools](https://rightool.ai/free-ai-tools) if budget decides it.
 
 ## The picks
 
@@ -25,6 +25,7 @@ Audio and voice tools are for voiceovers, audiobooks, dubbing, e-learning narrat
 | [Speechify](https://rightool.ai/tool/speechify) | Turns documents and web pages into listening | Freemium — Free basic voices · Premium US$139/yr on the web |
 | [Fish Audio](https://rightool.ai/tool/fish-audio) | Voice generation and cloning with a usable free tier | Freemium — Free 8,000 credits/mo · Plus US$11/mo billed yearly |
 | [Auphonic](https://rightool.ai/tool/auphonic) | Automatic loudness, cleanup and shownotes for recordings | Freemium — Free 2 hrs/mo with jingle · plans from US$11/mo billed yearly |
+| [Goxee Dealer Voice Agent](https://rightool.ai/tool/goxee) | AI phone agent for car dealerships' missed and after-hours calls | Paid — Paid, quote-based via demo · no public price listed |
 
 ### [ElevenLabs](https://rightool.ai/tool/elevenlabs)
 
@@ -68,6 +69,12 @@ Fish Audio generates speech from text with voice design from a prompt, voice clo
 
 Auphonic is an automatic audio post-production service: upload a recording and it levels speakers, reduces noise and reverb, cuts filler words and silences, and masters to a loudness target. Paid plans add multilingual transcription, AI shownotes and chapters, batch productions and watch folders. Pricing is by processed hours, with one-time credits that never expire for occasional jobs.
 
+### [Goxee Dealer Voice Agent](https://rightool.ai/tool/goxee)
+
+**Best for:** Car dealerships losing leads to missed and after-hours calls.
+
+Goxee Dealer Voice Agent helps car dealerships answer missed and after-hours calls and follow up with existing leads. It uses live inventory and CRM context to call about specific updates, such as a price drop on a vehicle the shopper asked about. Pricing is quote-based via demo, with no public price or free tier listed.
+
 ## Guides & comparisons
 
 - [Can AI really generate music with vocals? Suno vs Udio compared](https://rightool.ai/blog/can-ai-generate-music-with-vocals)
@@ -82,7 +89,7 @@ Start with ElevenLabs, Suno, Udio. Avoid using a cloned or generated voice or so
 
 ### Are there free audio & voice AI tools?
 
-Yes — 6 of the 7 tools in this category are free or have a free tier. Every card shows the pricing model before you click through.
+Yes — 6 of the 8 tools in this category are free or have a free tier. Every card shows the pricing model before you click through.
 
 ### How does RighTool rank audio & voice tools?
 
@@ -90,12 +97,12 @@ Editorially, on merit for the job: output quality, honest pricing, and whether w
 
 ## Other categories
 
-- [Chatbots & Assistants](https://rightool.ai/category/chatbots) — Ask, brainstorm, reason (9 tools)
+- [Chatbots & Assistants](https://rightool.ai/category/chatbots) — Ask, brainstorm, reason (10 tools)
 - [Writing](https://rightool.ai/category/writing) — Drafts, editing, polish (6 tools)
 - [Image Generation](https://rightool.ai/category/image) — Art, photos, graphics (8 tools)
 - [Video](https://rightool.ai/category/video) — Create, edit, repurpose (11 tools)
 - [Coding](https://rightool.ai/category/coding) — Write and ship code (7 tools)
-- [Productivity](https://rightool.ai/category/productivity) — Meetings, notes, decks (9 tools)
+- [Productivity](https://rightool.ai/category/productivity) — Meetings, notes, decks (10 tools)
 - [Marketing](https://rightool.ai/category/marketing) — Copy, ads, SEO (8 tools)
 - [Design](https://rightool.ai/category/design) — Interfaces, logos, sites (8 tools)
-- [Business & Automation](https://rightool.ai/category/business) — Workflows, CRM, ops (8 tools)
+- [Business & Automation](https://rightool.ai/category/business) — Workflows, CRM, ops (9 tools)

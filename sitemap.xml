@@ -105,6 +105,11 @@
     <image:image><image:loc>https://rightool.ai/assets/logos/character-ai.svg</image:loc><image:title>Character.AI logo</image:title></image:image>
   </url>
   <url>
+    <loc>https://rightool.ai/tool/mc-helper</loc>
+    <lastmod>2026-12-19</lastmod>
+    <image:image><image:loc>https://rightool.ai/assets/logos/mc-helper.svg</image:loc><image:title>MC Helper AI Receptionist logo</image:title></image:image>
+  </url>
+  <url>
     <loc>https://rightool.ai/tool/grammarly</loc>
     <lastmod>2026-12-19</lastmod>
     <image:image><image:loc>https://rightool.ai/assets/logos/grammarly.svg</image:loc><image:title>Grammarly logo</image:title></image:image>
@@ -265,6 +270,11 @@
     <image:image><image:loc>https://rightool.ai/assets/logos/auphonic.svg</image:loc><image:title>Auphonic logo</image:title></image:image>
   </url>
   <url>
+    <loc>https://rightool.ai/tool/goxee</loc>
+    <lastmod>2026-12-19</lastmod>
+    <image:image><image:loc>https://rightool.ai/assets/logos/goxee.svg</image:loc><image:title>Goxee Dealer Voice Agent logo</image:title></image:image>
+  </url>
+  <url>
     <loc>https://rightool.ai/tool/github-copilot</loc>
     <lastmod>2026-12-19</lastmod>
     <image:image><image:loc>https://rightool.ai/assets/logos/github-copilot.svg</image:loc><image:title>GitHub Copilot logo</image:title></image:image>
@@ -343,6 +353,11 @@
     <loc>https://rightool.ai/tool/accuratescribe</loc>
     <lastmod>2026-12-19</lastmod>
     <image:image><image:loc>https://rightool.ai/assets/logos/accuratescribe.svg</image:loc><image:title>AccurateScribe.ai logo</image:title></image:image>
+  </url>
+  <url>
+    <loc>https://rightool.ai/tool/olva</loc>
+    <lastmod>2026-12-19</lastmod>
+    <image:image><image:loc>https://rightool.ai/assets/logos/olva.svg</image:loc><image:title>OLVA.ai logo</image:title></image:image>
   </url>
   <url>
     <loc>https://rightool.ai/tool/copy-ai</loc>
@@ -463,6 +478,11 @@
     <loc>https://rightool.ai/tool/outreach-index</loc>
     <lastmod>2026-12-19</lastmod>
     <image:image><image:loc>https://rightool.ai/assets/logos/outreach-index.svg</image:loc><image:title>Outreach Index logo</image:title></image:image>
+  </url>
+  <url>
+    <loc>https://rightool.ai/tool/aivane</loc>
+    <lastmod>2026-12-19</lastmod>
+    <image:image><image:loc>https://rightool.ai/assets/logos/aivane.svg</image:loc><image:title>AIVane logo</image:title></image:image>
   </url>
   <url>
     <loc>https://rightool.ai/roundups</loc>

@@ -1,9 +1,9 @@
 ---
-title: "What is the best AI business and automation tool for operations? (8 Curated Picks) | RighTool.ai"
+title: "What is the best AI business and automation tool for operations? (9 Curated Picks) | RighTool.ai"
 canonical: https://rightool.ai/category/business
 markdown: https://rightool.ai/md/category/business.md
 lastmod: 2026-12-19
-description: "What is the best AI business and automation tool for operations? Compare 8 curated business & automation tools with honest pros, cons and real pricing."
+description: "What is the best AI business and automation tool for operations? Compare 9 curated business & automation tools with honest pros, cons and real pricing."
 ---
 
 # What is the best AI business and automation tool for operations?
@@ -12,7 +12,7 @@ Canonical: https://rightool.ai/category/business · Markdown: https://rightool.a
 
 Business and automation tools are for operators connecting the apps they already pay for, running a CRM, or tracking operations that outgrew spreadsheets. The trade-off is ease versus power versus metering: the biggest integration library, visual complex logic, an all-in-one customer platform and a flexible database each charge differently as volume grows.
 
-**What to avoid:** Avoid automating a broken process and avoid ignoring the meter — task, operation, seat and AI-credit pricing decide the real cost once the workflow runs every day. Compare the 8 curated picks below, filter the [full directory](https://rightool.ai/directory) by pricing, or start from [free AI tools](https://rightool.ai/free-ai-tools) if budget decides it.
+**What to avoid:** Avoid automating a broken process and avoid ignoring the meter — task, operation, seat and AI-credit pricing decide the real cost once the workflow runs every day. Compare the 9 curated picks below, filter the [full directory](https://rightool.ai/directory) by pricing, or start from [free AI tools](https://rightool.ai/free-ai-tools) if budget decides it.
 
 ## The picks
 
@@ -26,6 +26,7 @@ Business and automation tools are for operators connecting the apps they already
 | [Lindy](https://rightool.ai/tool/lindy) | AI teammate for inbox, meetings and routines | Paid — Paid by credits · Plus US$29.99/user/mo on pricing page |
 | [Gumloop](https://rightool.ai/tool/gumloop) | Team AI agents on one flat fee | Paid — No free plan · Pro US$37/mo after a 14-day trial |
 | [Outreach Index](https://rightool.ai/tool/outreach-index) | Compare B2B outreach tools with sourced review and pricing research | Free — Free to use |
+| [AIVane](https://rightool.ai/tool/aivane) | Browser, desktop and Android automation from a plain-language prompt | Freemium — Free 3 automations · 300 credits once · paid from US$12/month |
 
 ### [Zapier](https://rightool.ai/tool/zapier)
 
@@ -75,6 +76,12 @@ Gumloop is a platform for building AI agents that work across company tools, wit
 
 Outreach Index compares B2B outreach tools and helps estimate team costs with AI-assisted analysis of public reviews and pricing research. AI models read and classify public user reviews, posts and search data into studies such as the LinkedIn Restrictions Index and review-based comparisons of outreach tools; every figure links to its source and the date it was checked.
 
+### [AIVane](https://rightool.ai/tool/aivane)
+
+**Best for:** Operators automating repetitive website, desktop or phone tasks without code.
+
+AIVane is no-code automation: describe a task in plain words or record it once, and AI turns it into editable steps you can review and rerun. Web tasks run in AIVane Cloud; the desktop app records Windows and macOS steps, and Android automations can be described or recorded on your phone. Results can go to Google Sheets, Slack and other apps, and saved automations can be run from AI tools through its MCP server. Free plan: 3 saved automations and 300 AI credits once at sign-up; paid plans from US$12/month.
+
 ## Guides & comparisons
 
 - [Which AI meeting-notes tool is best? Otter vs Fireflies vs Notion AI](https://rightool.ai/blog/ai-meeting-notes-tools)
@@ -89,7 +96,7 @@ Start with Zapier, Make, HubSpot. Avoid automating a broken process and avoid ig
 
 ### Are there free business & automation AI tools?
 
-Yes — 6 of the 8 tools in this category are free or have a free tier. Every card shows the pricing model before you click through.
+Yes — 7 of the 9 tools in this category are free or have a free tier. Every card shows the pricing model before you click through.
 
 ### How does RighTool rank business & automation tools?
 
@@ -97,12 +104,12 @@ Editorially, on merit for the job: output quality, honest pricing, and whether w
 
 ## Other categories
 
-- [Chatbots & Assistants](https://rightool.ai/category/chatbots) — Ask, brainstorm, reason (9 tools)
+- [Chatbots & Assistants](https://rightool.ai/category/chatbots) — Ask, brainstorm, reason (10 tools)
 - [Writing](https://rightool.ai/category/writing) — Drafts, editing, polish (6 tools)
 - [Image Generation](https://rightool.ai/category/image) — Art, photos, graphics (8 tools)
 - [Video](https://rightool.ai/category/video) — Create, edit, repurpose (11 tools)
-- [Audio & Voice](https://rightool.ai/category/audio) — Voices, music, sound (7 tools)
+- [Audio & Voice](https://rightool.ai/category/audio) — Voices, music, sound (8 tools)
 - [Coding](https://rightool.ai/category/coding) — Write and ship code (7 tools)
-- [Productivity](https://rightool.ai/category/productivity) — Meetings, notes, decks (9 tools)
+- [Productivity](https://rightool.ai/category/productivity) — Meetings, notes, decks (10 tools)
 - [Marketing](https://rightool.ai/category/marketing) — Copy, ads, SEO (8 tools)
 - [Design](https://rightool.ai/category/design) — Interfaces, logos, sites (8 tools)

@@ -85,6 +85,14 @@ const TOOLS = [
     "homepage": "https://character.ai"
   },
   {
+    "id": "mc-helper",
+    "name": "MC Helper AI Receptionist",
+    "category": "chatbots",
+    "pricing": "Paid",
+    "description": "AI chat and voice receptionist that answers, captures leads and books appointments",
+    "homepage": "https://www.mchelper.com/ai/"
+  },
+  {
     "id": "grammarly",
     "name": "Grammarly",
     "category": "writing",
@@ -341,6 +349,14 @@ const TOOLS = [
     "homepage": "https://auphonic.com/"
   },
   {
+    "id": "goxee",
+    "name": "Goxee Dealer Voice Agent",
+    "category": "audio",
+    "pricing": "Paid",
+    "description": "AI phone agent for car dealerships' missed and after-hours calls",
+    "homepage": "https://www.goxeedealer.com/"
+  },
+  {
     "id": "github-copilot",
     "name": "GitHub Copilot",
     "category": "coding",
@@ -467,6 +483,14 @@ const TOOLS = [
     "pricing": "Freemium",
     "description": "AI transcription for meetings, interviews and lectures",
     "homepage": "https://accuratescribe.ai/"
+  },
+  {
+    "id": "olva",
+    "name": "OLVA.ai",
+    "category": "productivity",
+    "pricing": "Freemium",
+    "description": "Bot-free AI meeting assistant with live transcription and insights",
+    "homepage": "https://olva.ai/"
   },
   {
     "id": "copy-ai",
@@ -659,6 +683,14 @@ const TOOLS = [
     "pricing": "Free",
     "description": "Compare B2B outreach tools with sourced review and pricing research",
     "homepage": "https://outreach-index.com"
+  },
+  {
+    "id": "aivane",
+    "name": "AIVane",
+    "category": "business",
+    "pricing": "Freemium",
+    "description": "Browser, desktop and Android automation from a plain-language prompt",
+    "homepage": "https://aivane.net"
   }
 ];
 // TOOLS:END

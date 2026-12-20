@@ -1,5 +1,5 @@
 ---
-title: "Which AI Tool Do You Need? — 81 Curated Tools by Job | RighTool.ai"
+title: "Which AI Tool Do You Need? — 85 Curated Tools by Job | RighTool.ai"
 canonical: https://rightool.ai/directory
 markdown: https://rightool.ai/md/directory.md
 lastmod: 2026-12-19
@@ -9,7 +9,7 @@ lastmod: 2026-12-19
 
 Canonical: https://rightool.ai/directory · Markdown: https://rightool.ai/md/directory.md
 
-Every tool we list, in one place — 81 curated AI tools across 10 categories. Check the real pricing model before you click out. Rankings are editorial, never paid.
+Every tool we list, in one place — 85 curated AI tools across 10 categories. Check the real pricing model before you click out. Rankings are editorial, never paid.
 
 ## [Chatbots & Assistants](https://rightool.ai/category/chatbots) — Ask, brainstorm, reason
 
@@ -24,6 +24,7 @@ Every tool we list, in one place — 81 curated AI tools across 10 categories. C
 | [DeepSeek](https://rightool.ai/tool/deepseek) | Chatbots & Assistants | Free chat with a low-cost developer API behind it | Free — Free chat · API billed per token |
 | [Poe](https://rightool.ai/tool/poe) | Chatbots & Assistants | Many AI models and bots under one points balance | Freemium — Free daily points · paid point plans; prices vary by region |
 | [Character.AI](https://rightool.ai/tool/character-ai) | Chatbots & Assistants | Chat with fictional and user-created characters | Freemium — Free with ads · lite US$4.99/mo, c.ai+ US$94.99/yr in the US |
+| [MC Helper AI Receptionist](https://rightool.ai/tool/mc-helper) | Chatbots & Assistants | AI chat and voice receptionist that answers, captures leads and books appointments | Paid — Chat $89/mo + $99 setup · Voice $349/mo + $199 setup |
 
 ## [Writing](https://rightool.ai/category/writing) — Drafts, editing, polish
 
@@ -76,6 +77,7 @@ Every tool we list, in one place — 81 curated AI tools across 10 categories. C
 | [Speechify](https://rightool.ai/tool/speechify) | Audio & Voice | Turns documents and web pages into listening | Freemium — Free basic voices · Premium US$139/yr on the web |
 | [Fish Audio](https://rightool.ai/tool/fish-audio) | Audio & Voice | Voice generation and cloning with a usable free tier | Freemium — Free 8,000 credits/mo · Plus US$11/mo billed yearly |
 | [Auphonic](https://rightool.ai/tool/auphonic) | Audio & Voice | Automatic loudness, cleanup and shownotes for recordings | Freemium — Free 2 hrs/mo with jingle · plans from US$11/mo billed yearly |
+| [Goxee Dealer Voice Agent](https://rightool.ai/tool/goxee) | Audio & Voice | AI phone agent for car dealerships' missed and after-hours calls | Paid — Paid, quote-based via demo · no public price listed |
 
 ## [Coding](https://rightool.ai/category/coding) — Write and ship code
 
@@ -102,6 +104,7 @@ Every tool we list, in one place — 81 curated AI tools across 10 categories. C
 | [Fathom](https://rightool.ai/tool/fathom) | Productivity | Free AI meeting recorder and summarizer | Freemium — Free for individuals · Premium US$16/user/mo billed yearly |
 | [Read AI](https://rightool.ai/tool/read-ai) | Productivity | Meeting reports, coach and enterprise search | Freemium — Free 5 transcripts/mo · Pro US$15/user/mo billed yearly |
 | [AccurateScribe.ai](https://rightool.ai/tool/accuratescribe) | Productivity | AI transcription for meetings, interviews and lectures | Freemium — Free partial-transcript trial · paid plans |
+| [OLVA.ai](https://rightool.ai/tool/olva) | Productivity | Bot-free AI meeting assistant with live transcription and insights | Freemium — Free 2 hours total · paid from $14.99/month |
 
 ## [Marketing](https://rightool.ai/category/marketing) — Copy, ads, SEO
 
@@ -141,3 +144,4 @@ Every tool we list, in one place — 81 curated AI tools across 10 categories. C
 | [Lindy](https://rightool.ai/tool/lindy) | Business & Automation | AI teammate for inbox, meetings and routines | Paid — Paid by credits · Plus US$29.99/user/mo on pricing page |
 | [Gumloop](https://rightool.ai/tool/gumloop) | Business & Automation | Team AI agents on one flat fee | Paid — No free plan · Pro US$37/mo after a 14-day trial |
 | [Outreach Index](https://rightool.ai/tool/outreach-index) | Business & Automation | Compare B2B outreach tools with sourced review and pricing research | Free — Free to use |
+| [AIVane](https://rightool.ai/tool/aivane) | Business & Automation | Browser, desktop and Android automation from a plain-language prompt | Freemium — Free 3 automations · 300 credits once · paid from US$12/month |

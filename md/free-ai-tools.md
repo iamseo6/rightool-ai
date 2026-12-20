@@ -9,7 +9,7 @@ lastmod: 2026-12-19
 
 Canonical: https://rightool.ai/free-ai-tools · Markdown: https://rightool.ai/md/free-ai-tools.md
 
-**DeepSeek, Stable Diffusion, Khroma, Outreach Index** are the 4 tools listed as Free in this directory. DeepSeek chat is free, while its API is billed separately per token. Below them are the **58 best free tiers** — freemium tools whose free plans finish real jobs, not just demos.
+**DeepSeek, Stable Diffusion, Khroma, Outreach Index** are the 4 tools listed as Free in this directory. DeepSeek chat is free, while its API is billed separately per token. Below them are the **60 best free tiers** — freemium tools whose free plans finish real jobs, not just demos.
 
 ## Completely free
 
@@ -68,6 +68,7 @@ Canonical: https://rightool.ai/free-ai-tools · Markdown: https://rightool.ai/md
 | [Fathom](https://rightool.ai/tool/fathom) | Productivity | Free AI meeting recorder and summarizer | Freemium — Free for individuals · Premium US$16/user/mo billed yearly |
 | [Read AI](https://rightool.ai/tool/read-ai) | Productivity | Meeting reports, coach and enterprise search | Freemium — Free 5 transcripts/mo · Pro US$15/user/mo billed yearly |
 | [AccurateScribe.ai](https://rightool.ai/tool/accuratescribe) | Productivity | AI transcription for meetings, interviews and lectures | Freemium — Free partial-transcript trial · paid plans |
+| [OLVA.ai](https://rightool.ai/tool/olva) | Productivity | Bot-free AI meeting assistant with live transcription and insights | Freemium — Free 2 hours total · paid from $14.99/month |
 | [Copy.ai](https://rightool.ai/tool/copy-ai) | Marketing | Go-to-market AI: workflows that automate sales and marketing busywork | Freemium — Free tier · paid plans scale with workflow credits |
 | [Semrush](https://rightool.ai/tool/semrush) | Marketing | SEO and AI-search visibility platform | Freemium — Limited free account · SEO plans from about US$139.95/mo |
 | [Content Operator](https://rightool.ai/tool/content-operator) | Marketing | Local-first Windows workspace for social drafts from one source | Freemium — Free 14-day beta · bring your own OpenAI API key |
@@ -82,12 +83,13 @@ Canonical: https://rightool.ai/free-ai-tools · Markdown: https://rightool.ai/md
 | [HubSpot](https://rightool.ai/tool/hubspot) | Business & Automation | CRM platform with AI (Breeze) across marketing, sales and service | Freemium — Free CRM · paid hubs and AI credits scale with seats |
 | [Airtable](https://rightool.ai/tool/airtable) | Business & Automation | Spreadsheet-database hybrid for running operations, now with AI fields | Freemium — Free tier · Team from $20/user/mo billed yearly |
 | [n8n](https://rightool.ai/tool/n8n) | Business & Automation | Workflow automation you can self-host | Freemium — Free self-hosted Community · Cloud from €20/mo billed annually |
+| [AIVane](https://rightool.ai/tool/aivane) | Business & Automation | Browser, desktop and Android automation from a plain-language prompt | Freemium — Free 3 automations · 300 credits once · paid from US$12/month |
 
 ## Frequently asked questions
 
 ### Which AI tools are completely free?
 
-Of the 81 tools in this directory, 4 are listed as Free: DeepSeek, Stable Diffusion, Khroma, Outreach Index. DeepSeek chat is free, while its API is billed separately per token. The rest of this page lists freemium tools whose free tiers are generous enough to finish real jobs — we label them as free tiers, not free tools.
+Of the 85 tools in this directory, 4 are listed as Free: DeepSeek, Stable Diffusion, Khroma, Outreach Index. DeepSeek chat is free, while its API is billed separately per token. The rest of this page lists freemium tools whose free tiers are generous enough to finish real jobs — we label them as free tiers, not free tools.
 
 ### Are free tiers actually usable?
 

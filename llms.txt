@@ -1,29 +1,29 @@
 # RighTool.ai
 
-> RighTool.ai is a human-curated directory of 81 AI tools across 10 categories, organised by the job you need done — writing, image generation, video, audio, coding, productivity, marketing, design and business automation. Every listing shows honest pros, cons and the real pricing model. Rankings, roundups and category order are editorial and never for sale; paid placements are always labelled "Featured". Links below point to the Markdown version of each page on this site; the canonical HTML URL is the same path without the /md/ prefix and .md suffix (homepage: https://rightool.ai/).
+> RighTool.ai is a human-curated directory of 85 AI tools across 10 categories, organised by the job you need done — writing, image generation, video, audio, coding, productivity, marketing, design and business automation. Every listing shows honest pros, cons and the real pricing model. Rankings, roundups and category order are editorial and never for sale; paid placements are always labelled "Featured". Links below point to the Markdown version of each page on this site; the canonical HTML URL is the same path without the /md/ prefix and .md suffix (homepage: https://rightool.ai/).
 
 Base URL: https://rightool.ai/
 
 ## Start here
 
 - [Homepage](https://rightool.ai/index.md): what RighTool is, categories, featured/trending tools, latest guides.
-- [AI tools directory](https://rightool.ai/md/directory.md): all 81 tools with pricing, grouped by category.
+- [AI tools directory](https://rightool.ai/md/directory.md): all 85 tools with pricing, grouped by category.
 - [How we rank](https://rightool.ai/md/how-we-rank.md): methodology — rankings are never for sale.
 - [Free AI tools](https://rightool.ai/md/free-ai-tools.md): completely free tools plus the best free tiers.
 - [Freemium AI tools](https://rightool.ai/md/freemium-ai-tools.md): free to start, paid when you outgrow the free tier.
 
 ## Categories
 
-- [What is the best AI chatbot or assistant for the job?](https://rightool.ai/md/category/chatbots.md): Chatbots and assistants are for people who need answers, drafts, analysis or code help in conversation, without learning a specialist tool first. The real trade-off is breadth versus fit: a general all-rounder covers the whole day, while a cited answer engine, a long-document specialist, or the assistant already inside your office suite wins when that one job dominates. — 9 curated picks with pricing and trade-offs.
+- [What is the best AI chatbot or assistant for the job?](https://rightool.ai/md/category/chatbots.md): Chatbots and assistants are for people who need answers, drafts, analysis or code help in conversation, without learning a specialist tool first. The real trade-off is breadth versus fit: a general all-rounder covers the whole day, while a cited answer engine, a long-document specialist, or the assistant already inside your office suite wins when that one job dominates. — 10 curated picks with pricing and trade-offs.
 - [What is the best AI writing tool for drafting and editing?](https://rightool.ai/md/category/writing.md): Writing tools suit anyone whose words are read by customers, clients or a boss — from always-on grammar and tone checks to brand-voice marketing copy and SEO articles. The trade-off is assistance versus authorship: the more a tool generates, the more editing, fact-checking and voice control it needs from you. — 6 curated picks with pricing and trade-offs.
 - [What is the best AI image generator for your project?](https://rightool.ai/md/category/image.md): Image generators are for creators, designers and marketers who need illustration, product visuals, posters or assets without a photoshoot. The trade-off is beauty versus control versus rights: artistic quality, legible text, asset volume, commercial licensing and free local generation each point to a different pick. — 8 curated picks with pricing and trade-offs.
 - [What is the best AI video tool for creating and editing?](https://rightool.ai/md/category/video.md): Video tools cover a pipeline, not one job: generating shots, editing talking video, cutting long recordings into shorts, and presenting without a camera. The trade-off is generation versus editing versus repurposing — the best pick depends on whether you start from a prompt, a recording, or a script. — 11 curated picks with pricing and trade-offs.
-- [What is the best AI audio tool for voices and music?](https://rightool.ai/md/category/audio.md): Audio and voice tools are for voiceovers, audiobooks, dubbing, e-learning narration and original songs. The trade-off is realism versus control: the most human voices and full songs with vocals come with character or credit pricing, while studio-style timeline tools give non-audio people predictable timing. — 7 curated picks with pricing and trade-offs.
+- [What is the best AI audio tool for voices and music?](https://rightool.ai/md/category/audio.md): Audio and voice tools are for voiceovers, audiobooks, dubbing, e-learning narration and original songs. The trade-off is realism versus control: the most human voices and full songs with vocals come with character or credit pricing, while studio-style timeline tools give non-audio people predictable timing. — 8 curated picks with pricing and trade-offs.
 - [What is the best AI coding tool for developers?](https://rightool.ai/md/category/coding.md): Coding tools are for developers who want completions in their current editor, an agent that edits across a whole project, or a browser environment that deploys an app from a description. The trade-off is adoption cost versus autonomy: staying in your editor is easy, while codebase-wide agents save more time but ask you to switch tools and review bigger changes. — 7 curated picks with pricing and trade-offs.
-- [What is the best AI productivity tool for meetings, notes and decks?](https://rightool.ai/md/category/productivity.md): Productivity tools are for teams drowning in meetings, notes, tasks and decks. The trade-off is where the work already lives: a notetaker that feeds your CRM, AI inside your existing workspace, an auto-scheduling calendar, or a deck generator each solve a different leak in the week. — 9 curated picks with pricing and trade-offs.
+- [What is the best AI productivity tool for meetings, notes and decks?](https://rightool.ai/md/category/productivity.md): Productivity tools are for teams drowning in meetings, notes, tasks and decks. The trade-off is where the work already lives: a notetaker that feeds your CRM, AI inside your existing workspace, an auto-scheduling calendar, or a deck generator each solve a different leak in the week. — 10 curated picks with pricing and trade-offs.
 - [What is the best AI marketing tool for copy, ads and SEO?](https://rightool.ai/md/category/marketing.md): Marketing tools are for teams producing copy, ad variants, SEO content and outreach at a pace manual work cannot match. The trade-off is volume versus judgement: predictive scores, briefs and workflows prioritise what to test, but they estimate performance rather than guarantee it. — 8 curated picks with pricing and trade-offs.
 - [What is the best AI design tool for graphics, logos and websites?](https://rightool.ai/md/category/design.md): Design tools range from general graphics for non-designers to collaborative product UI, published marketing websites and logo-plus-brand-kit generation. The trade-off is speed versus distinctiveness: templates and generators get a business looking legitimate fast, while product teams need components, prototyping and developer handoff. — 8 curated picks with pricing and trade-offs.
-- [What is the best AI business and automation tool for operations?](https://rightool.ai/md/category/business.md): Business and automation tools are for operators connecting the apps they already pay for, running a CRM, or tracking operations that outgrew spreadsheets. The trade-off is ease versus power versus metering: the biggest integration library, visual complex logic, an all-in-one customer platform and a flexible database each charge differently as volume grows. — 8 curated picks with pricing and trade-offs.
+- [What is the best AI business and automation tool for operations?](https://rightool.ai/md/category/business.md): Business and automation tools are for operators connecting the apps they already pay for, running a CRM, or tracking operations that outgrew spreadsheets. The trade-off is ease versus power versus metering: the biggest integration library, visual complex logic, an all-in-one customer platform and a flexible database each charge differently as volume grows. — 9 curated picks with pricing and trade-offs.
 
 ## Tools: Chatbots & Assistants
 
@@ -36,6 +36,7 @@ Base URL: https://rightool.ai/
 - [DeepSeek](https://rightool.ai/md/tool/deepseek.md): Free chat with a low-cost developer API behind it (Free — Free chat · API billed per token)
 - [Poe](https://rightool.ai/md/tool/poe.md): Many AI models and bots under one points balance (Freemium — Free daily points · paid point plans; prices vary by region)
 - [Character.AI](https://rightool.ai/md/tool/character-ai.md): Chat with fictional and user-created characters (Freemium — Free with ads · lite US$4.99/mo, c.ai+ US$94.99/yr in the US)
+- [MC Helper AI Receptionist](https://rightool.ai/md/tool/mc-helper.md): AI chat and voice receptionist that answers, captures leads and books appointments (Paid — Chat $89/mo + $99 setup · Voice $349/mo + $199 setup)
 
 ## Tools: Writing
 
@@ -80,6 +81,7 @@ Base URL: https://rightool.ai/
 - [Speechify](https://rightool.ai/md/tool/speechify.md): Turns documents and web pages into listening (Freemium — Free basic voices · Premium US$139/yr on the web)
 - [Fish Audio](https://rightool.ai/md/tool/fish-audio.md): Voice generation and cloning with a usable free tier (Freemium — Free 8,000 credits/mo · Plus US$11/mo billed yearly)
 - [Auphonic](https://rightool.ai/md/tool/auphonic.md): Automatic loudness, cleanup and shownotes for recordings (Freemium — Free 2 hrs/mo with jingle · plans from US$11/mo billed yearly)
+- [Goxee Dealer Voice Agent](https://rightool.ai/md/tool/goxee.md): AI phone agent for car dealerships' missed and after-hours calls (Paid — Paid, quote-based via demo · no public price listed)
 
 ## Tools: Coding
 
@@ -102,6 +104,7 @@ Base URL: https://rightool.ai/
 - [Fathom](https://rightool.ai/md/tool/fathom.md): Free AI meeting recorder and summarizer (Freemium — Free for individuals · Premium US$16/user/mo billed yearly)
 - [Read AI](https://rightool.ai/md/tool/read-ai.md): Meeting reports, coach and enterprise search (Freemium — Free 5 transcripts/mo · Pro US$15/user/mo billed yearly)
 - [AccurateScribe.ai](https://rightool.ai/md/tool/accuratescribe.md): AI transcription for meetings, interviews and lectures (Freemium — Free partial-transcript trial · paid plans)
+- [OLVA.ai](https://rightool.ai/md/tool/olva.md): Bot-free AI meeting assistant with live transcription and insights (Freemium — Free 2 hours total · paid from $14.99/month)
 
 ## Tools: Marketing
 
@@ -135,6 +138,7 @@ Base URL: https://rightool.ai/
 - [Lindy](https://rightool.ai/md/tool/lindy.md): AI teammate for inbox, meetings and routines (Paid — Paid by credits · Plus US$29.99/user/mo on pricing page)
 - [Gumloop](https://rightool.ai/md/tool/gumloop.md): Team AI agents on one flat fee (Paid — No free plan · Pro US$37/mo after a 14-day trial)
 - [Outreach Index](https://rightool.ai/md/tool/outreach-index.md): Compare B2B outreach tools with sourced review and pricing research (Free — Free to use)
+- [AIVane](https://rightool.ai/md/tool/aivane.md): Browser, desktop and Android automation from a plain-language prompt (Freemium — Free 3 automations · 300 credits once · paid from US$12/month)
 
 ## Roundups
 

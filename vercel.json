@@ -1371,6 +1371,23 @@
       ]
     },
     {
+      "source": "/tool/mc-helper",
+      "headers": [
+        {
+          "key": "Link",
+          "value": "</md/tool/mc-helper.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\", </sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\""
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
       "source": "/md/tool/character-ai.md",
       "headers": [
         {
@@ -1392,6 +1409,27 @@
       ]
     },
     {
+      "source": "/md/tool/mc-helper.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=300, s-maxage=3600, stale-while-revalidate=86400"
+        },
+        {
+          "key": "Link",
+          "value": "</tool/mc-helper>; rel=\"canonical\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+        }
+      ]
+    },
+    {
       "source": "/tool/character-ai.md",
       "headers": [
         {
@@ -1409,6 +1447,27 @@
         {
           "key": "Link",
           "value": "</tool/character-ai>; rel=\"canonical\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+        }
+      ]
+    },
+    {
+      "source": "/tool/mc-helper.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=300, s-maxage=3600, stale-while-revalidate=86400"
+        },
+        {
+          "key": "Link",
+          "value": "</tool/mc-helper>; rel=\"canonical\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
         }
       ]
     },
@@ -3259,6 +3318,23 @@
       ]
     },
     {
+      "source": "/tool/goxee",
+      "headers": [
+        {
+          "key": "Link",
+          "value": "</md/tool/goxee.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\", </sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\""
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
       "source": "/md/tool/auphonic.md",
       "headers": [
         {
@@ -3280,6 +3356,27 @@
       ]
     },
     {
+      "source": "/md/tool/goxee.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=300, s-maxage=3600, stale-while-revalidate=86400"
+        },
+        {
+          "key": "Link",
+          "value": "</tool/goxee>; rel=\"canonical\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+        }
+      ]
+    },
+    {
       "source": "/tool/auphonic.md",
       "headers": [
         {
@@ -3297,6 +3394,27 @@
         {
           "key": "Link",
           "value": "</tool/auphonic>; rel=\"canonical\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+        }
+      ]
+    },
+    {
+      "source": "/tool/goxee.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=300, s-maxage=3600, stale-while-revalidate=86400"
+        },
+        {
+          "key": "Link",
+          "value": "</tool/goxee>; rel=\"canonical\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
         }
       ]
     },
@@ -4203,6 +4321,23 @@
       ]
     },
     {
+      "source": "/tool/olva",
+      "headers": [
+        {
+          "key": "Link",
+          "value": "</md/tool/olva.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\", </sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\""
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
       "source": "/md/tool/accuratescribe.md",
       "headers": [
         {
@@ -4224,6 +4359,27 @@
       ]
     },
     {
+      "source": "/md/tool/olva.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=300, s-maxage=3600, stale-while-revalidate=86400"
+        },
+        {
+          "key": "Link",
+          "value": "</tool/olva>; rel=\"canonical\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+        }
+      ]
+    },
+    {
       "source": "/tool/accuratescribe.md",
       "headers": [
         {
@@ -4241,6 +4397,27 @@
         {
           "key": "Link",
           "value": "</tool/accuratescribe>; rel=\"canonical\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+        }
+      ]
+    },
+    {
+      "source": "/tool/olva.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=300, s-maxage=3600, stale-while-revalidate=86400"
+        },
+        {
+          "key": "Link",
+          "value": "</tool/olva>; rel=\"canonical\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
         }
       ]
     },
@@ -5619,6 +5796,23 @@
       ]
     },
     {
+      "source": "/tool/aivane",
+      "headers": [
+        {
+          "key": "Link",
+          "value": "</md/tool/aivane.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\", </sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\""
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
       "source": "/md/tool/outreach-index.md",
       "headers": [
         {
@@ -5640,6 +5834,27 @@
       ]
     },
     {
+      "source": "/md/tool/aivane.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=300, s-maxage=3600, stale-while-revalidate=86400"
+        },
+        {
+          "key": "Link",
+          "value": "</tool/aivane>; rel=\"canonical\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+        }
+      ]
+    },
+    {
       "source": "/tool/outreach-index.md",
       "headers": [
         {
@@ -5657,6 +5872,27 @@
         {
           "key": "Link",
           "value": "</tool/outreach-index>; rel=\"canonical\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+        }
+      ]
+    },
+    {
+      "source": "/tool/aivane.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=300, s-maxage=3600, stale-while-revalidate=86400"
+        },
+        {
+          "key": "Link",
+          "value": "</tool/aivane>; rel=\"canonical\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
         }
       ]
     },
@@ -7553,6 +7789,17 @@
       "destination": "/md/tool/character-ai.md"
     },
     {
+      "source": "/tool/mc-helper",
+      "has": [
+        {
+          "type": "header",
+          "key": "Accept",
+          "value": ".*text/markdown.*"
+        }
+      ],
+      "destination": "/md/tool/mc-helper.md"
+    },
+    {
       "source": "/tool/grammarly",
       "has": [
         {
@@ -7905,6 +8152,17 @@
       "destination": "/md/tool/auphonic.md"
     },
     {
+      "source": "/tool/goxee",
+      "has": [
+        {
+          "type": "header",
+          "key": "Accept",
+          "value": ".*text/markdown.*"
+        }
+      ],
+      "destination": "/md/tool/goxee.md"
+    },
+    {
       "source": "/tool/github-copilot",
       "has": [
         {
@@ -8079,6 +8337,17 @@
         }
       ],
       "destination": "/md/tool/accuratescribe.md"
+    },
+    {
+      "source": "/tool/olva",
+      "has": [
+        {
+          "type": "header",
+          "key": "Accept",
+          "value": ".*text/markdown.*"
+        }
+      ],
+      "destination": "/md/tool/olva.md"
     },
     {
       "source": "/tool/copy-ai",
@@ -8343,6 +8612,17 @@
         }
       ],
       "destination": "/md/tool/outreach-index.md"
+    },
+    {
+      "source": "/tool/aivane",
+      "has": [
+        {
+          "type": "header",
+          "key": "Accept",
+          "value": ".*text/markdown.*"
+        }
+      ],
+      "destination": "/md/tool/aivane.md"
     },
     {
       "source": "/roundups",
@@ -8733,6 +9013,10 @@
       "destination": "/md/tool/character-ai.md"
     },
     {
+      "source": "/tool/mc-helper.md",
+      "destination": "/md/tool/mc-helper.md"
+    },
+    {
       "source": "/tool/grammarly.md",
       "destination": "/md/tool/grammarly.md"
     },
@@ -8861,6 +9145,10 @@
       "destination": "/md/tool/auphonic.md"
     },
     {
+      "source": "/tool/goxee.md",
+      "destination": "/md/tool/goxee.md"
+    },
+    {
       "source": "/tool/github-copilot.md",
       "destination": "/md/tool/github-copilot.md"
     },
@@ -8923,6 +9211,10 @@
     {
       "source": "/tool/accuratescribe.md",
       "destination": "/md/tool/accuratescribe.md"
+    },
+    {
+      "source": "/tool/olva.md",
+      "destination": "/md/tool/olva.md"
     },
     {
       "source": "/tool/copy-ai.md",
@@ -9019,6 +9311,10 @@
     {
       "source": "/tool/outreach-index.md",
       "destination": "/md/tool/outreach-index.md"
+    },
+    {
+      "source": "/tool/aivane.md",
+      "destination": "/md/tool/aivane.md"
     },
     {
       "source": "/roundups.md",
@@ -9213,6 +9509,10 @@
       "destination": "/pages/tool/character-ai.html"
     },
     {
+      "source": "/tool/mc-helper",
+      "destination": "/pages/tool/mc-helper.html"
+    },
+    {
       "source": "/tool/grammarly",
       "destination": "/pages/tool/grammarly.html"
     },
@@ -9341,6 +9641,10 @@
       "destination": "/pages/tool/auphonic.html"
     },
     {
+      "source": "/tool/goxee",
+      "destination": "/pages/tool/goxee.html"
+    },
+    {
       "source": "/tool/github-copilot",
       "destination": "/pages/tool/github-copilot.html"
     },
@@ -9403,6 +9707,10 @@
     {
       "source": "/tool/accuratescribe",
       "destination": "/pages/tool/accuratescribe.html"
+    },
+    {
+      "source": "/tool/olva",
+      "destination": "/pages/tool/olva.html"
     },
     {
       "source": "/tool/copy-ai",
@@ -9499,6 +9807,10 @@
     {
       "source": "/tool/outreach-index",
       "destination": "/pages/tool/outreach-index.html"
+    },
+    {
+      "source": "/tool/aivane",
+      "destination": "/pages/tool/aivane.html"
     },
     {
       "source": "/roundups",
