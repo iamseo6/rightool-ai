@@ -166,7 +166,7 @@ function renderRoute(route) {
   for (const [id, el] of registry) {
     const mutated = el._innerHTML || el._text || el.children.length || el.value;
     if (mutated && !HANDLED.has(id) && !LISTENER_ONLY.has(id) &&
-        !['canonicalLink', 'ogTitle', 'ogDesc', 'twTitle', 'twDesc', 'ogUrl', 'mdAlternate'].includes(id))
+        !['canonicalLink', 'ogTitle', 'ogDesc', 'twTitle', 'twDesc', 'ogUrl', 'ogImage', 'twImage', 'mdAlternate'].includes(id))
       throw new Error(route + ': unhandled DOM mutation on #' + id + ' — extend build.mjs assembler');
   }
 
@@ -179,8 +179,8 @@ function renderRoute(route) {
   if (registry.has('dirGrid')) {
     splice('<div class="tool-grid" id="dirGrid"></div>',
       '<div class="tool-grid" id="dirGrid">' + byId('dirGrid')._innerHTML + '</div>', 'dirGrid');
-    splice('<p class="result-count" id="dirCount"></p>',
-      '<p class="result-count" id="dirCount">' + escText(byId('dirCount')._text) + '</p>', 'dirCount');
+    splice('<p class="result-count" id="dirCount" role="status" aria-live="polite"></p>',
+      '<p class="result-count" id="dirCount" role="status" aria-live="polite">' + escText(byId('dirCount')._text) + '</p>', 'dirCount');
     splice('<div class="chip-row" id="catChips"><span class="lbl">Category</span></div>',
       '<div class="chip-row" id="catChips"><span class="lbl">Category</span>' +
         byId('catChips').children.map(serializeEl).join('') + '</div>', 'catChips');
@@ -209,6 +209,7 @@ function renderRoute(route) {
     mdAlternate: byId('mdAlternate').attrs.href,
     ogTitle: byId('ogTitle').attrs.content, ogDesc: byId('ogDesc').attrs.content,
     ogUrl: byId('ogUrl').attrs.content,
+    ogImage: byId('ogImage').attrs.content, twImage: byId('twImage').attrs.content,
     twTitle: byId('twTitle').attrs.content, twDesc: byId('twDesc').attrs.content,
     schemaJson: pageSchema._text,
     footCatsHtml: byId('footCats')._innerHTML,
@@ -231,6 +232,7 @@ function assemble(route, r) {
     ['ogTitle', 'content', r.ogTitle], ['ogDesc', 'content', r.ogDesc],
     ['ogUrl', 'content', r.ogUrl], ['twTitle', 'content', r.twTitle],
     ['twDesc', 'content', r.twDesc],
+    ['ogImage', 'content', r.ogImage], ['twImage', 'content', r.twImage],
   ]) {
     sub(new RegExp('(<[^>]*id="' + id + '"[^>]*' + attr + '=")[^"]*(")'),
       (m, a, b) => a + escAttr(val) + b, id);
@@ -239,7 +241,7 @@ function assemble(route, r) {
     r.schemaJson.replace(/</g, '\\u003c') + '</script>\n  </head>', 'pageSchema insert');
   sub(/<style\b[^>]*>[\s\S]*?<\/style>/, '<link rel="stylesheet" href="/assets/app.css" />', 'style extract');
   sub(/<noscript>[\s\S]*?<\/noscript>/, '', 'noscript remove');
-  sub(/<main id="app"><\/main>/, () => '<main id="app">' + r.appHtml + '</main>', 'app fill');
+  sub(/<main id="app" tabindex="-1"><\/main>/, () => '<main id="app" tabindex="-1">' + r.appHtml + '</main>', 'app fill');
   sub(/<ul id="footCats"><\/ul>/, () => '<ul id="footCats">' + r.footCatsHtml + '</ul>', 'footCats fill');
   if (r.activeNav) {
     sub(new RegExp('(<a href="[^"]*" data-nav="' + r.activeNav + '")>'),
