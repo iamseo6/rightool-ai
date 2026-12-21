@@ -91,9 +91,9 @@ Unicorn Screener turns a startup name or official website into a first-pass inve
 
 ## Guides & comparisons
 
+- [How do I automate repetitive work with AI? Zapier vs Make compared](https://rightool.ai/blog/how-to-automate-repetitive-work-with-ai)
 - [Which AI meeting-notes tool is best? Otter vs Fireflies vs Notion AI](https://rightool.ai/blog/ai-meeting-notes-tools)
 - [How do you choose the right AI tool without trying all of them?](https://rightool.ai/blog/how-to-choose-the-right-ai-tool)
-- [The best free AI tools in 2026 (that are actually free)](https://rightool.ai/blog/best-free-ai-tools)
 
 ## Frequently asked questions
 

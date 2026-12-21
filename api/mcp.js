@@ -824,6 +824,10 @@ const CATEGORY_NAMES = {
 const GUIDES = {
   "posts": [
     {
+      "title": "How do I automate repetitive work with AI? Zapier vs Make compared",
+      "url": "https://rightool.ai/blog/how-to-automate-repetitive-work-with-ai"
+    },
+    {
       "title": "What is the best AI logo maker in 2026? Looka vs Canva compared",
       "url": "https://rightool.ai/blog/best-ai-logo-maker"
     },

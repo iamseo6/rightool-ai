@@ -79,4 +79,5 @@ Pick Make over Zapier when automations outgrow simple if-this-then-that: visual 
 
 ## Guides featuring Make
 
+- [How do I automate repetitive work with AI? Zapier vs Make compared](https://rightool.ai/blog/how-to-automate-repetitive-work-with-ai)
 - [What AI tools should a small business owner start with?](https://rightool.ai/blog/ai-tools-for-small-business-owners)

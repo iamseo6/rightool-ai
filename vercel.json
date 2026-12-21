@@ -6369,6 +6369,23 @@
       ]
     },
     {
+      "source": "/blog/how-to-automate-repetitive-work-with-ai",
+      "headers": [
+        {
+          "key": "Link",
+          "value": "</md/blog/how-to-automate-repetitive-work-with-ai.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\", </sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\", </blog/feed.xml>; rel=\"alternate\"; type=\"application/atom+xml\""
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
       "source": "/blog/best-ai-logo-maker",
       "headers": [
         {
@@ -6382,6 +6399,27 @@
         {
           "key": "Cache-Control",
           "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/md/blog/how-to-automate-repetitive-work-with-ai.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=300, s-maxage=3600, stale-while-revalidate=86400"
+        },
+        {
+          "key": "Link",
+          "value": "</blog/how-to-automate-repetitive-work-with-ai>; rel=\"canonical\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
         }
       ]
     },
@@ -6403,6 +6441,27 @@
         {
           "key": "Link",
           "value": "</blog/best-ai-logo-maker>; rel=\"canonical\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+        }
+      ]
+    },
+    {
+      "source": "/blog/how-to-automate-repetitive-work-with-ai.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=300, s-maxage=3600, stale-while-revalidate=86400"
+        },
+        {
+          "key": "Link",
+          "value": "</blog/how-to-automate-repetitive-work-with-ai>; rel=\"canonical\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
         }
       ]
     },
@@ -8949,6 +9008,17 @@
       "destination": "/md/blog.md"
     },
     {
+      "source": "/blog/how-to-automate-repetitive-work-with-ai",
+      "has": [
+        {
+          "type": "header",
+          "key": "Accept",
+          "value": ".*text/markdown.*"
+        }
+      ],
+      "destination": "/md/blog/how-to-automate-repetitive-work-with-ai.md"
+    },
+    {
       "source": "/blog/best-ai-logo-maker",
       "has": [
         {
@@ -9629,6 +9699,10 @@
       "destination": "/md/blog.md"
     },
     {
+      "source": "/blog/how-to-automate-repetitive-work-with-ai.md",
+      "destination": "/md/blog/how-to-automate-repetitive-work-with-ai.md"
+    },
+    {
       "source": "/blog/best-ai-logo-maker.md",
       "destination": "/md/blog/best-ai-logo-maker.md"
     },
@@ -10139,6 +10213,10 @@
     {
       "source": "/blog",
       "destination": "/pages/blog.html"
+    },
+    {
+      "source": "/blog/how-to-automate-repetitive-work-with-ai",
+      "destination": "/pages/blog/how-to-automate-repetitive-work-with-ai.html"
     },
     {
       "source": "/blog/best-ai-logo-maker",

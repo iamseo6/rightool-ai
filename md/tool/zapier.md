@@ -79,5 +79,6 @@ Pick Zapier over Make when non-technical teams need handoffs between existing ap
 
 ## Guides featuring Zapier
 
+- [How do I automate repetitive work with AI? Zapier vs Make compared](https://rightool.ai/blog/how-to-automate-repetitive-work-with-ai)
 - [How do you choose the right AI tool without trying all of them?](https://rightool.ai/blog/how-to-choose-the-right-ai-tool)
 - [What AI tools should a small business owner start with?](https://rightool.ai/blog/ai-tools-for-small-business-owners)
